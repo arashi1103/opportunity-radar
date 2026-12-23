@@ -1,17 +1,7 @@
 {
- "updated": "2026-12-23T09:10:09.318Z",
+ "updated": "2026-12-23T09:19:06.173Z",
  "fxDate": "2026-12-23",
  "health": [
-  {
-   "id": "jobs-ac-uk",
-   "name": "jobs.ac.uk",
-   "url": "https://www.jobs.ac.uk",
-   "ok": false,
-   "error": "HTTP 403",
-   "read": 0,
-   "kept": 1,
-   "lastOk": "2026-12-23T08:50:00.000Z"
-  },
   {
    "id": "80000-hours",
    "name": "80,000 Hours",
@@ -19,7 +9,7 @@
    "ok": true,
    "read": 1,
    "kept": 0,
-   "lastOk": "2026-12-23T09:10:09.318Z"
+   "lastOk": "2026-12-23T09:19:06.173Z"
   },
   {
    "id": "greenhouse-airbnb",
@@ -28,7 +18,7 @@
    "ok": true,
    "read": 7,
    "kept": 7,
-   "lastOk": "2026-12-23T09:10:09.318Z"
+   "lastOk": "2026-12-23T09:19:06.173Z"
   },
   {
    "id": "ashby-airwallex",
@@ -37,7 +27,7 @@
    "ok": true,
    "read": 28,
    "kept": 28,
-   "lastOk": "2026-12-23T09:10:09.318Z"
+   "lastOk": "2026-12-23T09:19:06.173Z"
   },
   {
    "id": "greenhouse-anthropic",
@@ -46,7 +36,7 @@
    "ok": true,
    "read": 35,
    "kept": 34,
-   "lastOk": "2026-12-23T09:10:09.318Z"
+   "lastOk": "2026-12-23T09:19:06.173Z"
   },
   {
    "id": "greenhouse-asana",
@@ -55,7 +45,7 @@
    "ok": true,
    "read": 3,
    "kept": 3,
-   "lastOk": "2026-12-23T09:10:09.318Z"
+   "lastOk": "2026-12-23T09:19:06.173Z"
   },
   {
    "id": "greenhouse-capellaspace",
@@ -64,7 +54,7 @@
    "ok": true,
    "read": 0,
    "kept": 0,
-   "lastOk": "2026-12-23T09:10:09.318Z"
+   "lastOk": "2026-12-23T09:19:06.173Z"
   },
   {
    "id": "greenhouse-cloudflare",
@@ -73,7 +63,7 @@
    "ok": true,
    "read": 3,
    "kept": 3,
-   "lastOk": "2026-12-23T09:10:09.318Z"
+   "lastOk": "2026-12-23T09:19:06.173Z"
   },
   {
    "id": "ashby-cohere",
@@ -82,7 +72,7 @@
    "ok": true,
    "read": 4,
    "kept": 3,
-   "lastOk": "2026-12-23T09:10:09.318Z"
+   "lastOk": "2026-12-23T09:19:06.173Z"
   },
   {
    "id": "greenhouse-coinbase",
@@ -91,7 +81,7 @@
    "ok": true,
    "read": 7,
    "kept": 7,
-   "lastOk": "2026-12-23T09:10:09.318Z"
+   "lastOk": "2026-12-23T09:19:06.173Z"
   },
   {
    "id": "conservation-job-board",
@@ -100,7 +90,7 @@
    "ok": true,
    "read": 210,
    "kept": 0,
-   "lastOk": "2026-12-23T09:10:09.318Z"
+   "lastOk": "2026-12-23T09:19:06.173Z"
   },
   {
    "id": "greenhouse-databricks",
@@ -109,7 +99,7 @@
    "ok": true,
    "read": 9,
    "kept": 9,
-   "lastOk": "2026-12-23T09:10:09.318Z"
+   "lastOk": "2026-12-23T09:19:06.173Z"
   },
   {
    "id": "greenhouse-datadog",
@@ -118,7 +108,7 @@
    "ok": true,
    "read": 6,
    "kept": 6,
-   "lastOk": "2026-12-23T09:10:09.318Z"
+   "lastOk": "2026-12-23T09:19:06.173Z"
   },
   {
    "id": "greenhouse-discord",
@@ -127,7 +117,7 @@
    "ok": true,
    "read": 2,
    "kept": 2,
-   "lastOk": "2026-12-23T09:10:09.318Z"
+   "lastOk": "2026-12-23T09:19:06.173Z"
   },
   {
    "id": "greenhouse-dropbox",
@@ -136,7 +126,7 @@
    "ok": true,
    "read": 0,
    "kept": 0,
-   "lastOk": "2026-12-23T09:10:09.318Z"
+   "lastOk": "2026-12-23T09:19:06.173Z"
   },
   {
    "id": "greenhouse-duolingo",
@@ -145,7 +135,7 @@
    "ok": true,
    "read": 1,
    "kept": 1,
-   "lastOk": "2026-12-23T09:10:09.318Z"
+   "lastOk": "2026-12-23T09:19:06.173Z"
   },
   {
    "id": "egu",
@@ -154,7 +144,7 @@
    "ok": true,
    "read": 30,
    "kept": 9,
-   "lastOk": "2026-12-23T09:10:09.318Z"
+   "lastOk": "2026-12-23T09:19:06.173Z"
   },
   {
    "id": "greenhouse-elastic",
@@ -163,7 +153,7 @@
    "ok": true,
    "read": 2,
    "kept": 2,
-   "lastOk": "2026-12-23T09:10:09.318Z"
+   "lastOk": "2026-12-23T09:19:06.173Z"
   },
   {
    "id": "ashby-elevenlabs",
@@ -172,7 +162,7 @@
    "ok": true,
    "read": 2,
    "kept": 2,
-   "lastOk": "2026-12-23T09:10:09.318Z"
+   "lastOk": "2026-12-23T09:19:06.173Z"
   },
   {
    "id": "greenhouse-fervoenergy",
@@ -181,7 +171,7 @@
    "ok": true,
    "read": 3,
    "kept": 2,
-   "lastOk": "2026-12-23T09:10:09.318Z"
+   "lastOk": "2026-12-23T09:19:06.173Z"
   },
   {
    "id": "greenhouse-figma",
@@ -190,7 +180,7 @@
    "ok": true,
    "read": 1,
    "kept": 1,
-   "lastOk": "2026-12-23T09:10:09.318Z"
+   "lastOk": "2026-12-23T09:19:06.173Z"
   },
   {
    "id": "funds-for-ngos",
@@ -199,7 +189,7 @@
    "ok": true,
    "read": 4,
    "kept": 0,
-   "lastOk": "2026-12-23T09:10:09.318Z"
+   "lastOk": "2026-12-23T09:19:06.173Z"
   },
   {
    "id": "greenhouse-gitlab",
@@ -208,7 +198,7 @@
    "ok": true,
    "read": 1,
    "kept": 1,
-   "lastOk": "2026-12-23T09:10:09.318Z"
+   "lastOk": "2026-12-23T09:19:06.173Z"
   },
   {
    "id": "govai",
@@ -217,7 +207,7 @@
    "ok": true,
    "read": 12,
    "kept": 0,
-   "lastOk": "2026-12-23T09:10:09.318Z"
+   "lastOk": "2026-12-23T09:19:06.173Z"
   },
   {
    "id": "curated",
@@ -226,7 +216,7 @@
    "ok": true,
    "read": 50,
    "kept": 49,
-   "lastOk": "2026-12-23T09:10:09.318Z"
+   "lastOk": "2026-12-23T09:19:06.173Z"
   },
   {
    "id": "ashby-iceye",
@@ -235,7 +225,16 @@
    "ok": true,
    "read": 3,
    "kept": 3,
-   "lastOk": "2026-12-23T09:10:09.318Z"
+   "lastOk": "2026-12-23T09:19:06.173Z"
+  },
+  {
+   "id": "jobs-ac-uk",
+   "name": "jobs.ac.uk",
+   "url": "https://www.jobs.ac.uk",
+   "ok": true,
+   "read": 48,
+   "kept": 6,
+   "lastOk": "2026-12-23T09:19:06.173Z"
   },
   {
    "id": "greenhouse-koboldmetals",
@@ -244,7 +243,7 @@
    "ok": true,
    "read": 6,
    "kept": 6,
-   "lastOk": "2026-12-23T09:10:09.318Z"
+   "lastOk": "2026-12-23T09:19:06.173Z"
   },
   {
    "id": "greenhouse-lyft",
@@ -253,7 +252,7 @@
    "ok": true,
    "read": 16,
    "kept": 16,
-   "lastOk": "2026-12-23T09:10:09.318Z"
+   "lastOk": "2026-12-23T09:19:06.173Z"
   },
   {
    "id": "ashby-mapbox",
@@ -262,7 +261,7 @@
    "ok": true,
    "read": 9,
    "kept": 9,
-   "lastOk": "2026-12-23T09:10:09.318Z"
+   "lastOk": "2026-12-23T09:19:06.173Z"
   },
   {
    "id": "greenhouse-mongodb",
@@ -271,7 +270,7 @@
    "ok": true,
    "read": 2,
    "kept": 2,
-   "lastOk": "2026-12-23T09:10:09.318Z"
+   "lastOk": "2026-12-23T09:19:06.173Z"
   },
   {
    "id": "greenhouse-muonspace",
@@ -280,7 +279,7 @@
    "ok": true,
    "read": 4,
    "kept": 0,
-   "lastOk": "2026-12-23T09:10:09.318Z"
+   "lastOk": "2026-12-23T09:19:06.173Z"
   },
   {
    "id": "greenhouse-nearmap",
@@ -289,7 +288,7 @@
    "ok": true,
    "read": 0,
    "kept": 0,
-   "lastOk": "2026-12-23T09:10:09.318Z"
+   "lastOk": "2026-12-23T09:19:06.173Z"
   },
   {
    "id": "ashby-niantic-spatial",
@@ -298,7 +297,7 @@
    "ok": true,
    "read": 1,
    "kept": 1,
-   "lastOk": "2026-12-23T09:10:09.318Z"
+   "lastOk": "2026-12-23T09:19:06.173Z"
   },
   {
    "id": "ashby-notion",
@@ -307,7 +306,7 @@
    "ok": true,
    "read": 1,
    "kept": 1,
-   "lastOk": "2026-12-23T09:10:09.318Z"
+   "lastOk": "2026-12-23T09:19:06.173Z"
   },
   {
    "id": "greenhouse-okx",
@@ -316,7 +315,7 @@
    "ok": true,
    "read": 11,
    "kept": 10,
-   "lastOk": "2026-12-23T09:10:09.318Z"
+   "lastOk": "2026-12-23T09:19:06.173Z"
   },
   {
    "id": "greenhouse-onxmaps",
@@ -325,7 +324,7 @@
    "ok": true,
    "read": 0,
    "kept": 0,
-   "lastOk": "2026-12-23T09:10:09.318Z"
+   "lastOk": "2026-12-23T09:19:06.173Z"
   },
   {
    "id": "ashby-openai",
@@ -334,7 +333,7 @@
    "ok": true,
    "read": 12,
    "kept": 12,
-   "lastOk": "2026-12-23T09:10:09.318Z"
+   "lastOk": "2026-12-23T09:19:06.173Z"
   },
   {
    "id": "opportunities-corners",
@@ -343,7 +342,7 @@
    "ok": true,
    "read": 0,
    "kept": 0,
-   "lastOk": "2026-12-23T09:10:09.318Z"
+   "lastOk": "2026-12-23T09:19:06.173Z"
   },
   {
    "id": "opportunities-for-africans",
@@ -352,7 +351,7 @@
    "ok": true,
    "read": 9,
    "kept": 1,
-   "lastOk": "2026-12-23T09:10:09.318Z"
+   "lastOk": "2026-12-23T09:19:06.173Z"
   },
   {
    "id": "opportunities-radar",
@@ -361,7 +360,7 @@
    "ok": true,
    "read": 5,
    "kept": 3,
-   "lastOk": "2026-12-23T09:10:09.318Z"
+   "lastOk": "2026-12-23T09:19:06.173Z"
   },
   {
    "id": "ashby-overstory",
@@ -370,7 +369,7 @@
    "ok": true,
    "read": 0,
    "kept": 0,
-   "lastOk": "2026-12-23T09:10:09.318Z"
+   "lastOk": "2026-12-23T09:19:06.173Z"
   },
   {
    "id": "lever-palantir",
@@ -379,7 +378,7 @@
    "ok": true,
    "read": 15,
    "kept": 13,
-   "lastOk": "2026-12-23T09:10:09.318Z"
+   "lastOk": "2026-12-23T09:19:06.173Z"
   },
   {
    "id": "ashby-perplexity",
@@ -388,7 +387,7 @@
    "ok": true,
    "read": 0,
    "kept": 0,
-   "lastOk": "2026-12-23T09:10:09.318Z"
+   "lastOk": "2026-12-23T09:19:06.173Z"
   },
   {
    "id": "greenhouse-pinterest",
@@ -397,7 +396,7 @@
    "ok": true,
    "read": 5,
    "kept": 5,
-   "lastOk": "2026-12-23T09:10:09.318Z"
+   "lastOk": "2026-12-23T09:19:06.173Z"
   },
   {
    "id": "greenhouse-planetlabs",
@@ -406,7 +405,7 @@
    "ok": true,
    "read": 4,
    "kept": 2,
-   "lastOk": "2026-12-23T09:10:09.318Z"
+   "lastOk": "2026-12-23T09:19:06.173Z"
   },
   {
    "id": "greenhouse-quaise",
@@ -415,7 +414,7 @@
    "ok": true,
    "read": 0,
    "kept": 0,
-   "lastOk": "2026-12-23T09:10:09.318Z"
+   "lastOk": "2026-12-23T09:19:06.173Z"
   },
   {
    "id": "greenhouse-reddit",
@@ -424,7 +423,7 @@
    "ok": true,
    "read": 1,
    "kept": 1,
-   "lastOk": "2026-12-23T09:10:09.318Z"
+   "lastOk": "2026-12-23T09:19:06.173Z"
   },
   {
    "id": "remoteok",
@@ -433,7 +432,7 @@
    "ok": true,
    "read": 3,
    "kept": 3,
-   "lastOk": "2026-12-23T09:10:09.318Z"
+   "lastOk": "2026-12-23T09:19:06.173Z"
   },
   {
    "id": "remotive",
@@ -442,7 +441,7 @@
    "ok": true,
    "read": 0,
    "kept": 0,
-   "lastOk": "2026-12-23T09:10:09.318Z"
+   "lastOk": "2026-12-23T09:19:06.173Z"
   },
   {
    "id": "greenhouse-samsara",
@@ -451,7 +450,7 @@
    "ok": true,
    "read": 1,
    "kept": 1,
-   "lastOk": "2026-12-23T09:10:09.318Z"
+   "lastOk": "2026-12-23T09:19:06.173Z"
   },
   {
    "id": "greenhouse-scaleai",
@@ -460,7 +459,7 @@
    "ok": true,
    "read": 1,
    "kept": 1,
-   "lastOk": "2026-12-23T09:10:09.318Z"
+   "lastOk": "2026-12-23T09:19:06.173Z"
   },
   {
    "id": "scholars4dev",
@@ -469,7 +468,7 @@
    "ok": true,
    "read": 2,
    "kept": 1,
-   "lastOk": "2026-12-23T09:10:09.318Z"
+   "lastOk": "2026-12-23T09:19:06.173Z"
   },
   {
    "id": "greenhouse-spire",
@@ -478,7 +477,7 @@
    "ok": true,
    "read": 0,
    "kept": 0,
-   "lastOk": "2026-12-23T09:10:09.318Z"
+   "lastOk": "2026-12-23T09:19:06.173Z"
   },
   {
    "id": "ashby-strava",
@@ -487,7 +486,7 @@
    "ok": true,
    "read": 1,
    "kept": 1,
-   "lastOk": "2026-12-23T09:10:09.318Z"
+   "lastOk": "2026-12-23T09:19:06.173Z"
   },
   {
    "id": "greenhouse-stripe",
@@ -496,7 +495,7 @@
    "ok": true,
    "read": 4,
    "kept": 4,
-   "lastOk": "2026-12-23T09:10:09.318Z"
+   "lastOk": "2026-12-23T09:19:06.173Z"
   },
   {
    "id": "ashby-sylvera",
@@ -505,7 +504,7 @@
    "ok": true,
    "read": 0,
    "kept": 0,
-   "lastOk": "2026-12-23T09:10:09.318Z"
+   "lastOk": "2026-12-23T09:19:06.173Z"
   },
   {
    "id": "greenhouse-tomorrow",
@@ -514,7 +513,7 @@
    "ok": true,
    "read": 0,
    "kept": 0,
-   "lastOk": "2026-12-23T09:10:09.318Z"
+   "lastOk": "2026-12-23T09:19:06.173Z"
   },
   {
    "id": "ashby-watershed",
@@ -523,7 +522,7 @@
    "ok": true,
    "read": 0,
    "kept": 0,
-   "lastOk": "2026-12-23T09:10:09.318Z"
+   "lastOk": "2026-12-23T09:19:06.173Z"
   },
   {
    "id": "greenhouse-waymo",
@@ -532,7 +531,7 @@
    "ok": true,
    "read": 15,
    "kept": 15,
-   "lastOk": "2026-12-23T09:10:09.318Z"
+   "lastOk": "2026-12-23T09:19:06.173Z"
   },
   {
    "id": "ashby-what3words",
@@ -541,7 +540,7 @@
    "ok": true,
    "read": 0,
    "kept": 0,
-   "lastOk": "2026-12-23T09:10:09.318Z"
+   "lastOk": "2026-12-23T09:19:06.173Z"
   },
   {
    "id": "greenhouse-flyzipline",
@@ -550,7 +549,7 @@
    "ok": true,
    "read": 8,
    "kept": 7,
-   "lastOk": "2026-12-23T09:10:09.318Z"
+   "lastOk": "2026-12-23T09:19:06.173Z"
   }
  ],
  "items": [
@@ -3010,21 +3009,21 @@
    "firstSeen": "2026-05-26"
   },
   {
-   "id": "greenhouse-databricks-company-careers-open-positions-job-gh-jid-8959902002",
+   "id": "greenhouse-databricks-company-careers-open-positions-job-gh-jid-8750820002",
    "source": "greenhouse-databricks",
    "sourceName": "Databricks",
    "kind": "job",
    "title": "Sr. Legal Counsel, International Public Sector Compliance",
    "org": "Databricks",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8959902002",
-   "location": "London, United Kingdom · Ireland",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8750820002",
+   "location": "Ireland · London, United Kingdom",
    "region": "UK & Ireland",
    "countries": [
-    "GB"
+    "IE"
    ],
    "remote": false,
    "summary": "",
-   "posted": "2026-11-24",
+   "posted": "2026-08-28",
    "deadline": null,
    "deadlineState": "unknown",
    "reopens": null,
@@ -3041,21 +3040,21 @@
    "pays": [
     {
      "tier": "field",
-     "min": 88750,
-     "mid": 99000,
-     "max": 111500,
-     "currency": "GBP",
+     "min": 114000,
+     "mid": null,
+     "max": 146000,
+     "currency": "EUR",
      "period": "year",
      "basis": "base",
-     "country": "GB",
-     "source": "Robert Half UK Salary Guide 2027",
-     "sourceUrl": "https://www.roberthalf.com/gb/en/insights/salary-guide/legal",
+     "country": "IE",
+     "source": "Morgan McKinley Ireland 2027 Salary Guide",
+     "sourceUrl": "https://www.morganmckinley.com/ie/salary-guide/legal-risk-compliance/permanent-salaries",
      "sourceDate": "2026",
-     "note": "25th / 50th / 75th percentile. In-house (commerce and industry), Senior Legal Counsel; excludes bonus.",
+     "note": "In-House Lawyer, Dublin, 5+ years.",
      "old": false,
      "hkd": {
-      "min": 889000,
-      "max": 1117000
+      "min": 956000,
+      "max": 1224000
      }
     }
    ],
@@ -3066,7 +3065,7 @@
     },
     "bno": {
      "v": "check",
-     "why": "UK role: someone holding the BN(O) visa can work without employer sponsorship. BN(O) status alone is not enough."
+     "why": "BN(O) status gives no extra work rights outside the UK."
     }
    },
    "selectsBy": null,
@@ -3083,7 +3082,7 @@
      ]
     }
    },
-   "firstSeen": "2026-11-24"
+   "firstSeen": "2026-12-23"
   },
   {
    "id": "govai-uk-fellowship",
@@ -3337,6 +3336,62 @@
    "firstSeen": "2026-10-15"
   },
   {
+   "id": "jobs-ac-uk-ntship-solving-the-puzzle-of-contrasting-arctic-and-antarctic-sea-ice-",
+   "source": "jobs-ac-uk",
+   "sourceName": "jobs.ac.uk",
+   "kind": "phd",
+   "title": "PhD Studentship: Solving the puzzle of contrasting Arctic and Antarctic sea ice changes",
+   "org": "University of Exeter",
+   "url": "https://www.jobs.ac.uk/job/DTQ422/phd-studentship-solving-the-puzzle-of-contrasting-arctic-and-antarctic-sea-ice-changes",
+   "location": "Exeter",
+   "region": "UK & Ireland",
+   "countries": [
+    "GB"
+   ],
+   "remote": false,
+   "summary": "Mathematics and Statistics. For eligible students the studentship will cover home tuition fees plus an annual tax-free stipend.",
+   "posted": "2026-11-13",
+   "deadline": "2027-01-07",
+   "deadlineState": "open",
+   "reopens": null,
+   "cost": "partial",
+   "costNote": "Funding covers UK home-rate fees only; the international difference may be yours to pay.",
+   "duration": "unknown",
+   "womenOnly": false,
+   "sponsorship": null,
+   "flags": [],
+   "topics": [
+    "polar",
+    "glacier"
+   ],
+   "pays": [],
+   "eligibility": {
+    "hksar": {
+     "v": "check",
+     "why": "The listing does not settle this. Check the official page."
+    },
+    "bno": {
+     "v": "check",
+     "why": "The listing does not settle this. Check the official page."
+    }
+   },
+   "selectsBy": null,
+   "polar": false,
+   "sourceUrl": null,
+   "checked": null,
+   "scores": {
+    "B": {
+     "score": 78,
+     "why": [
+      "Glaciers",
+      "Polar",
+      "PhD route"
+     ]
+    }
+   },
+   "firstSeen": "2026-12-23"
+  },
+  {
    "id": "jirp-faculty",
    "source": "curated",
    "sourceName": "Hand-checked list",
@@ -3465,6 +3520,79 @@
     }
    },
    "firstSeen": "2026-06-18"
+  },
+  {
+   "id": "greenhouse-anthropic-anthropic-jobs-5515838008",
+   "source": "greenhouse-anthropic",
+   "sourceName": "Anthropic",
+   "kind": "job",
+   "title": "Privacy Governance Lead",
+   "org": "Anthropic",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5515838008",
+   "location": "Dublin, IE · San Francisco, CA",
+   "region": "UK & Ireland",
+   "countries": [
+    "IE"
+   ],
+   "remote": false,
+   "summary": "",
+   "posted": "2026-12-21",
+   "deadline": null,
+   "deadlineState": "unknown",
+   "reopens": null,
+   "cost": "na",
+   "costNote": null,
+   "duration": "permanent",
+   "womenOnly": false,
+   "sponsorship": "yes",
+   "flags": [],
+   "topics": [
+    "ai-governance",
+    "law",
+    "tech",
+    "leadership",
+    "nature"
+   ],
+   "pays": [
+    {
+     "tier": "stated",
+     "min": 200000,
+     "max": 255000,
+     "currency": "EUR",
+     "period": "year",
+     "hkd": {
+      "min": 1676000,
+      "max": 2137000
+     },
+     "note": "Range shown is for Dublin, IE; other locations differ."
+    }
+   ],
+   "eligibility": {
+    "hksar": {
+     "v": "check",
+     "why": "The advert says visa sponsorship is available."
+    },
+    "bno": {
+     "v": "check",
+     "why": "BN(O) status gives no extra work rights outside the UK."
+    }
+   },
+   "selectsBy": null,
+   "polar": false,
+   "sourceUrl": null,
+   "checked": null,
+   "scores": {
+    "A": {
+     "score": 77,
+     "why": [
+      "Related role",
+      "Well-known brand",
+      "Says it sponsors visas",
+      "Common-law location"
+     ]
+    }
+   },
+   "firstSeen": "2026-12-23"
   },
   {
    "id": "ashby-cohere-cohere-0bc4957d-5504-417f-89d3-65cd3c843ac1",
@@ -4869,21 +4997,21 @@
    "firstSeen": "2026-12-21"
   },
   {
-   "id": "greenhouse-datadog-detail-8398016-gh-jid-8398016",
+   "id": "greenhouse-datadog-detail-7905276-gh-jid-7905276",
    "source": "greenhouse-datadog",
    "sourceName": "Datadog",
    "kind": "job",
    "title": "Senior Commercial Counsel",
    "org": "Datadog",
-   "url": "https://careers.datadoghq.com/detail/8398016/?gh_jid=8398016",
-   "location": "Melbourne, Australia · Singapore, Singapore",
-   "region": "Oceania",
+   "url": "https://careers.datadoghq.com/detail/7905276/?gh_jid=7905276",
+   "location": "Singapore, Singapore · Melbourne, Australia",
+   "region": "Asia",
    "countries": [
-    "AU"
+    "SG"
    ],
    "remote": false,
    "summary": "",
-   "posted": "2026-11-19",
+   "posted": "2026-05-12",
    "deadline": null,
    "deadlineState": "unknown",
    "reopens": null,
@@ -4903,21 +5031,21 @@
    "pays": [
     {
      "tier": "field",
-     "min": 170000,
-     "mid": 197500,
-     "max": 225000,
-     "currency": "AUD",
-     "period": "year",
+     "min": 7000,
+     "mid": 12423,
+     "max": 19758,
+     "currency": "SGD",
+     "period": "month",
      "basis": "base",
-     "country": "AU",
-     "source": "Robert Walters Australia and New Zealand Salary Guide 2026",
-     "sourceUrl": "https://www.robertwalters.com.au/content/dam/robert-walters-redesign/country/australia/files/salary-survey/salary-guide-2026.pdf",
-     "sourceDate": "2026",
-     "note": "Low / average / high. In-house counsel, 8 years PQE, New South Wales (p.153). Excludes superannuation and bonus.",
-     "old": false,
+     "country": "SG",
+     "source": "Singapore Ministry of Manpower Occupational Wages, June 2025",
+     "sourceUrl": "https://stats.mom.gov.sg/Pages/Occupational-Wages-Tables2025.aspx",
+     "sourceDate": "2025-06",
+     "note": "25th / 50th / 75th percentile. In-house legal counsel, basic wage. Gross wage: 7,083 / 13,000 / 20,000.",
+     "old": true,
      "hkd": {
-      "min": 866000,
-      "max": 1146000
+      "min": 506000,
+      "max": 1428000
      }
     }
    ],
@@ -4944,7 +5072,7 @@
      ]
     }
    },
-   "firstSeen": "2026-11-19"
+   "firstSeen": "2026-12-23"
   },
   {
    "id": "chevening-hong-kong",
@@ -6854,78 +6982,6 @@
    "firstSeen": "2026-12-16"
   },
   {
-   "id": "greenhouse-anthropic-anthropic-jobs-5515831008",
-   "source": "greenhouse-anthropic",
-   "sourceName": "Anthropic",
-   "kind": "job",
-   "title": "Privacy Governance Lead",
-   "org": "Anthropic",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5515831008",
-   "location": "San Francisco, CA · Dublin, IE",
-   "region": "Americas",
-   "countries": [
-    "US"
-   ],
-   "remote": false,
-   "summary": "",
-   "posted": "2026-12-21",
-   "deadline": null,
-   "deadlineState": "unknown",
-   "reopens": null,
-   "cost": "na",
-   "costNote": null,
-   "duration": "permanent",
-   "womenOnly": false,
-   "sponsorship": "yes",
-   "flags": [],
-   "topics": [
-    "ai-governance",
-    "law",
-    "tech",
-    "leadership",
-    "nature"
-   ],
-   "pays": [
-    {
-     "tier": "stated",
-     "min": 270000,
-     "max": 345000,
-     "currency": "USD",
-     "period": "year",
-     "hkd": {
-      "min": 2115000,
-      "max": 2703000
-     },
-     "note": "Range shown is for San Francisco, CA; other locations differ."
-    }
-   ],
-   "eligibility": {
-    "hksar": {
-     "v": "check",
-     "why": "The advert says visa sponsorship is available."
-    },
-    "bno": {
-     "v": "check",
-     "why": "BN(O) status gives no extra work rights outside the UK."
-    }
-   },
-   "selectsBy": null,
-   "polar": false,
-   "sourceUrl": null,
-   "checked": null,
-   "scores": {
-    "A": {
-     "score": 69,
-     "why": [
-      "Related role",
-      "Well-known brand",
-      "Says it sponsors visas"
-     ]
-    }
-   },
-   "firstSeen": "2026-12-21"
-  },
-  {
    "id": "greenhouse-anthropic-anthropic-jobs-5498210008",
    "source": "greenhouse-anthropic",
    "sourceName": "Anthropic",
@@ -8363,6 +8419,62 @@
    "firstSeen": "2026-11-13"
   },
   {
+   "id": "jobs-ac-uk-ntship-leopard-seal-migration-as-an-early-warning-signal-of-antarctic-",
+   "source": "jobs-ac-uk",
+   "sourceName": "jobs.ac.uk",
+   "kind": "phd",
+   "title": "PhD Studentship: Leopard Seal Migration as an Early-warning Signal of Antarctic Ecosystem Change",
+   "org": "University of Exeter",
+   "url": "https://www.jobs.ac.uk/job/DTQ194/phd-studentship-leopard-seal-migration-as-an-early-warning-signal-of-antarctic-ecosystem-change",
+   "location": "Devon, Exeter",
+   "region": "UK & Ireland",
+   "countries": [
+    "GB"
+   ],
+   "remote": false,
+   "summary": "Ecology and Conservation. For eligible students the studentship will cover home tuition fees plus an annual tax-free stipend",
+   "posted": "2026-11-12",
+   "deadline": "2027-01-07",
+   "deadlineState": "open",
+   "reopens": null,
+   "cost": "partial",
+   "costNote": "Funding covers UK home-rate fees only; the international difference may be yours to pay.",
+   "duration": "unknown",
+   "womenOnly": false,
+   "sponsorship": null,
+   "flags": [],
+   "topics": [
+    "polar",
+    "conservation"
+   ],
+   "pays": [],
+   "eligibility": {
+    "hksar": {
+     "v": "check",
+     "why": "The listing does not settle this. Check the official page."
+    },
+    "bno": {
+     "v": "check",
+     "why": "The listing does not settle this. Check the official page."
+    }
+   },
+   "selectsBy": null,
+   "polar": false,
+   "sourceUrl": null,
+   "checked": null,
+   "scores": {
+    "B": {
+     "score": 66,
+     "why": [
+      "Polar",
+      "Conservation",
+      "PhD route"
+     ]
+    }
+   },
+   "firstSeen": "2026-12-23"
+  },
+  {
    "id": "rgs-journey-in-audio",
    "source": "curated",
    "sourceName": "Hand-checked list",
@@ -9081,6 +9193,83 @@
     }
    },
    "firstSeen": "2026-12-04"
+  },
+  {
+   "id": "greenhouse-mongodb-careers-job-gh-jid-8403226",
+   "source": "greenhouse-mongodb",
+   "sourceName": "MongoDB",
+   "kind": "job",
+   "title": "(Senior) Legal Counsel",
+   "org": "MongoDB",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8403226",
+   "location": "Singapore · Tokyo",
+   "region": "Asia",
+   "countries": [
+    "SG"
+   ],
+   "remote": false,
+   "summary": "",
+   "posted": "2026-11-24",
+   "deadline": null,
+   "deadlineState": "unknown",
+   "reopens": null,
+   "cost": "na",
+   "costNote": null,
+   "duration": "permanent",
+   "womenOnly": false,
+   "sponsorship": "unknown",
+   "flags": [],
+   "topics": [
+    "law",
+    "tech",
+    "leadership",
+    "nature"
+   ],
+   "pays": [
+    {
+     "tier": "field",
+     "min": 7000,
+     "mid": 12423,
+     "max": 19758,
+     "currency": "SGD",
+     "period": "month",
+     "basis": "base",
+     "country": "SG",
+     "source": "Singapore Ministry of Manpower Occupational Wages, June 2025",
+     "sourceUrl": "https://stats.mom.gov.sg/Pages/Occupational-Wages-Tables2025.aspx",
+     "sourceDate": "2025-06",
+     "note": "25th / 50th / 75th percentile. In-house legal counsel, basic wage. Gross wage: 7,083 / 13,000 / 20,000.",
+     "old": true,
+     "hkd": {
+      "min": 506000,
+      "max": 1428000
+     }
+    }
+   ],
+   "eligibility": {
+    "hksar": {
+     "v": "check",
+     "why": "The advert does not settle whether it sponsors a visa."
+    },
+    "bno": {
+     "v": "check",
+     "why": "BN(O) status gives no extra work rights outside the UK."
+    }
+   },
+   "selectsBy": null,
+   "polar": false,
+   "sourceUrl": null,
+   "checked": null,
+   "scores": {
+    "A": {
+     "score": 64,
+     "why": [
+      "Role matches",
+      "Common-law location"
+     ]
+    }
+   },
+   "firstSeen": "2026-12-23"
   },
   {
    "id": "mind-life-summer-research-institute-2027",
@@ -11414,93 +11603,17 @@
    "firstSeen": "2026-12-17"
   },
   {
-   "id": "greenhouse-mongodb-careers-job-gh-jid-8461651",
-   "source": "greenhouse-mongodb",
-   "sourceName": "MongoDB",
-   "kind": "job",
-   "title": "(Senior) Legal Counsel",
-   "org": "MongoDB",
-   "url": "https://www.mongodb.com/careers/job/?gh_jid=8461651",
-   "location": "Tokyo · Singapore",
-   "region": "Asia",
-   "countries": [
-    "JP"
-   ],
-   "remote": false,
-   "summary": "",
-   "posted": "2026-12-11",
-   "deadline": null,
-   "deadlineState": "unknown",
-   "reopens": null,
-   "cost": "na",
-   "costNote": null,
-   "duration": "permanent",
-   "womenOnly": false,
-   "sponsorship": "unknown",
-   "flags": [],
-   "topics": [
-    "law",
-    "tech",
-    "leadership",
-    "nature"
-   ],
-   "pays": [
-    {
-     "tier": "field",
-     "min": 15000000,
-     "mid": 22000000,
-     "max": 29000000,
-     "currency": "JPY",
-     "period": "year",
-     "basis": "base",
-     "country": "JP",
-     "source": "Morgan McKinley Japan Salary Guide",
-     "sourceUrl": "https://www.morganmckinley.com/jp/salary-guide/legal-risk-compliance/permanent-salaries",
-     "sourceDate": "2026",
-     "note": "Low / median / high. In-house Senior Counsel, Tokyo. Base or total not stated on the page; treated as base.",
-     "old": false,
-     "hkd": {
-      "min": 727000,
-      "max": 1406000
-     }
-    }
-   ],
-   "eligibility": {
-    "hksar": {
-     "v": "check",
-     "why": "The advert does not settle whether it sponsors a visa."
-    },
-    "bno": {
-     "v": "check",
-     "why": "BN(O) status gives no extra work rights outside the UK."
-    }
-   },
-   "selectsBy": null,
-   "polar": false,
-   "sourceUrl": null,
-   "checked": null,
-   "scores": {
-    "A": {
-     "score": 56,
-     "why": [
-      "Role matches"
-     ]
-    }
-   },
-   "firstSeen": "2026-12-11"
-  },
-  {
-   "id": "greenhouse-elastic-jobs-gh-jid-8495652-gh-jid-8495652",
+   "id": "greenhouse-elastic-jobs-gh-jid-8496639-gh-jid-8496639",
    "source": "greenhouse-elastic",
    "sourceName": "Elastic",
    "kind": "job",
    "title": "Senior Procurement Attorney",
    "org": "Elastic",
-   "url": "https://jobs.elastic.co/jobs?gh_jid=8495652&gh_jid=8495652",
-   "location": "United States · Canada",
+   "url": "https://jobs.elastic.co/jobs?gh_jid=8496639&gh_jid=8496639",
+   "location": "Canada · United States",
    "region": "Americas",
    "countries": [
-    "US"
+    "CA"
    ],
    "remote": false,
    "summary": "",
@@ -11522,15 +11635,15 @@
    "pays": [
     {
      "tier": "stated",
-     "min": 153800,
-     "max": 292000,
-     "currency": "USD",
+     "min": 141400,
+     "max": 223700,
+     "currency": "CAD",
      "period": "year",
-     "note": "The advert lists several ranges, usually by location.",
      "hkd": {
-      "min": 1205000,
-      "max": 2287000
-     }
+      "min": 772000,
+      "max": 1221000
+     },
+     "note": "Range shown is for Canada; other locations differ."
     }
    ],
    "eligibility": {
@@ -11555,7 +11668,7 @@
      ]
     }
    },
-   "firstSeen": "2026-12-16"
+   "firstSeen": "2026-12-23"
   },
   {
    "id": "ashby-iceye-iceye-6aa73d7d-a8b0-40ee-8a02-03c909160d96",
@@ -11810,6 +11923,62 @@
     }
    },
    "firstSeen": "2026-12-20"
+  },
+  {
+   "id": "jobs-ac-uk-ntship-centa-2027-b24-reconstructing-plio-pleistocene-ice-sheet-evolut",
+   "source": "jobs-ac-uk",
+   "sourceName": "jobs.ac.uk",
+   "kind": "phd",
+   "title": "PhD Studentship: CENTA 2027-B24 Reconstructing Plio-Pleistocene Ice-Sheet Evolution in the North Sea Basin Using Paleomagnetism and Magnetic Fabric",
+   "org": "University of Birmingham",
+   "url": "https://www.jobs.ac.uk/job/DTR050/phd-studentship-centa-2027-b24-reconstructing-plio-pleistocene-ice-sheet-evolution-in-the-north-sea-basin-using-paleomagnetism-and-magnetic-fabric",
+   "location": "Birmingham",
+   "region": "UK & Ireland",
+   "countries": [
+    "GB"
+   ],
+   "remote": false,
+   "summary": "School of Geography, Earth and Environmental Sciences. Not Specified",
+   "posted": "2026-11-16",
+   "deadline": "2027-01-06",
+   "deadlineState": "closing",
+   "reopens": null,
+   "cost": "unknown",
+   "costNote": null,
+   "duration": "unknown",
+   "womenOnly": false,
+   "sponsorship": null,
+   "flags": [],
+   "topics": [
+    "geology",
+    "nature"
+   ],
+   "pays": [],
+   "eligibility": {
+    "hksar": {
+     "v": "check",
+     "why": "The listing does not settle this. Check the official page."
+    },
+    "bno": {
+     "v": "check",
+     "why": "The listing does not settle this. Check the official page."
+    }
+   },
+   "selectsBy": null,
+   "polar": false,
+   "sourceUrl": null,
+   "checked": null,
+   "scores": {
+    "B": {
+     "score": 56,
+     "why": [
+      "Geology",
+      "Nature / climate",
+      "PhD route"
+     ]
+    }
+   },
+   "firstSeen": "2026-12-23"
   },
   {
    "id": "egu-on-in-earth-observation-of-water-and-energy-fluxes-during-droughts-and",
@@ -12852,17 +13021,17 @@
    "firstSeen": "2026-09-28"
   },
   {
-   "id": "greenhouse-airbnb-positions-8358646-gh-jid-8358646",
+   "id": "greenhouse-airbnb-positions-8358671-gh-jid-8358671",
    "source": "greenhouse-airbnb",
    "sourceName": "Airbnb",
    "kind": "job",
    "title": "Regulatory Strategy and Operations Lead, Cities",
    "org": "Airbnb",
-   "url": "https://careers.airbnb.com/positions/8358646?gh_jid=8358646",
-   "location": "London, United Kingdom · Dublin, Ireland",
+   "url": "https://careers.airbnb.com/positions/8358671?gh_jid=8358671",
+   "location": "Dublin, Ireland · London, United Kingdom",
    "region": "UK & Ireland",
    "countries": [
-    "GB"
+    "IE"
    ],
    "remote": false,
    "summary": "",
@@ -12878,21 +13047,22 @@
    "flags": [],
    "topics": [
     "law",
+    "psychology",
     "leadership",
     "nature"
    ],
    "pays": [
     {
      "tier": "stated",
-     "min": 94000,
-     "max": 108000,
-     "currency": "GBP",
+     "min": 102000,
+     "max": 128000,
+     "currency": "EUR",
      "period": "year",
      "hkd": {
-      "min": 942000,
-      "max": 1082000
+      "min": 855000,
+      "max": 1073000
      },
-     "note": "Range shown is for London, United Kingdom; other locations differ."
+     "note": "Range shown is for Dublin, Ireland; other locations differ."
     }
    ],
    "eligibility": {
@@ -12902,7 +13072,7 @@
     },
     "bno": {
      "v": "check",
-     "why": "UK role: someone holding the BN(O) visa can work without employer sponsorship. BN(O) status alone is not enough."
+     "why": "BN(O) status gives no extra work rights outside the UK."
     }
    },
    "selectsBy": null,
@@ -12919,7 +13089,7 @@
      ]
     }
    },
-   "firstSeen": "2026-11-06"
+   "firstSeen": "2026-12-23"
   },
   {
    "id": "greenhouse-waymo-jobs-gh-jid-8413086",
@@ -13167,6 +13337,76 @@
     }
    },
    "firstSeen": "2000-01-01"
+  },
+  {
+   "id": "jobs-ac-uk-associate-in-machine-learning-and-remote-sensing-of-icebergs-and-ice-m",
+   "source": "jobs-ac-uk",
+   "sourceName": "jobs.ac.uk",
+   "kind": "job",
+   "title": "Research Associate in Machine Learning & Remote Sensing of Icebergs and Ice Mélange",
+   "org": "University of Sheffield",
+   "url": "https://www.jobs.ac.uk/job/DTZ470/research-associate-in-machine-learning-and-remote-sensing-of-icebergs-and-ice-mlange",
+   "location": "Sheffield, Hybrid",
+   "region": "UK & Ireland",
+   "countries": [
+    "GB"
+   ],
+   "remote": true,
+   "summary": "School of Geography & Planning. £39,560 to £48,337 per annum depending on experience",
+   "posted": "2026-12-16",
+   "deadline": "2027-02-05",
+   "deadlineState": "open",
+   "reopens": null,
+   "cost": "na",
+   "costNote": null,
+   "duration": "permanent",
+   "womenOnly": false,
+   "sponsorship": "unknown",
+   "flags": [
+    "Usually needs a PhD"
+   ],
+   "topics": [
+    "glacier",
+    "gis"
+   ],
+   "pays": [
+    {
+     "tier": "stated",
+     "min": 39560,
+     "max": 48337,
+     "currency": "GBP",
+     "period": "year",
+     "hkd": {
+      "min": 396000,
+      "max": 484000
+     }
+    }
+   ],
+   "eligibility": {
+    "hksar": {
+     "v": "check",
+     "why": "The advert does not settle whether it sponsors a visa."
+    },
+    "bno": {
+     "v": "check",
+     "why": "UK role: someone holding the BN(O) visa can work without employer sponsorship. BN(O) status alone is not enough."
+    }
+   },
+   "selectsBy": null,
+   "polar": false,
+   "sourceUrl": null,
+   "checked": null,
+   "scores": {
+    "B": {
+     "score": 52,
+     "why": [
+      "Role matches",
+      "Remote or hybrid",
+      "Usually needs a PhD"
+     ]
+    }
+   },
+   "firstSeen": "2026-12-23"
   },
   {
    "id": "eisenhower-global-program",
@@ -13455,21 +13695,21 @@
    "firstSeen": "2026-11-05"
   },
   {
-   "id": "greenhouse-lyft-job-board-lyft-job-8965930002-gh-jid-8965930002",
+   "id": "greenhouse-lyft-job-board-lyft-job-8984326002-gh-jid-8984326002",
    "source": "greenhouse-lyft",
    "sourceName": "Lyft",
    "kind": "job",
    "title": "Associate Counsel, Corporate",
    "org": "Lyft",
-   "url": "https://app.careerpuck.com/job-board/lyft/job/8965930002?gh_jid=8965930002",
-   "location": "Nashville, TN · Houston, TX · Dallas, TX · Philadelphia, PA",
+   "url": "https://app.careerpuck.com/job-board/lyft/job/8984326002?gh_jid=8984326002",
+   "location": "Houston, TX · Nashville, TN · Philadelphia, PA · Dallas, TX",
    "region": "Americas",
    "countries": [
     "US"
    ],
    "remote": false,
    "summary": "",
-   "posted": "2026-11-30",
+   "posted": "2026-12-11",
    "deadline": null,
    "deadlineState": "unknown",
    "reopens": null,
@@ -13523,7 +13763,7 @@
      ]
     }
    },
-   "firstSeen": "2026-11-30"
+   "firstSeen": "2026-12-23"
   },
   {
    "id": "archelon-sea-turtles-2027",
@@ -14974,7 +15214,7 @@
    "title": "Counsel, Patents & IP",
    "org": "Lyft",
    "url": "https://app.careerpuck.com/job-board/lyft/job/8943182002?gh_jid=8943182002",
-   "location": "Houston, TX · Washington, DC · Philadelphia, PA · Dallas-Fort Worth · Nashville, TN · Seattle, WA",
+   "location": "Houston, TX · Seattle, WA · Dallas-Fort Worth · Nashville, TN · Philadelphia, PA · Washington, DC",
    "region": "Americas",
    "countries": [
     "US"
