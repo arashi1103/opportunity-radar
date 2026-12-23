@@ -1,0 +1,65 @@
+{
+ "checked": "2026-12-23",
+ "facts": [
+  {
+   "heading": "Status and visa are different",
+   "text": "BN(O) status does not include a visa: you must apply for the BN(O) visa to live in the UK. The visa allows study and almost any work (not professional sport or coaching), but usually not public funds.",
+   "sourceUrl": "https://www.gov.uk/british-national-overseas-bno-visa",
+   "sourceName": "GOV.UK: BN(O) visa"
+  },
+  {
+   "heading": "Settlement still takes five years",
+   "text": "The Government's 2026 response on earned settlement keeps settlement after five years for BN(O) visa holders. It also says they will have to meet tougher criminality rules and B2 English unless exempt; the start date for BN(O) was not confirmed in the sources read.",
+   "sourceUrl": "https://assets.publishing.service.gov.uk/media/6ae90b0e5b14ba0182a272a4/A_Fairer_Pathway_to_Settlement_-_Government_response_to_the_consultation.pdf",
+   "sourceName": "Home Office: A Fairer Pathway to Settlement, consultation response"
+  },
+  {
+   "heading": "England: international fees until settled",
+   "text": "In England, BN(O) visa holders qualify for home fees and student finance only once they are settled and have three years of ordinary residence. This comes from a March 2024 Government reply, and the university makes the final decision.",
+   "sourceUrl": "https://petition.parliament.uk/petitions/653888",
+   "sourceName": "UK Government response, UK Parliament petitions"
+  },
+  {
+   "heading": "Scotland can be more generous",
+   "text": "Since August 2023, people with unexpired leave to enter or remain can get home fees in Scotland after three years living in the UK, if they are ordinarily resident in Scotland and did not move there to study. The University of Glasgow lists BN(O) visas as an example, but asks for residence in Scotland since August 2024 for 2027 entry.",
+   "sourceUrl": "https://www.gla.ac.uk/study/feestatus/",
+   "sourceName": "University of Glasgow: fee status"
+  },
+  {
+   "heading": "UKRI-funded PhDs: usually international",
+   "text": "UKRI guidance counts someone as Home if they are a UK national meeting residence rules, or have settled status or indefinite leave. BN(O) is not mentioned, so a visa holder without settlement would normally be treated as international, but the university decides. International students can still be funded, with possible fee gaps.",
+   "sourceUrl": "https://www.ukri.org/wp-content/uploads/2022/04/UKRI-021122-TrainingGrantTermsAndConditionsGuidance.pdf",
+   "sourceName": "UKRI training grant guidance (2022 version; check for a newer one)"
+  },
+  {
+   "heading": "Chevening is open from Hong Kong",
+   "text": "Chevening bars British and dual British citizens, but makes an exception for BN(O) holders who apply from Hong Kong. You cannot be living in the UK when you apply, and the 2027-28 round is now closed.",
+   "sourceUrl": "https://www.chevening.org/scholarships/eligibility/",
+   "sourceName": "Chevening eligibility criteria"
+  },
+  {
+   "heading": "Not a \"UK national\" for Civil Service jobs",
+   "text": "The Civil Service definition of UK national lists British citizens, certain British subjects and British Overseas Territories citizens, not BN(O). Reserved posts are for UK nationals only. The rules do not spell out the BN(O) position for other posts, so check each advert.",
+   "sourceUrl": "https://www.gov.uk/government/publications/nationality-rules/civil-service-nationality-rules-html",
+   "sourceName": "GOV.UK: Civil Service nationality rules"
+  },
+  {
+   "heading": "British Antarctic Survey: right to work is the test",
+   "text": "UKRI, the parent body of the British Antarctic Survey, requires the legal right to work in the UK and does not mention BN(O). A BN(O) visa gives that right, but status alone does not. The Survey's own jobs pages could not be read, so check each vacancy.",
+   "sourceUrl": "https://www.ukri.org/who-we-are/work-for-us/working-at-ukri/our-employment-policies/right-to-work-in-the-uk-guidance-for-candidates/",
+   "sourceName": "UKRI: right to work guidance for candidates"
+  },
+  {
+   "heading": "Polar trips: permits follow the expedition",
+   "text": "UK Antarctic permits depend on where the expedition is organised, where it last departs from and the ship or aircraft used. The guidance sets no BN(O) rule, and tour operators usually arrange permits. Individual fellowships and jobs can still have nationality rules.",
+   "sourceUrl": "https://www.gov.uk/guidance/visits-to-antarctica-how-to-apply-for-a-permit",
+   "sourceName": "GOV.UK: Visiting Antarctica"
+  },
+  {
+   "heading": "Not accepted for Hong Kong travel or ID",
+   "text": "Since 31 January 2021, China and the Hong Kong Government have not recognised the BN(O) passport as a valid travel document or proof of identity. Use a Hong Kong identity card or HKSAR passport at the Hong Kong border.",
+   "sourceUrl": "https://www.info.gov.hk/gia/general/202101/29/P2021012900763.htm",
+   "sourceName": "HKSAR Government press release"
+  }
+ ]
+}

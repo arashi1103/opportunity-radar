@@ -1,0 +1,2063 @@
+[
+ {
+  "id": "lawai-summer-research-fellowship-2027",
+  "title": "LawAI Summer Research Fellowship 2027",
+  "org": "Institute for Law & AI",
+  "url": "https://law-ai.org/summer-research-fellowships/",
+  "category": "fellowship",
+  "topics": [
+   "ai-governance",
+   "law",
+   "tech"
+  ],
+  "audience": [
+   "A"
+  ],
+  "summary": "About 10 weeks of paid AI-law research in summer 2027, with EU Law, Legal Frontiers and US tracks. The site blocks automated reading; its search listing shows a 29 January 2027 deadline, so confirm it there first.",
+  "location": "Remote-first, with Cambridge (UK) or Washington DC options; US track in DC",
+  "deadline": null,
+  "deadlineStatus": "unknown",
+  "reopens": "LawAI’s search listing says 29 Jan 2027. Its page could not be opened, so confirm.",
+  "cost": "full",
+  "costNote": "Paid. Search listings of the official page show £1,000 a week (EU Law) and US$2,000 a week (US). Not confirmed on the page itself.",
+  "duration": "2w-3m",
+  "womenOnly": false,
+  "studentOnly": false,
+  "pay": null,
+  "selectsBy": "unknown",
+  "eligibility": {
+   "hksar": {
+    "v": "check",
+    "why": "Could not open the official page to read the eligibility or visa rules. Confirm with LawAI."
+   },
+   "bno": {
+    "v": "check",
+    "why": "Same as for HKSAR. A BN(O) visa may help for in-person time in Cambridge."
+   }
+  },
+  "polar": false,
+  "sourceUrl": "https://law-ai.org/summer-research-fellowships/",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "govai-uk-fellowship",
+  "title": "GovAI UK Seasonal Fellowship (Applied and Research tracks)",
+  "org": "Centre for the Governance of AI",
+  "url": "https://www.governance.ai/opportunities",
+  "category": "fellowship",
+  "topics": [
+   "ai-governance",
+   "tech",
+   "law"
+  ],
+  "audience": [
+   "A"
+  ],
+  "summary": "Three months in London on an AI governance project with expert guidance. The Applied track suits practitioners. The summer 2027 round has closed; summer and winter rounds recur.",
+  "location": "London, UK",
+  "deadline": null,
+  "deadlineStatus": "closed-recurring",
+  "reopens": "Two rounds a year (summer and winter). Watch for the next winter round around mid-2027",
+  "cost": "full",
+  "costNote": "£14,000 salary for three months, support for travel to London and weekday lunches. Housing is not listed.",
+  "duration": "2w-3m",
+  "womenOnly": false,
+  "studentOnly": false,
+  "pay": {
+   "min": 14000,
+   "max": 14000,
+   "currency": "GBP",
+   "period": "total"
+  },
+  "selectsBy": "none",
+  "eligibility": {
+   "hksar": {
+    "v": "yes",
+    "why": "Applications are accepted from anywhere in the world, and GovAI can sponsor temporary work visas."
+   },
+   "bno": {
+    "v": "yes",
+    "why": "Accepted from anywhere. A BN(O) visa already gives UK work rights, so sponsorship should not be needed."
+   }
+  },
+  "polar": false,
+  "sourceUrl": "https://www.governance.ai/post/uk-summer-fellowship-2027-applied-track",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "iaps-ai-policy-fellowship",
+  "title": "IAPS AI Policy Fellowship",
+  "org": "Institute for AI Policy and Strategy",
+  "url": "https://www.iaps.ai/fellowship",
+  "category": "fellowship",
+  "topics": [
+   "ai-governance",
+   "tech"
+  ],
+  "audience": [
+   "A"
+  ],
+  "summary": "Three-month full-time AI policy fellowship for professionals from varied backgrounds, starting with two weeks in Washington DC. Remote work is possible afterwards. Spring 2027 is closed.",
+  "location": "Washington DC for two weeks, then DC, London or remote",
+  "deadline": null,
+  "deadlineStatus": "closed-recurring",
+  "reopens": null,
+  "cost": "full",
+  "costNote": "US$18,000 (Fellow) or US$24,000 (Senior Fellow), plus support for travel and accommodation for the two weeks in DC.",
+  "duration": "2w-3m",
+  "womenOnly": false,
+  "studentOnly": false,
+  "pay": {
+   "min": 18000,
+   "max": 24000,
+   "currency": "USD",
+   "period": "total"
+  },
+  "selectsBy": "residence",
+  "eligibility": {
+   "hksar": {
+    "v": "check",
+    "why": "Remote fellows are hired in many countries with some exceptions, so ask about Hong Kong. No US or UK work visas are provided."
+   },
+   "bno": {
+    "v": "check",
+    "why": "IAPS does not sponsor UK visas. Someone already in the UK on a BN(O) visa could ask about the London track."
+   }
+  },
+  "polar": false,
+  "sourceUrl": "https://www.iaps.ai/fellowship",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "pivotal-ai-safety-fellowship",
+  "title": "Pivotal AI Safety Fellowship",
+  "org": "Pivotal Research",
+  "url": "https://www.pivotal-research.org/fellowships/ai-safety-fellowship",
+  "category": "fellowship",
+  "topics": [
+   "ai-governance",
+   "tech"
+  ],
+  "audience": [
+   "A"
+  ],
+  "summary": "15 weeks of mentored AI safety research in London, including governance projects. The January to April 2027 round is closed.",
+  "location": "London, UK",
+  "deadline": null,
+  "deadlineStatus": "closed-recurring",
+  "reopens": null,
+  "cost": "full",
+  "costNote": "£15,000 to £18,000 stipend, travel to and from London, £1,800 a month for housing if based elsewhere, and weekday meals.",
+  "duration": "3-12m",
+  "womenOnly": false,
+  "studentOnly": false,
+  "pay": {
+   "min": 15000,
+   "max": 18000,
+   "currency": "GBP",
+   "period": "total"
+  },
+  "selectsBy": "none",
+  "eligibility": {
+   "hksar": {
+    "v": "yes",
+    "why": "Anyone aged 18 or over may apply. Visa sponsorship is possible through a partner but not guaranteed."
+   },
+   "bno": {
+    "v": "yes",
+    "why": "Anyone aged 18 or over may apply. A BN(O) visa would remove the need for sponsorship."
+   }
+  },
+  "polar": false,
+  "sourceUrl": "https://www.pivotal-research.org/fellowships/ai-safety-fellowship",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "era-ai-fellowship-cambridge",
+  "title": "ERA:AI Fellowship",
+  "org": "ERA",
+  "url": "https://erafellowship.org/fellowship",
+  "category": "fellowship",
+  "topics": [
+   "ai-governance",
+   "tech"
+  ],
+  "audience": [
+   "A"
+  ],
+  "summary": "Ten-week mentored AI research fellowship in Cambridge covering AI safety and governance. Winter 2027 is closed; join the mailing list for the next round.",
+  "location": "Cambridge, UK",
+  "deadline": null,
+  "deadlineStatus": "closed-recurring",
+  "reopens": null,
+  "cost": "full",
+  "costNote": "£10,000 stipend, travel, visa costs and working-day meals. Accommodation is not provided.",
+  "duration": "2w-3m",
+  "womenOnly": false,
+  "studentOnly": false,
+  "pay": {
+   "min": 10000,
+   "max": 10000,
+   "currency": "GBP",
+   "period": "total"
+  },
+  "selectsBy": "none",
+  "eligibility": {
+   "hksar": {
+    "v": "yes",
+    "why": "No formal restrictions beyond being 18 or over, and ERA sponsors visas."
+   },
+   "bno": {
+    "v": "yes",
+    "why": "No formal restrictions beyond being 18 or over."
+   }
+  },
+  "polar": false,
+  "sourceUrl": "https://erafellowship.org/faq",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "spar-spring-2027",
+  "title": "SPAR Research Fellowship, Spring 2027",
+  "org": "Kairos (SPAR)",
+  "url": "https://sparai.org/",
+  "category": "fellowship",
+  "topics": [
+   "ai-governance",
+   "tech",
+   "law"
+  ],
+  "audience": [
+   "A"
+  ],
+  "summary": "Part-time remote AI safety and policy projects with a mentor, 5 to 40 hours a week from 8 February to 10 May 2027. Law and policy knowledge is welcome, and it can fit around a job.",
+  "location": "Remote",
+  "deadline": "2027-01-13",
+  "deadlineStatus": "open",
+  "reopens": "Next round about six months later",
+  "cost": "within20k",
+  "costNote": "Unpaid volunteer programme. Approved project expenses are covered and some host organisations offer a stipend.",
+  "duration": "2w-3m",
+  "womenOnly": false,
+  "studentOnly": false,
+  "pay": null,
+  "selectsBy": "none",
+  "eligibility": {
+   "hksar": {
+    "v": "check",
+    "why": "Must be 18 or over. No nationality rule is stated, but all participants are screened against sanctions lists."
+   },
+   "bno": {
+    "v": "check",
+    "why": "Same rule; BN(O) status is not mentioned."
+   }
+  },
+  "polar": false,
+  "sourceUrl": "https://sparai.org/",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "bluedot-frontier-ai-governance",
+  "title": "Frontier AI Governance course",
+  "org": "BlueDot Impact",
+  "url": "https://bluedot.org/courses/ai-governance",
+  "category": "course",
+  "topics": [
+   "ai-governance",
+   "law",
+   "tech"
+  ],
+  "audience": [
+   "A"
+  ],
+  "summary": "Free online course of about 40 hours, taken as a six-day intensive or six weeks part-time. Law is a named target background. The 18 to 23 January intensive closes 10 January; an earlier intake closes 27 December.",
+  "location": "Online",
+  "deadline": "2027-01-10",
+  "deadlineStatus": "open",
+  "reopens": "New cohorts start frequently",
+  "cost": "full",
+  "costNote": "Free.",
+  "duration": "unknown",
+  "womenOnly": false,
+  "studentOnly": false,
+  "pay": null,
+  "selectsBy": "none",
+  "eligibility": {
+   "hksar": {
+    "v": "check",
+    "why": "No nationality or residence rule is stated. Groups run across time zones."
+   },
+   "bno": {
+    "v": "check",
+    "why": "No nationality or residence rule is stated."
+   }
+  },
+  "polar": false,
+  "sourceUrl": "https://bluedot.org/courses/ai-governance",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "caidp-ai-policy-clinic",
+  "title": "CAIDP AI Policy Clinic",
+  "org": "Center for AI and Digital Policy",
+  "url": "https://www.caidp.org/global-academic-network/ai-policy-clinic",
+  "category": "course",
+  "topics": [
+   "ai-governance",
+   "law"
+  ],
+  "audience": [
+   "A"
+  ],
+  "summary": "Free semester-long online clinic on AI law and policy leading to an AI Policy Certificate, at about 6 hours a week. Live sessions fall late evening in Hong Kong. Spring 2027 is closed.",
+  "location": "Online (Zoom)",
+  "deadline": null,
+  "deadlineStatus": "closed-recurring",
+  "reopens": "Runs each spring and fall; the spring 2027 window opened in October",
+  "cost": "full",
+  "costNote": "No fees.",
+  "duration": "2w-3m",
+  "womenOnly": false,
+  "studentOnly": false,
+  "pay": null,
+  "selectsBy": "unknown",
+  "eligibility": {
+   "hksar": {
+    "v": "check",
+    "why": "No nationality rule was found on the page."
+   },
+   "bno": {
+    "v": "check",
+    "why": "No nationality rule was found on the page."
+   }
+  },
+  "polar": false,
+  "sourceUrl": "https://www.caidp.org/global-academic-network/ai-policy-clinic",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "tech-policy-press-fellowship",
+  "title": "Tech Policy Press Fellowship",
+  "org": "Tech Policy Press",
+  "url": "https://www.techpolicy.press/call-for-applications-2027-tech-policy-press-fellowship-program/",
+  "category": "fellowship",
+  "topics": [
+   "ai-governance",
+   "law",
+   "tech"
+  ],
+  "audience": [
+   "A"
+  ],
+  "summary": "Year-long part-time fellowship for writing or reporting on technology and democracy. Mid-career lawyers are named as eligible. Very competitive: over 2,000 applicants for 8 to 10 places last year.",
+  "location": "Remote",
+  "deadline": null,
+  "deadlineStatus": "closed-recurring",
+  "reopens": "The last call opened late August and closed 24 September",
+  "cost": "full",
+  "costNote": "US$10,000 stipend, paid quarterly.",
+  "duration": "3-12m",
+  "womenOnly": false,
+  "studentOnly": false,
+  "pay": {
+   "min": 10000,
+   "max": 10000,
+   "currency": "USD",
+   "period": "total"
+  },
+  "selectsBy": "none",
+  "eligibility": {
+   "hksar": {
+    "v": "yes",
+    "why": "Open to candidates from around the world; US work authorisation is not needed."
+   },
+   "bno": {
+    "v": "yes",
+    "why": "Open to candidates from around the world."
+   }
+  },
+  "polar": false,
+  "sourceUrl": "https://www.techpolicy.press/call-for-applications-2027-tech-policy-press-fellowship-program/",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "chevening-hong-kong",
+  "title": "Chevening Scholarship (Hong Kong)",
+  "org": "UK Foreign, Commonwealth and Development Office",
+  "url": "https://www.chevening.org/scholarship/hong-kong/",
+  "category": "scholarship",
+  "topics": [
+   "leadership",
+   "law",
+   "tech",
+   "geology",
+   "psychology"
+  ],
+  "audience": [
+   "A",
+   "B"
+  ],
+  "summary": "Fully funded one-year taught master’s in the UK for future leaders, in almost any subject. The 2027-28 round is closed.",
+  "location": "United Kingdom",
+  "deadline": null,
+  "deadlineStatus": "closed-recurring",
+  "reopens": "The last round ran from August to early October",
+  "cost": "full",
+  "costNote": "Described by Chevening as fully funded.",
+  "duration": "3-12m",
+  "womenOnly": false,
+  "studentOnly": false,
+  "pay": null,
+  "selectsBy": "nationality",
+  "eligibility": {
+   "hksar": {
+    "v": "yes",
+    "why": "Hong Kong is a Chevening territory with its own scheme, and applicants must be citizens of an eligible country or territory."
+   },
+   "bno": {
+    "v": "yes",
+    "why": "BN(O) holders applying from Hong Kong are expressly allowed despite the bar on British citizens. UK residents cannot apply, so moving there on a BN(O) visa rules it out."
+   }
+  },
+  "polar": false,
+  "sourceUrl": "https://www.chevening.org/resource-hub/guidance/eligibility/",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "asiaglobal-fellows-hku",
+  "title": "AsiaGlobal Fellows Program",
+  "org": "Asia Global Institute, University of Hong Kong",
+  "url": "https://www.asiaglobalinstitute.hku.hk/agf/application-guidelines",
+  "category": "fellowship",
+  "topics": [
+   "leadership",
+   "tech",
+   "law"
+  ],
+  "audience": [
+   "A",
+   "B"
+  ],
+  "summary": "Hong Kong-based policy leadership fellowship for up to 20 professionals with 8 to 25 years of experience, typically September to November, with an Asian study trip. The 2026 round is closed.",
+  "location": "Hong Kong",
+  "deadline": null,
+  "deadlineStatus": "closed-recurring",
+  "reopens": null,
+  "cost": "full",
+  "costNote": "Living stipend and accommodation during the programme. Fellows pay their own travel to and from Hong Kong.",
+  "duration": "2w-3m",
+  "womenOnly": false,
+  "studentOnly": false,
+  "pay": null,
+  "selectsBy": "none",
+  "eligibility": {
+   "hksar": {
+    "v": "yes",
+    "why": "Applicants are welcome regardless of nationality."
+   },
+   "bno": {
+    "v": "yes",
+    "why": "Applicants are welcome regardless of nationality."
+   }
+  },
+  "polar": false,
+  "sourceUrl": "https://www.asiaglobalinstitute.hku.hk/agf/application-guidelines",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "eisenhower-global-program",
+  "title": "Eisenhower Fellowships Global Program",
+  "org": "Eisenhower Fellowships",
+  "url": "https://www.efworld.org/fellowship-programs/international-programs/",
+  "category": "fellowship",
+  "topics": [
+   "leadership",
+   "law",
+   "tech",
+   "conservation"
+  ],
+  "audience": [
+   "A",
+   "B"
+  ],
+  "summary": "Nearly six weeks of tailored meetings across the United States for mid-career leaders, typically aged 32 to 45. The 2027 round is closed. The autumn 2027 programme now open is for entrepreneurs only.",
+  "location": "United States",
+  "deadline": null,
+  "deadlineStatus": "closed-recurring",
+  "reopens": "The 2027 round closed 15 May 2026, so check from April",
+  "cost": "unknown",
+  "costNote": "The pages read do not say what is covered. Ask EF.",
+  "duration": "2w-3m",
+  "womenOnly": false,
+  "studentOnly": false,
+  "pay": null,
+  "selectsBy": "none",
+  "eligibility": {
+   "hksar": {
+    "v": "yes",
+    "why": "Applications are accepted across the globe, but preference goes to countries where EF is active. Ask whether that includes Hong Kong."
+   },
+   "bno": {
+    "v": "yes",
+    "why": "Applications are accepted across the globe; BN(O) status is not mentioned."
+   }
+  },
+  "polar": false,
+  "sourceUrl": "https://www.efworld.org/wp-content/uploads/2026/04/2027-Global-Program-Recruitment-Flyer.pdf",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "rotary-peace-fellowship-2028",
+  "title": "Rotary Peace Fellowship 2028-29",
+  "org": "The Rotary Foundation",
+  "url": "https://www.rotary.org/en/our-programs/peace-fellowships",
+  "category": "fellowship",
+  "topics": [
+   "leadership",
+   "law"
+  ],
+  "audience": [
+   "A",
+   "B"
+  ],
+  "summary": "Funded master’s degrees or a professional certificate in peace and development. Rotary’s site says the next application goes online in February 2027. The page could not be opened to check details.",
+  "location": "Several Rotary Peace Centers worldwide",
+  "deadline": null,
+  "deadlineStatus": "unknown",
+  "reopens": "Application expected online in February 2027",
+  "cost": "unknown",
+  "costNote": "Not confirmed on the official page.",
+  "duration": "unknown",
+  "womenOnly": false,
+  "studentOnly": false,
+  "pay": null,
+  "selectsBy": "unknown",
+  "eligibility": {
+   "hksar": {
+    "v": "check",
+    "why": "Could not open the official page to read the rules."
+   },
+   "bno": {
+    "v": "check",
+    "why": "Could not open the official page to read the rules."
+   }
+  },
+  "polar": false,
+  "sourceUrl": "https://www.rotary.org/en/our-programs/peace-fellowships",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "twf-mentoring-women-leaders",
+  "title": "Mentoring Programme for Women Leaders",
+  "org": "The Women’s Foundation, Hong Kong",
+  "url": "https://twfhk.org/mentoring-programme-for-women-leaders/",
+  "category": "fellowship",
+  "topics": [
+   "leadership",
+   "women-in-tech"
+  ],
+  "audience": [
+   "A"
+  ],
+  "summary": "January to June mentoring for women leaders, about 4 to 5 hours a month. Protégés need 5 to 14 years of full-time work. Applications for 2027-28 open in spring 2027.",
+  "location": "Hong Kong",
+  "deadline": null,
+  "deadlineStatus": "closed-recurring",
+  "reopens": "Spring 2027; the last window was 7 May to 30 June",
+  "cost": "unknown",
+  "costNote": "The page as read does not state a fee.",
+  "duration": "3-12m",
+  "womenOnly": true,
+  "studentOnly": false,
+  "pay": null,
+  "selectsBy": "residence",
+  "eligibility": {
+   "hksar": {
+    "v": "yes",
+    "why": "The rule is being based in Hong Kong throughout, not nationality."
+   },
+   "bno": {
+    "v": "yes",
+    "why": "The rule is being based in Hong Kong throughout, not nationality."
+   }
+  },
+  "polar": false,
+  "sourceUrl": "https://twfhk.org/mentoring-programme-for-women-leaders/",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "wai-scholarships",
+  "title": "Women in Aviation International Scholarships",
+  "org": "Women in Aviation International",
+  "url": "https://www.wai.org/how-to-apply",
+  "category": "scholarship",
+  "topics": [
+   "aviation",
+   "leadership"
+  ],
+  "audience": [
+   "A"
+  ],
+  "summary": "Members can apply for up to three aviation scholarships a year, including flight training and women-in-leadership courses. The 2027 round is closed.",
+  "location": "Mostly United States; some virtual",
+  "deadline": null,
+  "deadlineStatus": "closed-recurring",
+  "reopens": "The last window was 1 June to 1 September. Join by late August",
+  "cost": "partial",
+  "costNote": "Each award covers something different. WAI membership is required, and conference attendance is not funded.",
+  "duration": "unknown",
+  "womenOnly": false,
+  "studentOnly": false,
+  "pay": null,
+  "selectsBy": "membership",
+  "eligibility": {
+   "hksar": {
+    "v": "yes",
+    "why": "Non-US citizens can apply unless a particular scholarship requires US citizenship."
+   },
+   "bno": {
+    "v": "yes",
+    "why": "Same rule for all non-US citizens."
+   }
+  },
+  "polar": false,
+  "sourceUrl": "https://www.wai.org/faqs",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "ninety-nines-first-wings",
+  "title": "First Wings Award (Amelia Earhart Memorial Scholarships)",
+  "org": "The Ninety-Nines",
+  "url": "https://ninety-nines.org/ae-memorial-scholarships/",
+  "category": "grant",
+  "topics": [
+   "aviation"
+  ],
+  "audience": [
+   "A"
+  ],
+  "summary": "Up to US$6,000 towards a first pilot licence. You need three months as a student pilot member and five flight hours in the last six months, so join by about 1 January for the April round.",
+  "location": "Worldwide membership; training location not stated",
+  "deadline": "2027-04-01",
+  "deadlineStatus": "open",
+  "reopens": "Twice a year: 1 April and 1 October",
+  "cost": "partial",
+  "costNote": "Up to US$6,000, paid as milestones are met. Overseas student membership is US$40 a year. Other training costs are yours.",
+  "duration": "unknown",
+  "womenOnly": true,
+  "studentOnly": false,
+  "pay": null,
+  "selectsBy": "membership",
+  "eligibility": {
+   "hksar": {
+    "v": "check",
+    "why": "Overseas student pilots can join, but the full award rules are in the members’ area. Check that training in or near Hong Kong counts."
+   },
+   "bno": {
+    "v": "check",
+    "why": "Same rule; BN(O) status is not mentioned."
+   }
+  },
+  "polar": false,
+  "sourceUrl": "https://ninety-nines.org/ae-memorial-scholarships/",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "mind-life-summer-research-institute-2027",
+  "title": "Mind & Life Summer Research Institute 2027",
+  "org": "Mind & Life Institute",
+  "url": "https://www.mindandlife.org/event/2027-summer-research-institute/",
+  "category": "event",
+  "topics": [
+   "psychology",
+   "nature"
+  ],
+  "audience": [
+   "A"
+  ],
+  "summary": "Residential week on psychology, contemplation and ecology, 6 to 11 June 2027. Professionals can apply as well as researchers. The 2027 theme links mind, community and Earth awareness.",
+  "location": "Garrison, New York, USA",
+  "deadline": "2027-01-25",
+  "deadlineStatus": "open",
+  "reopens": "Applications usually open in December",
+  "cost": "partial",
+  "costNote": "US$585 (emerging) or US$815 (established) covers programme, shared room and meals. Travel is extra. Need-based scholarships are available.",
+  "duration": "lt2w",
+  "womenOnly": false,
+  "studentOnly": false,
+  "pay": null,
+  "selectsBy": "none",
+  "eligibility": {
+   "hksar": {
+    "v": "check",
+    "why": "Described as an international gathering with no nationality rule stated. A US visa is needed."
+   },
+   "bno": {
+    "v": "check",
+    "why": "No nationality rule stated. BN(O) status does not replace a US visa."
+   }
+  },
+  "polar": false,
+  "sourceUrl": "https://www.mindandlife.org/event/2027-summer-research-institute/",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "vu-amsterdam-cyberpsychology-2027",
+  "title": "Humanising Tech: Cyberpsychology summer course",
+  "org": "Vrije Universiteit Amsterdam",
+  "url": "https://vu.nl/en/education/summerschool/humanising-tech-cyberpsychology-for-better-digital-technology-design",
+  "category": "course",
+  "topics": [
+   "psychology",
+   "tech",
+   "ai-governance"
+  ],
+  "audience": [
+   "A"
+  ],
+  "summary": "One-week course on psychology and digital technology design, 5 to 9 July 2027. Professionals with a relevant academic background are accepted. Scholarship applications close 31 March or at 150 applicants.",
+  "location": "Amsterdam, Netherlands",
+  "deadline": "2027-04-30",
+  "deadlineStatus": "open",
+  "reopens": "Runs each summer; apply before 28 February for €50 off",
+  "cost": "unknown",
+  "costNote": "€780 to €1,035 for students; the non-student rate is on the fees page. Travel, visa and living costs are extra. The Equal Access Scholarship is a separate form.",
+  "duration": "lt2w",
+  "womenOnly": false,
+  "studentOnly": false,
+  "pay": null,
+  "selectsBy": "unknown",
+  "eligibility": {
+   "hksar": {
+    "v": "check",
+    "why": "No nationality rule was found. A bachelor’s degree in a relevant field is expected, so ask whether law plus psychology study counts."
+   },
+   "bno": {
+    "v": "check",
+    "why": "Same academic rule; BN(O) status is not mentioned."
+   }
+  },
+  "polar": false,
+  "sourceUrl": "https://vu.nl/en/education/summerschool/humanising-tech-cyberpsychology-for-better-digital-technology-design/admissions",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "thorsmork-trailteam-2027",
+  "title": "Thórsmörk Trailteam volunteers 2027",
+  "org": "Land and Forest Iceland",
+  "url": "https://trailteam.is/opportunities/3-week-placements/",
+  "category": "volunteering",
+  "topics": [
+   "hiking",
+   "conservation",
+   "nature",
+   "glacier"
+  ],
+  "audience": [
+   "A",
+   "B"
+  ],
+  "summary": "Three or four weeks repairing hiking trails and restoring land in Thórsmörk, June to August 2027. No experience needed. Places start being allocated in early January, so apply early.",
+  "location": "Thórsmörk, Iceland",
+  "deadline": "2027-02-15",
+  "deadlineStatus": "open",
+  "reopens": "Opens 15 December each year",
+  "cost": "within20k",
+  "costNote": "No fee. Food, campsite and transport from Reykjavik are provided. Flights, insurance and your own tent are not; HK$20,000 or less depends on the airfare.",
+  "duration": "2w-3m",
+  "womenOnly": false,
+  "studentOnly": false,
+  "pay": null,
+  "selectsBy": "none",
+  "eligibility": {
+   "hksar": {
+    "v": "yes",
+    "why": "International volunteers are welcome. Those from outside Schengen arrange any visa or permit themselves and receive a letter of participation."
+   },
+   "bno": {
+    "v": "yes",
+    "why": "Same rule. Check entry conditions for the passport you travel on."
+   }
+  },
+  "polar": false,
+  "sourceUrl": "https://trailteam.is/opportunities/3-week-placements/",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "archelon-sea-turtles-2027",
+  "title": "ARCHELON sea turtle volunteering 2027",
+  "org": "ARCHELON, Sea Turtle Protection Society of Greece",
+  "url": "https://archelon.gr/en/volunteer",
+  "category": "volunteering",
+  "topics": [
+   "conservation",
+   "nature"
+  ],
+  "audience": [
+   "A",
+   "B"
+  ],
+  "summary": "Protect loggerhead nests on Greek beaches (minimum about 4 weeks) or help at the Athens rescue centre (5 weeks). Training is given and no experience is needed. 2027 applications are open.",
+  "location": "Greece",
+  "deadline": null,
+  "deadlineStatus": "rolling",
+  "reopens": "Field season runs roughly May to October",
+  "cost": "unknown",
+  "costNote": "From €700 for 4 weeks in the field or €850 for 5 weeks at the rescue centre, including accommodation. Flights and health insurance are extra; check whether food is.",
+  "duration": "2w-3m",
+  "womenOnly": false,
+  "studentOnly": false,
+  "pay": null,
+  "selectsBy": "none",
+  "eligibility": {
+   "hksar": {
+    "v": "check",
+    "why": "Must be 18 or over with good English. No nationality rule is stated, so check Schengen entry rules."
+   },
+   "bno": {
+    "v": "check",
+    "why": "Same rule; BN(O) status is not mentioned."
+   }
+  },
+  "polar": false,
+  "sourceUrl": "https://archelon.gr/en/volunteer/project-areas",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "churchill-volunteer-expedition-2027",
+  "title": "Churchill Northern Studies Centre Volunteer Expedition",
+  "org": "Churchill Northern Studies Centre",
+  "url": "https://churchillscience.ca/visit/volunteer/",
+  "category": "expedition",
+  "topics": [
+   "polar",
+   "nature",
+   "conservation"
+  ],
+  "audience": [
+   "A",
+   "B"
+  ],
+  "summary": "Three weeks helping at a subarctic research station, 36 hours a week, in beluga (July, August), polar bear (October) or aurora (November) season. The page says beluga season applications are being accepted.",
+  "location": "Churchill, Manitoba, Canada",
+  "deadline": null,
+  "deadlineStatus": "rolling",
+  "reopens": null,
+  "cost": "over",
+  "costNote": "C$965 a week in summer and C$975 in polar bear season, about C$2,900 for three weeks, with lodging and meals. Travel to Churchill is extra and expensive.",
+  "duration": "2w-3m",
+  "womenOnly": false,
+  "studentOnly": false,
+  "pay": null,
+  "selectsBy": "none",
+  "eligibility": {
+   "hksar": {
+    "v": "check",
+    "why": "Must be 19 or over. No nationality rule is stated, so check Canadian entry rules for volunteers."
+   },
+   "bno": {
+    "v": "check",
+    "why": "Same rule; BN(O) status is not mentioned."
+   }
+  },
+  "polar": true,
+  "sourceUrl": "https://churchillscience.ca/visit/volunteer/",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "ukaht-port-lockroy",
+  "title": "Port Lockroy Antarctic season jobs",
+  "org": "UK Antarctic Heritage Trust",
+  "url": "https://ukaht.org/about/jobs/",
+  "category": "expedition",
+  "topics": [
+   "polar",
+   "conservation",
+   "nature"
+  ],
+  "audience": [
+   "A",
+   "B"
+  ],
+  "summary": "Seasonal jobs running the museum, post office and penguin monitoring at Port Lockroy, open to non-scientists. The 2026/27 round is closed. UK residence and work rights are essential.",
+  "location": "Port Lockroy, Antarctica",
+  "deadline": null,
+  "deadlineStatus": "closed-recurring",
+  "reopens": "The last General Assistant deadline was mid-March; sign up to the newsletter",
+  "cost": "unknown",
+  "costNote": "Paid role, but pay was not read. Travel from outside the UK is not reimbursed, and self-paying is not accepted.",
+  "duration": "3-12m",
+  "womenOnly": false,
+  "studentOnly": false,
+  "pay": null,
+  "selectsBy": "residence",
+  "eligibility": {
+   "hksar": {
+    "v": "no",
+    "why": "You must live in the UK by team selection and already have the right to work there. The Trust does not sponsor visas."
+   },
+   "bno": {
+    "v": "check",
+    "why": "BN(O) status alone is not enough. Someone already living in the UK on a BN(O) visa has the right to work and could meet the rule."
+   }
+  },
+  "polar": true,
+  "sourceUrl": "https://ukaht.org/about/jobs/",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "wings-flag-carrier",
+  "title": "WINGS Flag Carrier Award",
+  "org": "WINGS WorldQuest",
+  "url": "https://wingswomenofdiscovery.org/flag-landing/",
+  "category": "grant",
+  "topics": [
+   "conservation",
+   "nature",
+   "polar",
+   "hiking"
+  ],
+  "audience": [
+   "A"
+  ],
+  "summary": "US$2,000 to US$5,000 for women leading original fieldwork or a nature-focused expedition. No advanced degree is needed, but you must lead a real project with clear dates and outcomes.",
+  "location": "Anywhere",
+  "deadline": null,
+  "deadlineStatus": "rolling",
+  "reopens": "Apply from a year to six weeks before departure, while funds last",
+  "cost": "partial",
+  "costNote": "Unrestricted grant of US$2,000 to US$5,000 towards your own expedition.",
+  "duration": "unknown",
+  "womenOnly": true,
+  "studentOnly": false,
+  "pay": null,
+  "selectsBy": "none",
+  "eligibility": {
+   "hksar": {
+    "v": "check",
+    "why": "No nationality rule is stated; applicants must be 18 or over."
+   },
+   "bno": {
+    "v": "check",
+    "why": "No nationality rule is stated."
+   }
+  },
+  "polar": false,
+  "sourceUrl": "https://wingswomenofdiscovery.org/flag-landing/",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "ccamlr-international-internship",
+  "title": "CCAMLR International Internship",
+  "org": "Commission for the Conservation of Antarctic Marine Living Resources",
+  "url": "https://fmc.ccamlr.org/node/83646",
+  "category": "fellowship",
+  "topics": [
+   "polar",
+   "conservation",
+   "law"
+  ],
+  "audience": [
+   "A",
+   "B"
+  ],
+  "summary": "8 to 10 weeks at the Antarctic marine conservation secretariat in Hobart. Mainly for graduate students, though early-career professionals may be accepted. The page still shows the 2026 round.",
+  "location": "Hobart, Australia",
+  "deadline": null,
+  "deadlineStatus": "closed-recurring",
+  "reopens": "The last deadline was 17 December 2025; ask about the next call",
+  "cost": "unknown",
+  "costNote": "Supported by the China Contribution Fund. The amount covered was not read.",
+  "duration": "2w-3m",
+  "womenOnly": false,
+  "studentOnly": false,
+  "pay": null,
+  "selectsBy": "nationality",
+  "eligibility": {
+   "hksar": {
+    "v": "check",
+    "why": "Must be a citizen of a Commission Member. China is a Member, but the page does not say how HKSAR passport holders are treated. Ask first."
+   },
+   "bno": {
+    "v": "check",
+    "why": "The UK is a Member, but BN(O) is not British citizenship and the page does not address it. Ask first."
+   }
+  },
+  "polar": true,
+  "sourceUrl": "https://fmc.ccamlr.org/node/83646",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "australian-antarctic-arts-fellowship",
+  "title": "Australian Antarctic Arts Fellowship",
+  "org": "Australian Antarctic Division",
+  "url": "https://www.antarctica.gov.au/about-us/antarctic-arts-fellowship/",
+  "category": "expedition",
+  "topics": [
+   "polar"
+  ],
+  "audience": [
+   "A"
+  ],
+  "summary": "Sends artists and communicators south with the Australian programme. Listed because it is well known, but it is limited to Australian citizens.",
+  "location": "Antarctica, Macquarie Island or the Southern Ocean",
+  "deadline": null,
+  "deadlineStatus": "closed-recurring",
+  "reopens": "The last round closed 1 February 2026",
+  "cost": "full",
+  "costNote": "Voyage or flight, food, accommodation and loaned cold-weather clothing.",
+  "duration": "unknown",
+  "womenOnly": false,
+  "studentOnly": false,
+  "pay": null,
+  "selectsBy": "nationality",
+  "eligibility": {
+   "hksar": {
+    "v": "no",
+    "why": "All project members must be Australian citizens."
+   },
+   "bno": {
+    "v": "no",
+    "why": "All project members must be Australian citizens; BN(O) makes no difference."
+   }
+  },
+  "polar": true,
+  "sourceUrl": "https://www.antarctica.gov.au/about-us/antarctic-arts-fellowship/how-and-when-to-apply/information-for-applicants/",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "rgs-gino-watkins-fund",
+  "title": "Gino Watkins Fund Awards",
+  "org": "Royal Geographical Society (with IBG)",
+  "url": "https://www.rgs.org/exploration/grants/expedition-grants/the-gino-watkins-fund-awards/",
+  "category": "grant",
+  "topics": [
+   "polar",
+   "glacier",
+   "geology",
+   "nature"
+  ],
+  "audience": [
+   "A",
+   "B"
+  ],
+  "summary": "Grants for expeditions in the polar regions, for scientists and adventurers alike. Favours early-career people and initiative outside formal study. Two referees must submit forms by the deadline.",
+  "location": "Greenland, high Arctic or Antarctica",
+  "deadline": "2027-01-08",
+  "deadlineStatus": "open",
+  "reopens": "Annual; decisions by early April",
+  "cost": "partial",
+  "costNote": "Up to £4,000 towards an expedition. You must organise and fund the rest, and polar trips usually cost far more. Iceland in summer and Norway are not usually funded.",
+  "duration": "unknown",
+  "womenOnly": false,
+  "studentOnly": false,
+  "pay": null,
+  "selectsBy": "none",
+  "eligibility": {
+   "hksar": {
+    "v": "check",
+    "why": "The grant page states no nationality or UK-residence rule; confirm with grants@rgs.org."
+   },
+   "bno": {
+    "v": "check",
+    "why": "The grant page states no nationality or UK-residence rule; confirm with grants@rgs.org. The BN(O) visa is not mentioned."
+   }
+  },
+  "polar": true,
+  "sourceUrl": "https://www.rgs.org/exploration/grants/expedition-grants/the-gino-watkins-fund-awards/",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "rgs-neville-shulman",
+  "title": "Neville Shulman Challenge Award",
+  "org": "Royal Geographical Society (with IBG)",
+  "url": "https://www.rgs.org/exploration/grants/expedition-grants/neville-shulman-challenge-award/",
+  "category": "grant",
+  "topics": [
+   "nature",
+   "geology",
+   "hiking"
+  ],
+  "audience": [
+   "A",
+   "B"
+  ],
+  "summary": "Two awards a year for physically challenging journeys that advance geographical knowledge. Open to individuals and groups, but not for PhD or MSc research. Interviews on 22 February 2027.",
+  "location": "Worldwide",
+  "deadline": "2027-01-08",
+  "deadlineStatus": "open",
+  "reopens": "Annual, early January deadline",
+  "cost": "partial",
+  "costNote": "Up to £10,000 each, expected to cover most of the project budget.",
+  "duration": "unknown",
+  "womenOnly": false,
+  "studentOnly": false,
+  "pay": null,
+  "selectsBy": "none",
+  "eligibility": {
+   "hksar": {
+    "v": "check",
+    "why": "The grant page states no nationality or UK-residence rule; confirm with grants@rgs.org."
+   },
+   "bno": {
+    "v": "check",
+    "why": "The grant page states no nationality or UK-residence rule; confirm with grants@rgs.org."
+   }
+  },
+  "polar": false,
+  "sourceUrl": "https://www.rgs.org/exploration/grants/expedition-grants/neville-shulman-challenge-award/",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "rgs-journey-in-audio",
+  "title": "Journey in Audio",
+  "org": "Royal Geographical Society (with IBG)",
+  "url": "https://www.rgs.org/exploration/grants/expedition-grants/journey-in-audio/",
+  "category": "grant",
+  "topics": [
+   "nature",
+   "hiking",
+   "geology"
+  ],
+  "audience": [
+   "A",
+   "B"
+  ],
+  "summary": "Training and support to turn a geographical journey into an audio story. Apply with a 60-second pitch. The journey must fall between mid-April and end September 2027.",
+  "location": "Any journey location; workshop in London on 8 March 2027",
+  "deadline": "2027-01-08",
+  "deadlineStatus": "open",
+  "reopens": "Annual, early January deadline",
+  "cost": "unknown",
+  "costNote": "A contribution to workshop travel and accommodation is offered, amount not stated. You need your own means to complete the journey.",
+  "duration": "unknown",
+  "womenOnly": false,
+  "studentOnly": false,
+  "pay": null,
+  "selectsBy": "none",
+  "eligibility": {
+   "hksar": {
+    "v": "check",
+    "why": "The grant page states no nationality or UK-residence rule; confirm with grants@rgs.org."
+   },
+   "bno": {
+    "v": "check",
+    "why": "The grant page states no nationality or UK-residence rule; confirm with grants@rgs.org."
+   }
+  },
+  "polar": false,
+  "sourceUrl": "https://www.rgs.org/exploration/grants/expedition-grants/journey-in-audio/",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "bristol-greenland-phd",
+  "title": "PhD: Greenland Ice Sheet meltwater routing",
+  "org": "University of Bristol",
+  "url": "https://www.bristol.ac.uk/geography/courses/postgraduate/phd-in-physical-geography/uob-projects/",
+  "category": "phd",
+  "topics": [
+   "polar",
+   "glacier",
+   "gis",
+   "geology"
+  ],
+  "audience": [
+   "B"
+  ],
+  "summary": "Funded PhD using satellite remote sensing and glacier modelling to study how meltwater moves through the Greenland Ice Sheet. Earth science backgrounds welcome. Starts September 2027.",
+  "location": "Bristol, UK",
+  "deadline": "2027-01-18",
+  "deadlineStatus": "open",
+  "reopens": null,
+  "cost": "full",
+  "costNote": "Covers tuition fees, a stipend at the UKRI rate and research expenses for up to 4 years. Visa, health surcharge and relocation costs are not mentioned.",
+  "duration": "gt1y",
+  "womenOnly": false,
+  "studentOnly": false,
+  "pay": null,
+  "selectsBy": "none",
+  "eligibility": {
+   "hksar": {
+    "v": "yes",
+    "why": "Open to home and international students."
+   },
+   "bno": {
+    "v": "yes",
+    "why": "Open to home and international students, so fee status does not block the award."
+   }
+  },
+  "polar": true,
+  "sourceUrl": "https://www.bristol.ac.uk/geography/courses/postgraduate/phd-in-physical-geography/uob-projects/",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "edinburgh-geosciences-edcs-phd",
+  "title": "Edinburgh Doctoral College Scholarships, School of GeoSciences",
+  "org": "University of Edinburgh",
+  "url": "https://geosciences.ed.ac.uk/study/degrees/research-degrees/funding",
+  "category": "phd",
+  "topics": [
+   "geology",
+   "glacier",
+   "gis",
+   "nature"
+  ],
+  "audience": [
+   "B"
+  ],
+  "summary": "Three PhD scholarships for your own research proposal, including Geology and Geophysics. A supervisor must back you first. Programme application by 14 January, scholarship form by 25 January 2027.",
+  "location": "Edinburgh, UK",
+  "deadline": "2027-01-14",
+  "deadlineStatus": "open",
+  "reopens": "Annual competition",
+  "cost": "full",
+  "costNote": "Covers Home or International tuition, a stipend at the UKRI rate (£21,805 for 2026/27) and a £3,000 research grant for 3.5 years. Immigration and relocation costs are not covered.",
+  "duration": "gt1y",
+  "womenOnly": false,
+  "studentOnly": false,
+  "pay": {
+   "min": 21805,
+   "max": 21805,
+   "currency": "GBP",
+   "period": "year"
+  },
+  "selectsBy": "none",
+  "eligibility": {
+   "hksar": {
+    "v": "yes",
+    "why": "Covers tuition for Home or International students."
+   },
+   "bno": {
+    "v": "yes",
+    "why": "Covers tuition for Home or International students."
+   }
+  },
+  "polar": false,
+  "sourceUrl": "https://geosciences.ed.ac.uk/study/degrees/research-degrees/funding",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "iapetus-bas-phd",
+  "title": "Iapetus PhD studentships, including British Antarctic Survey projects",
+  "org": "Iapetus doctoral training partnership (NERC)",
+  "url": "https://iapetus.ac.uk/studentships/",
+  "category": "phd",
+  "topics": [
+   "polar",
+   "glacier",
+   "geology",
+   "gis",
+   "nature"
+  ],
+  "audience": [
+   "B"
+  ],
+  "summary": "PhD projects on Antarctic ice, glacial landforms and glacier hazards at BAS, Durham, Newcastle and others. International applicants needed a supervisor sponsorship request by 7 December 2026.",
+  "location": "UK",
+  "deadline": null,
+  "deadlineStatus": "closed-recurring",
+  "reopens": "Projects are listed from October; international applicants contact supervisors by early December",
+  "cost": "partial",
+  "costNote": "Same stipend for all, but the grant pays only Home-rate fees. The host may or may not waive the rest. Visa, health surcharge and relocation are self-funded.",
+  "duration": "gt1y",
+  "womenOnly": false,
+  "studentOnly": false,
+  "pay": null,
+  "selectsBy": "residence",
+  "eligibility": {
+   "hksar": {
+    "v": "check",
+    "why": "International applicants are allowed, capped at 30% of awards, but the 7 December 2026 sponsorship step has passed for this round."
+   },
+   "bno": {
+    "v": "check",
+    "why": "BN(O) status alone does not give Home status. Anyone assessed as Home can still apply by 5 January 2027 at 12:00 GMT; the university decides."
+   }
+  },
+  "polar": true,
+  "sourceUrl": "https://iapetus.ac.uk/how-to-apply/",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "hkpfs",
+  "title": "Hong Kong PhD Fellowship Scheme",
+  "org": "Research Grants Council, Hong Kong",
+  "url": "https://www.ugc.edu.hk/eng/rgc/funding_opport/hkpfs/",
+  "category": "phd",
+  "topics": [
+   "geology",
+   "gis",
+   "nature",
+   "tech"
+  ],
+  "audience": [
+   "A",
+   "B"
+  ],
+  "summary": "Fellowships for new full-time PhD students at eight Hong Kong universities. Applicants of any origin are considered. The 2027/28 round closed on 1 December 2026.",
+  "location": "Hong Kong",
+  "deadline": null,
+  "deadlineStatus": "closed-recurring",
+  "reopens": "Usually opens 1 September and closes 1 December",
+  "cost": "full",
+  "costNote": "HK$344,400 a year plus HK$14,400 travel allowance (2026/27 rate) for up to 3 years. Tuition support comes from the university; HKU, for example, waives fees.",
+  "duration": "gt1y",
+  "womenOnly": false,
+  "studentOnly": false,
+  "pay": {
+   "min": 344400,
+   "max": 344400,
+   "currency": "HKD",
+   "period": "year"
+  },
+  "selectsBy": "none",
+  "eligibility": {
+   "hksar": {
+    "v": "yes",
+    "why": "Open regardless of country of origin or ethnic background."
+   },
+   "bno": {
+    "v": "yes",
+    "why": "Open regardless of country of origin or ethnic background."
+   }
+  },
+  "polar": false,
+  "sourceUrl": "https://cerg1.ugc.edu.hk/hkpfs/index.html",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "msca-doctoral-networks",
+  "title": "MSCA Doctoral Networks: funded PhD posts across Europe",
+  "org": "European Commission",
+  "url": "https://marie-sklodowska-curie-actions.ec.europa.eu/actions/doctoral-networks",
+  "category": "phd",
+  "topics": [
+   "geology",
+   "glacier",
+   "gis",
+   "tech"
+  ],
+  "audience": [
+   "B"
+  ],
+  "summary": "EU-funded PhD jobs, each with its own deadline, advertised on EURAXESS. You must not already hold a doctorate. No glacier network with an open deadline was found on 23 December 2026.",
+  "location": "Europe",
+  "deadline": null,
+  "deadlineStatus": "rolling",
+  "reopens": "Vacancies appear year-round on EURAXESS",
+  "cost": "full",
+  "costNote": "Paid living and mobility allowances, with family allowance if applicable. Amounts vary by country and post.",
+  "duration": "gt1y",
+  "womenOnly": false,
+  "studentOnly": false,
+  "pay": null,
+  "selectsBy": "residence",
+  "eligibility": {
+   "hksar": {
+    "v": "yes",
+    "why": "Any nationality. You must not have lived or worked in the host country for more than 12 months in the previous 36."
+   },
+   "bno": {
+    "v": "yes",
+    "why": "Any nationality. The same mobility rule applies, so recent UK residence can rule out UK hosts."
+   }
+  },
+  "polar": false,
+  "sourceUrl": "https://marie-sklodowska-curie-actions.ec.europa.eu/actions/doctoral-networks",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "scar-instant-fellowship",
+  "title": "SCAR INSTANT Fellowship 2027",
+  "org": "Scientific Committee on Antarctic Research",
+  "url": "https://scar.org/scar-news/programmes/instant-news/2027-instant-fellowship",
+  "category": "fellowship",
+  "topics": [
+   "polar",
+   "glacier",
+   "geology"
+  ],
+  "audience": [
+   "B"
+  ],
+  "summary": "Four fellowships for a research visit on Antarctic ice sheet instability. Needs current PhD enrolment, or a PhD earned in the last 7 years. Aims to raise participation from Asia.",
+  "location": "Host institution of your choice",
+  "deadline": "2027-01-15",
+  "deadlineStatus": "open",
+  "reopens": "Annual call",
+  "cost": "partial",
+  "costNote": "US$5,000. Co-funding is encouraged. The host must confirm support.",
+  "duration": "unknown",
+  "womenOnly": false,
+  "studentOnly": false,
+  "pay": null,
+  "selectsBy": "none",
+  "eligibility": {
+   "hksar": {
+    "v": "check",
+    "why": "No nationality or residence rule is stated; the test is PhD status."
+   },
+   "bno": {
+    "v": "check",
+    "why": "No nationality or residence rule is stated; the test is PhD status."
+   }
+  },
+  "polar": true,
+  "sourceUrl": "https://scar.org/scar-news/programmes/instant-news/2027-instant-fellowship",
+  "checked": "2026-12-23",
+  "phdLevel": true
+ },
+ {
+  "id": "scar-science-group-fellowship",
+  "title": "SCAR Science Group Fellowships 2027 (Geosciences and Physical Sciences)",
+  "org": "Scientific Committee on Antarctic Research",
+  "url": "https://scar.org/scar-news/geosciences/applications-open-for-2027-science-group-fellowships",
+  "category": "fellowship",
+  "topics": [
+   "polar",
+   "geology",
+   "glacier"
+  ],
+  "audience": [
+   "B"
+  ],
+  "summary": "One-year appointment supporting a SCAR science group. For PhD students or people within 10 years of a PhD. Past SCAR work is not required.",
+  "location": "Remote and international",
+  "deadline": "2027-01-08",
+  "deadlineStatus": "open",
+  "reopens": null,
+  "cost": "partial",
+  "costNote": "US$10,000 a year. A second year is not guaranteed.",
+  "duration": "3-12m",
+  "womenOnly": false,
+  "studentOnly": false,
+  "pay": null,
+  "selectsBy": "nationality",
+  "eligibility": {
+   "hksar": {
+    "v": "check",
+    "why": "For researchers from SCAR full or associate members. China is on the member list, but Hong Kong is not mentioned."
+   },
+   "bno": {
+    "v": "check",
+    "why": "China and the UK are both on the member list, but the page does not say how BN(O) or Hong Kong researchers are counted."
+   }
+  },
+  "polar": true,
+  "sourceUrl": "https://scar.org/scar-news/geosciences/applications-open-for-2027-science-group-fellowships",
+  "checked": "2026-12-23",
+  "phdLevel": true
+ },
+ {
+  "id": "scar-fellowship",
+  "title": "SCAR Fellowships",
+  "org": "Scientific Committee on Antarctic Research",
+  "url": "https://scar.org/fellowships-awards/fellowships",
+  "category": "fellowship",
+  "topics": [
+   "polar",
+   "glacier",
+   "geology",
+   "nature"
+  ],
+  "audience": [
+   "B"
+  ],
+  "summary": "Funds a research visit to an Antarctic institute in another member country. For PhD students or people within 5 years of a PhD. The 2026 round closed on 4 September 2026.",
+  "location": "A SCAR member country other than your own",
+  "deadline": null,
+  "deadlineStatus": "closed-recurring",
+  "reopens": "The 2026 round closed in early September; check from mid-2027",
+  "cost": "partial",
+  "costNote": "Up to US$15,000. Your home institute covers costs such as visas and domestic travel.",
+  "duration": "unknown",
+  "womenOnly": false,
+  "studentOnly": false,
+  "pay": null,
+  "selectsBy": "nationality",
+  "eligibility": {
+   "hksar": {
+    "v": "check",
+    "why": "Open to researchers from SCAR member countries. China is a member, but Hong Kong is not mentioned."
+   },
+   "bno": {
+    "v": "check",
+    "why": "The host must differ from both country of origin and current residence. BN(O) is not mentioned."
+   }
+  },
+  "polar": true,
+  "sourceUrl": "https://scar.org/fellowships-awards/fellowships",
+  "checked": "2026-12-23",
+  "phdLevel": true
+ },
+ {
+  "id": "iaato-antarctic-fellowship",
+  "title": "IAATO Antarctic Fellowship",
+  "org": "International Association of Antarctica Tour Operators",
+  "url": "https://iaato.org/supporting-science/the-iaato-antarctic-fellowship",
+  "category": "fellowship",
+  "topics": [
+   "polar",
+   "conservation",
+   "nature"
+  ],
+  "audience": [
+   "A",
+   "B"
+  ],
+  "summary": "Early-career Antarctic project done with a host institution in an Antarctic Treaty country, usually a two to three month visit. Formal enrolment is not required, but a reference and home institution link are.",
+  "location": "Institution in an Antarctic Treaty country",
+  "deadline": null,
+  "deadlineStatus": "closed-recurring",
+  "reopens": "Usually opens mid-March and closes mid-June",
+  "cost": "partial",
+  "costNote": "Amount not stated on the page. Funds cannot pay for passage to Antarctica on a member ship or for visas.",
+  "duration": "2w-3m",
+  "womenOnly": false,
+  "studentOnly": false,
+  "pay": null,
+  "selectsBy": "nationality",
+  "eligibility": {
+   "hksar": {
+    "v": "yes",
+    "why": "Applicants should be citizens of an Antarctic Treaty country. China is a Party and HKSAR passports are issued to Chinese citizens."
+   },
+   "bno": {
+    "v": "check",
+    "why": "BN(O) status is not British citizenship and the page does not mention it. Apply on another nationality, or ask IAATO."
+   }
+  },
+  "polar": true,
+  "sourceUrl": "https://iaato.org/supporting-science/the-iaato-antarctic-fellowship",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "comnap-early-career-award",
+  "title": "COMNAP Early-Career Award",
+  "org": "Council of Managers of National Antarctic Programs",
+  "url": "https://www.comnap.aq/early-career-award",
+  "category": "fellowship",
+  "topics": [
+   "polar",
+   "tech",
+   "glacier"
+  ],
+  "audience": [
+   "B"
+  ],
+  "summary": "Supports short visits by early-career Antarctic staff or researchers to another national Antarctic programme. The 2026 recipients have been announced.",
+  "location": "Host national Antarctic programme",
+  "deadline": null,
+  "deadlineStatus": "closed-recurring",
+  "reopens": "The last round closed in June 2026 according to search results; confirm on the page",
+  "cost": "partial",
+  "costNote": "Supports the visit; the amount is not stated on the page.",
+  "duration": "2w-3m",
+  "womenOnly": false,
+  "studentOnly": false,
+  "pay": null,
+  "selectsBy": "institution",
+  "eligibility": {
+   "hksar": {
+    "v": "check",
+    "why": "Meant for people from a country with a COMNAP member programme. Hong Kong is not mentioned."
+   },
+   "bno": {
+    "v": "check",
+    "why": "Depends on country and programme links; BN(O) is not mentioned."
+   }
+  },
+  "polar": true,
+  "sourceUrl": "https://www.comnap.aq/early-career-award",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "iasc-fellowship",
+  "title": "IASC Fellowship Program",
+  "org": "International Arctic Science Committee",
+  "url": "https://iasc.info/capacity-building/fellowship-program/fellowship-applications",
+  "category": "fellowship",
+  "topics": [
+   "polar",
+   "glacier",
+   "geology",
+   "leadership"
+  ],
+  "audience": [
+   "B"
+  ],
+  "summary": "Join an Arctic science working group for just over a year and attend two Arctic Science Summit Weeks. For PhD students and people within 5 years of a PhD. The 2027 round closed on 8 November 2026.",
+  "location": "Remote, plus meetings in Japan and Portugal for the 2027 cohort",
+  "deadline": null,
+  "deadlineStatus": "closed-recurring",
+  "reopens": "Call usually issued in September, closing in November",
+  "cost": "partial",
+  "costNote": "Travel support to two meetings. No salary.",
+  "duration": "gt1y",
+  "womenOnly": false,
+  "studentOnly": false,
+  "pay": null,
+  "selectsBy": "institution",
+  "eligibility": {
+   "hksar": {
+    "v": "check",
+    "why": "You must be based at an institution in an IASC member country. China is a member, but Hong Kong is not mentioned."
+   },
+   "bno": {
+    "v": "check",
+    "why": "Affiliation matters, not passport. A UK institution qualifies; a Hong Kong one needs confirming."
+   }
+  },
+  "polar": true,
+  "sourceUrl": "https://iasc.info/capacity-building/fellowship-program/fellowship-applications",
+  "checked": "2026-12-23",
+  "phdLevel": true
+ },
+ {
+  "id": "spi-polar-access-fund",
+  "title": "Polar Access Fund 2027",
+  "org": "Swiss Polar Institute",
+  "url": "https://swisspolar.ch/spi-funding-instruments/polar-access-fund/",
+  "category": "grant",
+  "topics": [
+   "polar",
+   "glacier",
+   "geology"
+  ],
+  "audience": [
+   "B"
+  ],
+  "summary": "Funds field trips for PhD students and postdocs within 36 months of their PhD. You must work at a Swiss public research institution, so this suits someone who takes a Swiss PhD place.",
+  "location": "Polar and remote high-altitude regions",
+  "deadline": "2027-01-07",
+  "deadlineStatus": "open",
+  "reopens": "Annual call",
+  "cost": "partial",
+  "costNote": "Up to CHF 20,000 per proposal. Applicants from non-member institutions have a CHF 3,000 fee deducted.",
+  "duration": "unknown",
+  "womenOnly": false,
+  "studentOnly": false,
+  "pay": null,
+  "selectsBy": "institution",
+  "eligibility": {
+   "hksar": {
+    "v": "no",
+    "why": "Nationality is not a criterion, but you must work at a Swiss institution, not live in Hong Kong."
+   },
+   "bno": {
+    "v": "check",
+    "why": "Nationality is not a criterion. BN(O) makes no difference; a post at a Swiss institution is what counts."
+   }
+  },
+  "polar": true,
+  "sourceUrl": "https://swisspolar.ch/spi-funding-instruments/polar-access-fund/",
+  "checked": "2026-12-23",
+  "phdLevel": true
+ },
+ {
+  "id": "polar-canada-fellowship",
+  "title": "POLAR Fellowship Program 2027-2028",
+  "org": "Polar Knowledge Canada",
+  "url": "https://www.canada.ca/en/polar-knowledge/funding/awards/fellowship/guidelines.html",
+  "category": "fellowship",
+  "topics": [
+   "polar",
+   "nature",
+   "geology"
+  ],
+  "audience": [
+   "B"
+  ],
+  "summary": "One-year fellowships for northern research with a northern host. For postdocs within 5 years of a PhD, and visiting researchers affiliated with a recognised university.",
+  "location": "Northern Canada",
+  "deadline": "2027-01-26",
+  "deadlineStatus": "open",
+  "reopens": "Annual call",
+  "cost": "partial",
+  "costNote": "CA$50,000 for April 2027 to March 2028. Two-thirds of awards go to Canadian citizens or permanent residents.",
+  "duration": "3-12m",
+  "womenOnly": false,
+  "studentOnly": false,
+  "pay": null,
+  "selectsBy": "institution",
+  "eligibility": {
+   "hksar": {
+    "v": "yes",
+    "why": "No restriction on nationality. University and northern institute affiliation are required, plus Canadian immigration clearance."
+   },
+   "bno": {
+    "v": "yes",
+    "why": "No restriction on nationality. The same affiliation and immigration rules apply."
+   }
+  },
+  "polar": true,
+  "sourceUrl": "https://www.canada.ca/en/polar-knowledge/funding/awards/fellowship/guidelines.html",
+  "checked": "2026-12-23",
+  "phdLevel": true
+ },
+ {
+  "id": "jirp-advanced-research",
+  "title": "JIRP Advanced Research Course 2027",
+  "org": "Juneau Icefield Research Program",
+  "url": "https://www.juneauicefield.org/grad-course",
+  "category": "course",
+  "topics": [
+   "polar",
+   "glacier",
+   "geology",
+   "hiking"
+  ],
+  "audience": [
+   "B"
+  ],
+  "summary": "Month-long graduate course with about three weeks living on an Alaskan icefield, 1 to 30 June 2027. For current graduate students or those starting in autumn 2027.",
+  "location": "Juneau Icefield, Alaska, USA",
+  "deadline": null,
+  "deadlineStatus": "open",
+  "reopens": "Annual; the page gives no closing date, so ask soon",
+  "cost": "over",
+  "costNote": "Field fee was US$3,000 in 2026 (2027 not final), plus about US$1,800 tuition. Travel, gear and insurance are extra.",
+  "duration": "2w-3m",
+  "womenOnly": false,
+  "studentOnly": true,
+  "pay": null,
+  "selectsBy": "institution",
+  "eligibility": {
+   "hksar": {
+    "v": "no",
+    "why": "International students are eligible only if they already hold a valid US study visa."
+   },
+   "bno": {
+    "v": "no",
+    "why": "The same rule applies: a valid US study visa is needed."
+   }
+  },
+  "polar": true,
+  "sourceUrl": "https://www.juneauicefield.org/grad-course",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "jirp-faculty",
+  "title": "JIRP Teaching Faculty 2027",
+  "org": "Juneau Icefield Research Program",
+  "url": "https://www.juneauicefield.org/faculty/application",
+  "category": "expedition",
+  "topics": [
+   "polar",
+   "glacier",
+   "geology",
+   "leadership"
+  ],
+  "audience": [
+   "B"
+  ],
+  "summary": "Teach field science to students living on the Juneau Icefield. Selection looks at teaching ability and fit with the curriculum. First-time faculty need two recommenders.",
+  "location": "Juneau Icefield, Alaska, USA",
+  "deadline": "2027-01-08",
+  "deadlineStatus": "open",
+  "reopens": "Opens mid-October; later applications are considered on a rolling basis",
+  "cost": "unknown",
+  "costNote": "The page does not say what is covered or whether faculty are paid. Ask before applying.",
+  "duration": "unknown",
+  "womenOnly": false,
+  "studentOnly": false,
+  "pay": null,
+  "selectsBy": "unknown",
+  "eligibility": {
+   "hksar": {
+    "v": "check",
+    "why": "No nationality rule is stated. US visa or work permission is not addressed."
+   },
+   "bno": {
+    "v": "check",
+    "why": "No nationality rule is stated. US visa or work permission is not addressed."
+   }
+  },
+  "polar": true,
+  "sourceUrl": "https://www.juneauicefield.org/faculty/application",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "unis-svalbard-courses",
+  "title": "UNIS courses in Svalbard (summer and autumn 2027)",
+  "org": "University Centre in Svalbard",
+  "url": "https://www.unis.no/studies/how-to-apply/",
+  "category": "course",
+  "topics": [
+   "polar",
+   "glacier",
+   "geology",
+   "nature"
+  ],
+  "audience": [
+   "B"
+  ],
+  "summary": "Arctic geology, geophysics, biology and technology courses at bachelor to PhD level. You must be enrolled at a university during your stay. Applications open on 1 February 2027.",
+  "location": "Longyearbyen, Svalbard",
+  "deadline": null,
+  "deadlineStatus": "closed-recurring",
+  "reopens": "Summer/autumn: opens 1 February, closes 1 March. Spring: opens 1 September, closes 1 October",
+  "cost": "unknown",
+  "costNote": "No tuition fee; NOK 710 semester fee. Travel, housing and food are self-funded, and some fieldwork carries a daily charge.",
+  "duration": "unknown",
+  "womenOnly": false,
+  "studentOnly": false,
+  "pay": null,
+  "selectsBy": "institution",
+  "eligibility": {
+   "hksar": {
+    "v": "check",
+    "why": "Enrolment is required. UNIS gives priority to citizens of EU/EEA, NATO and similar partner countries, and others may face access limits."
+   },
+   "bno": {
+    "v": "check",
+    "why": "UNIS looks at citizenship. BN(O) is not British citizenship, and the page does not say how it is treated."
+   }
+  },
+  "polar": true,
+  "sourceUrl": "https://www.unis.no/studies/how-to-apply/",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "karthaus-glaciology-school",
+  "title": "Karthaus course: Ice Sheets and Glaciers in the Climate System",
+  "org": "Utrecht University",
+  "url": "https://www.projects.science.uu.nl/iceclim/karthaus/application.php",
+  "category": "course",
+  "topics": [
+   "polar",
+   "glacier",
+   "geology"
+  ],
+  "audience": [
+   "B"
+  ],
+  "summary": "Ten-day glaciology course in the Italian Alps, 18 to 27 May 2027. Aimed at early-stage PhD students, with a few places for other junior scientists.",
+  "location": "Karthaus, northern Italy",
+  "deadline": "2027-01-10",
+  "deadlineStatus": "open",
+  "reopens": "Annual, early January deadline",
+  "cost": "unknown",
+  "costNote": "€1,200 covers board and lodging. Travel is extra, so with flights the total could be close to or above HK$20,000. Fee fellowships exclude high-income countries.",
+  "duration": "lt2w",
+  "womenOnly": false,
+  "studentOnly": false,
+  "pay": null,
+  "selectsBy": "none",
+  "eligibility": {
+   "hksar": {
+    "v": "check",
+    "why": "No nationality rule is stated, but places go mainly to PhD students. A Schengen visa check applies separately."
+   },
+   "bno": {
+    "v": "check",
+    "why": "No nationality rule is stated, but places go mainly to PhD students."
+   }
+  },
+  "polar": true,
+  "sourceUrl": "https://www.projects.science.uu.nl/iceclim/karthaus/application.php",
+  "checked": "2026-12-23",
+  "phdLevel": true
+ },
+ {
+  "id": "scott-base-crew",
+  "title": "Scott Base crew jobs",
+  "org": "Antarctica New Zealand",
+  "url": "https://www.antarcticanz.govt.nz/jobs",
+  "category": "expedition",
+  "topics": [
+   "polar",
+   "nature",
+   "leadership"
+  ],
+  "audience": [
+   "A",
+   "B"
+  ],
+  "summary": "Paid seasonal support jobs at New Zealand's Antarctic base, mostly September to February, with some winter roles. The most recent main round closed on 15 March 2026.",
+  "location": "Scott Base, Antarctica",
+  "deadline": null,
+  "deadlineStatus": "closed-recurring",
+  "reopens": "The 2026 round closed mid-March; check from February",
+  "cost": "full",
+  "costNote": "Training, food and accommodation are provided. Pay is not stated on the page.",
+  "duration": "3-12m",
+  "womenOnly": false,
+  "studentOnly": false,
+  "pay": null,
+  "selectsBy": "residence",
+  "eligibility": {
+   "hksar": {
+    "v": "check",
+    "why": "You must be eligible to work in New Zealand. A Hong Kong passport alone does not give this."
+   },
+   "bno": {
+    "v": "check",
+    "why": "You must be eligible to work in New Zealand. BN(O) status alone does not give this."
+   }
+  },
+  "polar": true,
+  "sourceUrl": "https://www.antarcticanz.govt.nz/media/news/antarctica-is-calling-applications-open-for-scott-base-crew",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "geolsoc-research-grants",
+  "title": "Geological Society Research Grants 2026-27",
+  "org": "Geological Society of London",
+  "url": "https://www.geolsoc.org.uk/careers-and-training/funding-opportunities/research-grants/",
+  "category": "grant",
+  "topics": [
+   "geology",
+   "glacier",
+   "gis"
+  ],
+  "audience": [
+   "B"
+  ],
+  "summary": "Small grants for geoscience research and fieldwork. You can apply without being a Fellow, but must become one to receive the money.",
+  "location": "Worldwide",
+  "deadline": "2027-02-08",
+  "deadlineStatus": "open",
+  "reopens": "Annual; opens 1 September",
+  "cost": "partial",
+  "costNote": "Up to £4,000. Some named funds have extra rules, such as being UK-based.",
+  "duration": "unknown",
+  "womenOnly": false,
+  "studentOnly": false,
+  "pay": null,
+  "selectsBy": "membership",
+  "eligibility": {
+   "hksar": {
+    "v": "check",
+    "why": "No nationality rule. Winners must join as a Fellow. The Robert Scott award is for UK-based applicants only."
+   },
+   "bno": {
+    "v": "check",
+    "why": "No nationality rule. Winners must join as a Fellow."
+   }
+  },
+  "polar": false,
+  "sourceUrl": "https://www.geolsoc.org.uk/careers-and-training/funding-opportunities/research-grants/",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "geolsoc-professional-bursary",
+  "title": "Geological Society Professional Development Bursaries",
+  "org": "Geological Society of London",
+  "url": "https://www.geolsoc.org.uk/careers-and-training/funding-opportunities/professional-development-bursaries/",
+  "category": "grant",
+  "topics": [
+   "geology",
+   "leadership"
+  ],
+  "audience": [
+   "B"
+  ],
+  "summary": "Money for courses, conferences or field trips for early-career geologists, mainly in industry. Preference for Fellows working towards or newly holding Chartered status.",
+  "location": "Worldwide",
+  "deadline": "2027-02-08",
+  "deadlineStatus": "open",
+  "reopens": "Annual; opens 1 September",
+  "cost": "partial",
+  "costNote": "Up to £2,000 for course fees, travel, subsistence or conferences. Taught master's fees are excluded.",
+  "duration": "unknown",
+  "womenOnly": false,
+  "studentOnly": false,
+  "pay": null,
+  "selectsBy": "membership",
+  "eligibility": {
+   "hksar": {
+    "v": "check",
+    "why": "Must be a Fellow of the Society. The guidance sets no nationality rule."
+   },
+   "bno": {
+    "v": "check",
+    "why": "Must be a Fellow of the Society. The guidance sets no nationality rule."
+   }
+  },
+  "polar": false,
+  "sourceUrl": "https://www.geolsoc.org.uk/media/g0scjnj3/pd_applicationguidance_2627.pdf",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "geolsoc-chartered-geologist",
+  "title": "Chartered Geologist (CGeol) application rounds 2027",
+  "org": "Geological Society of London",
+  "url": "https://www.geolsoc.org.uk/careers-and-training/chartership/become-chartered/",
+  "category": "course",
+  "topics": [
+   "geology",
+   "leadership"
+  ],
+  "audience": [
+   "B"
+  ],
+  "summary": "UK professional title for geologists. Needs Fellowship, a geoscience master's or equivalent, and usually 4 to 5 years of experience. 2027 rounds: 3 January, 28 March, 27 June, 19 September.",
+  "location": "Application from anywhere",
+  "deadline": "2027-03-28",
+  "deadlineStatus": "open",
+  "reopens": "Four rounds a year",
+  "cost": "within20k",
+  "costNote": "£133 application fee on the chartership page (the membership page shows £142), then £59 a year on top of Fellowship fees.",
+  "duration": "unknown",
+  "womenOnly": false,
+  "studentOnly": false,
+  "pay": null,
+  "selectsBy": "membership",
+  "eligibility": {
+   "hksar": {
+    "v": "check",
+    "why": "No nationality rule is stated. Rules for overseas applicants are not set out, so ask the chartership team."
+   },
+   "bno": {
+    "v": "check",
+    "why": "No nationality rule is stated. Professional status does not depend on BN(O)."
+   }
+  },
+  "polar": false,
+  "sourceUrl": "https://www.geolsoc.org.uk/careers-and-training/chartership/become-chartered/",
+  "checked": "2026-12-23"
+ },
+ {
+  "id": "explorers-club-impact-grants",
+  "title": "Explorers Club Impact Grants",
+  "org": "The Explorers Club",
+  "url": "https://www.explorers.org/grants/",
+  "category": "grant",
+  "topics": [
+   "nature",
+   "conservation",
+   "polar",
+   "geology"
+  ],
+  "audience": [
+   "A",
+   "B"
+  ],
+  "summary": "Expedition and project grants for people aged 21 or over in any field, with an emphasis on storytelling. Two written recommendations are required.",
+  "location": "Worldwide",
+  "deadline": null,
+  "deadlineStatus": "rolling",
+  "reopens": null,
+  "cost": "partial",
+  "costNote": "Amount not stated on the main grants page.",
+  "duration": "unknown",
+  "womenOnly": false,
+  "studentOnly": false,
+  "pay": null,
+  "selectsBy": "unknown",
+  "eligibility": {
+   "hksar": {
+    "v": "check",
+    "why": "No nationality rule on the main page. Some past Club grants reportedly excluded work in China or by Chinese citizens, so ask first."
+   },
+   "bno": {
+    "v": "check",
+    "why": "No nationality rule on the main page. Ask how the Club treats Hong Kong applicants."
+   }
+  },
+  "polar": false,
+  "sourceUrl": "https://www.explorers.org/grants/",
+  "checked": "2026-12-23"
+ }
+]

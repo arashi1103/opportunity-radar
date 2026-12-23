@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Opportunity Radar</title>
+<meta name="description" content="Jobs, fellowships, funded study and expeditions worldwide, updated daily.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><path d='M2 27 12 9l5 8 4-6 9 16z' fill='%23155e75'/></svg>">
+<link rel="alternate" type="application/rss+xml" title="Law &amp; Tech" href="feed-a.xml"><link rel="alternate" type="application/rss+xml" title="Earth &amp; Ice" href="feed-b.xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <svg class="contours" viewBox="0 0 600 160" preserveAspectRatio="xMaxYMid slice" aria-hidden="true"><g fill="none" stroke="currentColor"><path d="M330 170c-20-60 30-120 100-130s150 20 180 60"/><path d="M360 170c-14-48 26-96 84-104s120 18 160 54"/><path d="M390 170c-8-36 22-72 66-78s92 14 150 52"/><path d="M420 170c-4-24 18-48 48-52s66 10 130 46"/><path d="M450 170c0-14 12-26 30-28s44 6 90 34"/></g></svg>
+  <div class="wrap">
+    <h1>Opportunity Radar</h1>
+    <p id="updated">Loading…</p>
+    <nav aria-label="Pages"><button data-view="list" aria-current="page">Opportunities</button><button data-view="bno">BN(O) guide</button><button data-view="sources">Sources</button></nav>
+  </div>
+</header>
+<main class="wrap">
+  <section id="list">
+    <div class="profiles" role="group" aria-label="Profile" id="profiles"></div>
+    <div class="cats" role="group" aria-label="Type" id="cats"></div>
+    <div class="bar">
+      <label class="search">Search<input type="search" id="q" placeholder="e.g. Svalbard, privacy, Singapore"></label>
+      <label>Sort<select id="sort"><option value="score">Best match</option><option value="deadline">Deadline</option><option value="pay">Pay (HK$)</option><option value="new">Newest</option></select></label>
+    </div>
+    <details class="filters" id="filters"><summary>Filters <span id="fcount"></span></summary><div class="grid" id="fgrid"></div></details>
+    <p id="count" role="status"></p>
+    <ul id="items"></ul>
+    <button id="more" hidden>Show more</button>
+    <section id="manual"></section>
+  </section>
+  <section id="bno" hidden></section>
+  <section id="sources" hidden></section>
+</main>
+<footer class="wrap"><p>Matching is automatic and can be wrong. The official page always decides eligibility, deadlines and pay. Your saved, applied and hidden marks stay in this browser only.</p></footer>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,3 @@
+{ "name": "opportunity-radar", "version": "1.0.0", "private": true, "type": "module",
+  "scripts": { "test": "node --test", "fetch": "node src/fetch.mjs", "build": "node src/build.mjs" },
+  "engines": { "node": ">=20" } }
