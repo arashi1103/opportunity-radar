@@ -11,6 +11,7 @@ const LIMIT = { year: [9000, 3e6], month: [500, 3e5], week: [150, 2e4], day: [50
 
 /** Read a pay range from advert text. Needs a currency plus pay wording nearby, and a plausible size. */
 export function payFromText(text, { defaultCurrency = null, trusted = false } = {}) {
+  text = String(text || '').replace(/[$£€]\s?\d{2,3},\d{2}(?!\d)\s*(?:-|–|—|to)\s*[$£€]?\s?[\d,]+/g, ' ');   // mistyped ranges such as "$140,00 - $240,000"
   text = oneLine(text);
   RE.lastIndex = 0;
   let best = null;
@@ -46,7 +47,7 @@ export function toHKD(p, rates) {
   return { min: f(p.min ?? p.mid), max: f(p.max ?? p.mid) };
 }
 const levelOf = t => /\b(senior|sr\.?|lead|principal|staff|head|director|associate general counsel|general counsel)\b/i.test(t) ? 'senior' : 'mid';
-export const fieldOf = (it, profileField) => profileField === 'legal' ? 'legal' : /remote sensing|earth observation|satellite|imagery/i.test(it.title) ? 'remote-sensing' : /\bGIS\b|geospatial|mapping|maps?\b|cartograph|geodata/i.test(it.title) ? 'gis' : 'geology';
+export const fieldOf = (it, profileField) => profileField === 'legal' ? 'legal' : /remote sensing|earth observation|satellite|imagery/i.test(it.title) ? 'remote-sensing' : /\bGIS\b|geospatial|mapping|maps?\b|cartograph|geodata/i.test(it.title) ? 'gis' : /geo|glaci|cryo|mineral|hydro|subsurface|terrain|polar|field guide|climate|earth science|exploration/i.test(it.title) ? 'geology' : 'none';
 
 /** stated -> company estimate -> field estimate -> null. Every estimate keeps its source. */
 export function resolvePay(it, field, table, today) {

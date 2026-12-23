@@ -1,6 +1,7 @@
 {
   "budgetHKD": 20000,
   "minScore": 35,
+  "experienceYears": { "min": 4, "max": 5 },
   "maxPerProfileJobs": 150,
   "profiles": {
     "A": {
@@ -18,16 +19,19 @@
       "allowWomenOnly": true, "allowStudentOnly": false, "phdBoost": 0
     },
     "B": {
-      "name": "Earth & Ice",
+      "name": "Earth, Ice & Tech",
       "jobStrong": "\\b(geolog\\w*|geoscien\\w*|geospatial|GIS|remote sensing|glaci\\w*|geophysic\\w*|hydrogeolog\\w*|cartograph\\w*|geomorpholog\\w*|earth observation|geodata|geotechnical|geohazards?|cryospher\\w*|polar)\\b",
       "jobWeak": "\\b(mapping|maps?|imagery|satellite data|mineral exploration|terrain|subsurface|earth science\\w*|geodesy|photogrammetr\\w*|climate (scientist|risk)|field (guide|scientist))\\b",
-      "jobExclude": "\\b(intern|internship|account executive|sales|recruit\\w*|counsel|marketing|payroll|apprentice|co-?op|software|designer|stagiaire|general consideration|polarization|road ?map|process mapping|value stream)\\b",
+      "jobExclude": "\\b(intern|internship|account (executive|manager)|driller|back-?end|front-?end|full[- ]stack|devops|firmware|infrastructure|customer success|sales|recruit\\w*|counsel|marketing|payroll|apprentice|co-?op|(?<!(geospatial|GIS|mapping) )software|designer|stagiaire|general consideration|polarization|road ?map|process mapping|value stream)\\b",
+      "geotech": "\\b(GIS|geospatial|spatial data|remote sensing|earth observation|cartograph\\w*|geodata|geoinformat\\w*|photogrammetr\\w*|imagery|satellite data|maps?|mapping|geoscience (software|data)|subsurface (software|data|model\\w*)|geo-?AI|digital (twin|elevation)|google earth|earth engine)\\b",
+      "geoEmployerRoles": "\\b(product (manager|specialist|analyst|operations)|solutions? (engineer|architect|consultant|specialist)|implementation|data (analyst|scientist|specialist|quality|operations|curator)|(research|climate|applied|field) scientist|technical (writer|account manager|consultant)|program(me)? manager|(climate|risk|project) analyst|community manager)\\b",
+      "geoEmployerExclude": "\\b(financ\\w*|people|talent|security|accounting|revenue|FP&A|marketing|supply chain|manufactur\\w*|propulsion|avionics|hardware|facilities)\\b",
       "jobBoost": "\\b(analyst|scientist|specialist|product|data|field|exploration|research\\w*|consultant)\\b",
       "jobPenalty": "\\b(professor|lecturer|dean|director|vice president|vp)\\b",
       "field": "geology",
       "topics": {
         "glacier": 28, "polar": 26, "geology": 26, "gis": 24, "conservation": 14, "hiking": 14,
-        "nature": 10, "tech": 8, "leadership": 6
+        "nature": 10, "tech": 10, "leadership": 6
       },
       "allowWomenOnly": false, "allowStudentOnly": false, "phdBoost": 12
     }
@@ -41,7 +45,7 @@
     "polar": "\\b(polar (region|research|science|expedition|night|bear)\\w*|antarctic\\w*|arctic|svalbard|greenland)\\b",
     "glacier": "\\b(glaci\\w+|ice sheets?|cryospher\\w*|permafrost|icebergs?|sea ice)\\b",
     "geology": "\\b(geolog\\w*|geoscien\\w*|earth sciences?|volcan\\w*|geohazard\\w*|geophysic\\w*|geochemi\\w*|palaeo\\w*|paleo\\w*|mineralog\\w*|seism\\w*|geomorpholog\\w*)\\b",
-    "gis": "\\b(GIS|geospatial|remote sensing|earth observation|cartograph\\w*|geoinformat\\w*)\\b",
+    "gis": "\\b(GIS|geospatial|remote sensing|earth observation|cartograph\\w*|geoinformat\\w*|google earth|earth engine|openstreetmap|crisis mapping|digital mapping)\\b",
     "hiking": "\\b(hik(e|ing|ers?)|trekk?(ing)?|mountaineer\\w*|expeditions?|trail (building|maintenance|crew|volunteer\\w*))\\b",
     "aviation": "\\b(aviation|pilots? (scholarship|training|licen[cs]e)|flight training|student pilot|aerospace)\\b",
     "tech": "\\b(artificial intelligence|AI|technology|tech|digital|cybersecurity|machine learning)\\b",

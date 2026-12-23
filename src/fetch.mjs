@@ -3,6 +3,7 @@ import { get, pool } from './http.mjs';
 import * as N from './normalise.mjs';
 import { payFromText, dollarFor, resolvePay, fieldOf, toHKD } from './salary.mjs';
 import { scoreJob, scoreProgramme, findTopics } from './score.mjs';
+import { experienceFit } from './experience.mjs';
 import { readBoard } from './sources/boards.mjs';
 import { readRss } from './sources/feeds.mjs';
 import { readRemotive, readRemoteOk } from './sources/remote.mjs';
@@ -23,6 +24,8 @@ export function shape(r, { cfg, table, today, rates }) {
   if (it.deadlineState === 'closed-recurring') it.deadline = null;
   const flags = [], el = structuredClone(r.eligibility || {}), check = why => ({ v: 'check', why });
   if (it.kind === 'job') {
+    it.exp = experienceFit(r.title, text, cfg.experienceYears);
+    if (/\b(software|developer)\b/i.test(r.title)) flags.push('Coding-heavy role');
     it.work = N.workRules(text); it.duration = /fixed[- ]term|contract\b|temporary/i.test(`${r.title} ${r.employment || ''}`) ? 'unknown' : 'permanent'; it.cost = 'na';
     if (it.pay === undefined || it.pay === null) it.pay = payFromText(text, { defaultCurrency: dollarFor(it.countries[0]) });
     if (it.work.citizensOnly) { const o = it.work.citizensOnly; flags.push(`${o} citizenship or clearance`); el.hksar = { v: 'no', why: `The advert asks for ${o} citizenship, "US person" status or clearance.` }; el.bno = o === 'US' ? el.hksar : check('The advert asks for a British national or UK clearance. BN(O) is a form of British nationality but not British citizenship, so ask the employer.'); }
@@ -35,6 +38,7 @@ export function shape(r, { cfg, table, today, rates }) {
   } else {
     const gen = N.findCost(`${r.title} ${text}`);
     it.cost = r.cost || gen; it.duration = r.duration || N.findDuration(text);
+    if (it.kind === 'volunteering' && it.cost === 'full' && (it.remote || r.local)) it.cost = 'free';   // nothing to pay, but nobody is sponsoring it either
     const open = r.openToAll ?? N.isOpenToAll(text);
     const e = open ? { v: 'yes', why: 'The listing says applicants of any nationality can apply. Confirm on the official page.' } : check('The listing does not settle this. Check the official page.');
     el.hksar ||= e; el.bno ||= e;
@@ -45,7 +49,7 @@ export function shape(r, { cfg, table, today, rates }) {
   it.scores = {};
   for (const [id, p] of Object.entries(cfg.profiles)) {
     const s = it.kind === 'job' && r.source !== 'curated' ? scoreJob(it, p) : scoreProgramme({ ...it, text }, p, id, cfg);
-    if (s && (r.source === 'curated' || s.score >= cfg.minScore)) it.scores[id] = s;
+    if (s && (r.source === 'curated' || (s.relevance ?? s.score) >= cfg.minScore)) it.scores[id] = { score: s.score, why: s.why };
   }
   if (!Object.keys(it.scores).length) return null;
   const pf = cfg.profiles[Object.keys(it.scores)[0]].field;
@@ -54,9 +58,9 @@ export function shape(r, { cfg, table, today, rates }) {
   return {
     id: r.id || `${r.source}-${N.slug(r.url.replace(/^https?:\/\/[^/]+/, '')).slice(-70)}`, source: r.source, sourceName: r.sourceName, kind: it.kind,
     title: N.oneLine(r.title), org: N.oneLine(r.org || ''), url: r.url, location: N.trim(r.location || '', 140), region: it.region, countries: it.countries, remote: it.remote,
-    summary: N.trim(r.summary || (it.kind === 'job' ? '' : text), 260), posted: r.posted || '', deadline: it.deadline || null, deadlineState: it.deadlineState, reopens: r.reopens || null,
+    summary: N.trim(r.summary || (it.kind === 'job' ? '' : text), 260), posted: r.posted || '', deadline: it.deadline || null, opens: it.deadlineState === 'upcoming' ? r.opens : null, deadlineState: it.deadlineState, reopens: r.reopens || null,
     cost: it.cost, costNote: r.costNote || null, duration: it.duration, womenOnly: !!r.womenOnly, sponsorship: it.work?.sponsorship || null, flags, topics: it.showTopics,
-    pays, eligibility: el, selectsBy: r.selectsBy || null, polar: !!r.polar, sourceUrl: r.sourceUrl || null, checked: r.checked || null, scores: it.scores,
+    pays, eligibility: el, selectsBy: r.selectsBy || null, polar: !!r.polar, exp: it.exp || null, geotech: Object.values(it.scores).some(s => s.why.includes('Combines earth science or maps with technology')), fromHome: it.kind !== 'job' && (!!r.local || it.countries.includes('HK') || it.remote), sourceUrl: r.sourceUrl || null, checked: r.checked || null, scores: it.scores,
   };
 }
 
@@ -69,10 +73,10 @@ async function main() {
   let fx = oldFx;
   try { const j = await get('https://open.er-api.com/v6/latest/HKD', { json: true }); if (j.result === 'success') { fx = { date: new Date(j.time_last_update_unix * 1000).toISOString().slice(0, 10), rates: j.rates }; await writeFile(new URL('data/fx.json', root), JSON.stringify(fx)); } } catch (e) { console.warn('Exchange rates: kept previous (' + e.message + ')'); }
   const ctx = { cfg, table: sal.entries, today, rates: fx?.rates };
-  const P = Object.values(cfg.profiles), wanted = t => P.some(p => scoreJob({ title: t, brand: 3, remote: true }, p));
+  const P = Object.values(cfg.profiles), wanted = (t, geo) => P.some(p => scoreJob({ title: t, brand: 3, remote: true, geo }, p));
   const wantedProg = i => Object.entries(cfg.profiles).some(([id, p]) => scoreProgramme({ ...i, cost: 'full' }, p, id, cfg));
   const jobs = [
-    ...src.boards.map(b => ({ id: `${b.type}-${b.slug}`, name: b.company, url: { greenhouse: 'https://job-boards.greenhouse.io/', ashby: 'https://jobs.ashbyhq.com/', lever: 'https://jobs.lever.co/' }[b.type] + b.slug, run: async () => (await readBoard(b, wanted)).map(x => ({ ...x, org: b.company, brand: b.brand })) })),
+    ...src.boards.map(b => ({ id: `${b.type}-${b.slug}`, name: b.company, url: { greenhouse: 'https://job-boards.greenhouse.io/', ashby: 'https://jobs.ashbyhq.com/', lever: 'https://jobs.lever.co/' }[b.type] + b.slug, run: async () => (await readBoard(b, t => wanted(t, b.geo))).map(x => ({ ...x, org: b.company, brand: b.brand, geo: !!b.geo })) })),
     ...src.rss.map(s => ({ id: s.id, name: s.name, url: s.url, rolling: true, run: () => readRss(s, { wanted: wantedProg, cache }) })),
     { id: 'remotive', name: 'Remotive', url: 'https://remotive.com', run: () => readRemotive(wanted) },
     { id: 'remoteok', name: 'Remote OK', url: 'https://remoteok.com', run: () => readRemoteOk(wanted) },

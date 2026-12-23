@@ -2059,5 +2059,2025 @@
   "polar": false,
   "sourceUrl": "https://www.explorers.org/grants/",
   "checked": "2026-12-23"
+ },
+ {
+  "id": "missing-maps-hot-tasking-manager",
+  "title": "Missing Maps and HOT Tasking Manager: remote humanitarian mapping",
+  "org": "Missing Maps / Humanitarian OpenStreetMap Team",
+  "url": "https://missingmaps.org/hot-tasking-manager/",
+  "category": "volunteering",
+  "topics": [
+   "gis",
+   "tech"
+  ],
+  "audience": [
+   "B"
+  ],
+  "summary": "Trace buildings and roads from satellite images so aid teams have usable maps. Beginners can learn the basics in an afternoon; GIS users can move on to checking other people’s work.",
+  "location": "Remote",
+  "deadline": null,
+  "deadlineStatus": "rolling",
+  "reopens": "Always open",
+  "cost": "full",
+  "costNote": "Free. Done online in your own time.",
+  "duration": "unknown",
+  "womenOnly": false,
+  "studentOnly": false,
+  "pay": null,
+  "selectsBy": "none",
+  "eligibility": {
+   "hksar": {
+    "v": "yes",
+    "why": "The page describes volunteers worldwide mapping remotely, and lists no nationality limit."
+   },
+   "bno": {
+    "v": "yes",
+    "why": "Same. No passport or visa is involved."
+   }
+  },
+  "polar": false,
+  "sourceUrl": "https://missingmaps.org/hot-tasking-manager/",
+  "checked": "2026-12-23",
+  "remote": true,
+  "local": false
+ },
+ {
+  "id": "mapswipe",
+  "title": "MapSwipe: quick satellite image checks by app or browser",
+  "org": "MapSwipe",
+  "url": "https://mapswipe.org/en/",
+  "category": "volunteering",
+  "topics": [
+   "gis",
+   "tech",
+   "nature"
+  ],
+  "audience": [
+   "B"
+  ],
+  "summary": "Swipe through satellite and street images to spot buildings, check map data or flag environmental change. Easy to do in short breaks from home or on the go.",
+  "location": "Remote",
+  "deadline": null,
+  "deadlineStatus": "rolling",
+  "reopens": "Always open",
+  "cost": "full",
+  "costNote": "Free. Done online in your own time. The site lists no fee.",
+  "duration": "unknown",
+  "womenOnly": false,
+  "studentOnly": false,
+  "pay": null,
+  "selectsBy": "none",
+  "eligibility": {
+   "hksar": {
+    "v": "yes",
+    "why": "Remote, with no nationality limit stated."
+   },
+   "bno": {
+    "v": "yes",
+    "why": "Remote, with no nationality limit stated."
+   }
+  },
+  "polar": false,
+  "sourceUrl": "https://mapswipe.org/en/",
+  "checked": "2026-12-23",
+  "remote": true,
+  "local": false
+ },
+ {
+  "id": "mapaction-geospatial-volunteer-2027",
+  "title": "MapAction Deployable Geospatial Volunteer",
+  "org": "MapAction",
+  "url": "https://mapaction.org/get-involved/volunteer/",
+  "category": "volunteering",
+  "topics": [
+   "gis",
+   "tech",
+   "geology"
+  ],
+  "audience": [
+   "B"
+  ],
+  "summary": "Join a trained team that makes maps for disaster response. The current intake closes on 14 January 2027 and selection is competitive. A strong fit for GIS skills, but regular UK training may be hard from Hong Kong.",
+  "location": "UK-based training, with deployments worldwide",
+  "deadline": "2027-01-14",
+  "deadlineStatus": "open",
+  "reopens": "Recruitment opens in windows",
+  "cost": "unknown",
+  "costNote": "The page does not say who pays for travel. Repeated trips from Hong Kong for UK training could go over HK$20,000.",
+  "duration": "gt1y",
+  "womenOnly": false,
+  "studentOnly": false,
+  "pay": null,
+  "selectsBy": "unknown",
+  "eligibility": {
+   "hksar": {
+    "v": "check",
+    "why": "No nationality rule is stated. An earlier advert asked volunteers to live in, or within easy and affordable reach of, the UK. Ask before applying."
+   },
+   "bno": {
+    "v": "check",
+    "why": "Same location question. More realistic if you live in the UK on a BN(O) visa."
+   }
+  },
+  "polar": false,
+  "sourceUrl": "https://mapaction.org/get-involved/volunteer/",
+  "checked": "2026-12-23",
+  "remote": false,
+  "local": false
+ },
+ {
+  "id": "unv-online-volunteering",
+  "title": "UN Online Volunteering",
+  "org": "United Nations Volunteers (UNV)",
+  "url": "https://www.unv.org/become-online-volunteer",
+  "category": "volunteering",
+  "topics": [
+   "law",
+   "tech",
+   "gis",
+   "leadership"
+  ],
+  "audience": [
+   "A",
+   "B"
+  ],
+  "summary": "Short online tasks for UN bodies and civil society groups, up to 20 hours a week and 12 weeks each. Look for legal, mapping or tech work. UNV’s main page blocked automated reading, so details come from search listings.",
+  "location": "Remote",
+  "deadline": null,
+  "deadlineStatus": "rolling",
+  "reopens": "New tasks appear all year",
+  "cost": "full",
+  "costNote": "Unpaid, done online. UNV says volunteers must not be asked for money.",
+  "duration": "2w-3m",
+  "womenOnly": false,
+  "studentOnly": false,
+  "pay": null,
+  "selectsBy": "none",
+  "eligibility": {
+   "hksar": {
+    "v": "yes",
+    "why": "UNV’s search listing says anyone aged 18 or over can join from anywhere. Each task sets its own skill needs."
+   },
+   "bno": {
+    "v": "yes",
+    "why": "Same rule; location and background do not matter."
+   }
+  },
+  "polar": false,
+  "sourceUrl": "https://explore.unv.org/node/122",
+  "checked": "2026-12-23",
+  "remote": true,
+  "local": false
+ },
+ {
+  "id": "unv-international-specialist",
+  "title": "UN Volunteer Specialist (international assignments)",
+  "org": "United Nations Volunteers (UNV)",
+  "url": "https://app.unv.org/",
+  "category": "volunteering",
+  "topics": [
+   "law",
+   "gis",
+   "conservation",
+   "leadership"
+  ],
+  "audience": [
+   "A",
+   "B"
+  ],
+  "summary": "Full-time UN placements for people with at least three years’ experience, from 1 to 48 months. A monthly living allowance and insurance are included. Suits both a lawyer and a GIS or geoscience professional.",
+  "location": "Worldwide, depending on the assignment",
+  "deadline": null,
+  "deadlineStatus": "rolling",
+  "reopens": "Assignments are posted all year, each with its own deadline",
+  "cost": "partial",
+  "costNote": "Living allowance and insurance are provided, plus an entry lump sum on long-term assignments. Travel cover was not confirmed; check the assignment’s conditions.",
+  "duration": "unknown",
+  "womenOnly": false,
+  "studentOnly": false,
+  "pay": null,
+  "selectsBy": "unknown",
+  "eligibility": {
+   "hksar": {
+    "v": "check",
+    "why": "UNV’s flyer lists age and experience but no nationality rule. Check how UNV records Hong Kong nationality, and each assignment’s rules."
+   },
+   "bno": {
+    "v": "check",
+    "why": "Same. Ask UNV whether BN(O) status can be used in your profile."
+   }
+  },
+  "polar": false,
+  "sourceUrl": "https://learning.unv.org/local/uvp_user_sync/content/pdfs/category_specialist.pdf",
+  "checked": "2026-12-23",
+  "remote": false,
+  "local": false
+ },
+ {
+  "id": "notes-from-nature-georeferencing",
+  "title": "Putting Biodiversity on the Map: georeferencing",
+  "org": "Notes from Nature / Zooniverse",
+  "url": "https://www.zooniverse.org/projects/md68135/notes-from-nature-putting-biodiversity-on-the-map",
+  "category": "volunteering",
+  "topics": [
+   "gis",
+   "nature",
+   "conservation"
+  ],
+  "audience": [
+   "B"
+  ],
+  "summary": "Turn old museum location notes into map coordinates, with a practice set to learn on. Launched in October 2026 and shown as 79% complete, so it may run out; other Zooniverse projects are open too.",
+  "location": "Remote",
+  "deadline": null,
+  "deadlineStatus": "rolling",
+  "reopens": "Open until the current data runs out",
+  "cost": "full",
+  "costNote": "Free. Done online in your own time.",
+  "duration": "unknown",
+  "womenOnly": false,
+  "studentOnly": false,
+  "pay": null,
+  "selectsBy": "none",
+  "eligibility": {
+   "hksar": {
+    "v": "yes",
+    "why": "Zooniverse says anyone can take part, with no special background needed."
+   },
+   "bno": {
+    "v": "yes",
+    "why": "Same. No passport or visa is involved."
+   }
+  },
+  "polar": false,
+  "sourceUrl": "https://www.zooniverse.org/projects/md68135/notes-from-nature-putting-biodiversity-on-the-map",
+  "checked": "2026-12-23",
+  "remote": true,
+  "local": false
+ },
+ {
+  "id": "bellingcat-volunteer-community",
+  "title": "Bellingcat Volunteer Community",
+  "org": "Bellingcat",
+  "url": "https://www.bc-community.org/",
+  "category": "volunteering",
+  "topics": [
+   "gis",
+   "law",
+   "tech"
+  ],
+  "audience": [
+   "A",
+   "B"
+  ],
+  "summary": "Help open-source investigations, including geolocating images and mapping civilian harm. You need basic open-source research skills. Join the waitlist now; small groups are taken twice a year. Think through personal and legal risk first.",
+  "location": "Remote",
+  "deadline": null,
+  "deadlineStatus": "rolling",
+  "reopens": "Waitlist open; outreach usually April to May and October to November",
+  "cost": "full",
+  "costNote": "Unpaid and online. No fee is mentioned.",
+  "duration": "unknown",
+  "womenOnly": false,
+  "studentOnly": false,
+  "pay": null,
+  "selectsBy": "none",
+  "eligibility": {
+   "hksar": {
+    "v": "yes",
+    "why": "Global, with no country limit, for over-18s. Applicants are told to weigh local legal and safety risks."
+   },
+   "bno": {
+    "v": "yes",
+    "why": "Same. Serving military, police and intelligence staff are excluded."
+   }
+  },
+  "polar": false,
+  "sourceUrl": "https://www.bc-community.org/faq",
+  "checked": "2026-12-23",
+  "remote": true,
+  "local": false
+ },
+ {
+  "id": "translators-without-borders-community",
+  "title": "Translators without Borders community",
+  "org": "CLEAR Global / Translators without Borders",
+  "url": "https://translatorswithoutborders.org/volunteer/",
+  "category": "volunteering",
+  "topics": [
+   "leadership"
+  ],
+  "audience": [
+   "A",
+   "B"
+  ],
+  "summary": "Translate or review aid information for people in crisis, using your second language. The sign-up page blocked automated reading, so check whether Chinese–English work is currently needed.",
+  "location": "Remote",
+  "deadline": null,
+  "deadlineStatus": "rolling",
+  "reopens": "Registration form is open",
+  "cost": "full",
+  "costNote": "Unpaid and online. No fee was seen.",
+  "duration": "unknown",
+  "womenOnly": false,
+  "studentOnly": false,
+  "pay": null,
+  "selectsBy": "unknown",
+  "eligibility": {
+   "hksar": {
+    "v": "check",
+    "why": "The page describes a worldwide community but gives no eligibility rules. Confirm on the sign-up form."
+   },
+   "bno": {
+    "v": "check",
+    "why": "Same; no nationality rule was found."
+   }
+  },
+  "polar": false,
+  "sourceUrl": "https://translatorswithoutborders.org/volunteer/",
+  "checked": "2026-12-23",
+  "remote": true,
+  "local": false
+ },
+ {
+  "id": "clix-hong-kong",
+  "title": "CLIX: Hong Kong pro bono matching portal",
+  "org": "PILnet and Equal Justice",
+  "url": "https://www.clixhk.org/",
+  "category": "volunteering",
+  "topics": [
+   "law"
+  ],
+  "audience": [
+   "A"
+  ],
+  "summary": "Browse vetted requests from Hong Kong charities and social enterprises, then offer help on the ones you like. In-house lawyers can join individually, with no minimum hours. Check insurance before giving legal advice.",
+  "location": "Hong Kong",
+  "deadline": null,
+  "deadlineStatus": "rolling",
+  "reopens": "Always open; register by email",
+  "cost": "full",
+  "costNote": "Free to join, according to the ACC Hong Kong in-house pro bono guide (2024).",
+  "duration": "unknown",
+  "womenOnly": false,
+  "studentOnly": false,
+  "pay": null,
+  "selectsBy": "none",
+  "eligibility": {
+   "hksar": {
+    "v": "yes",
+    "why": "Open to lawyers and in-house teams in Hong Kong. No nationality limit is stated."
+   },
+   "bno": {
+    "v": "yes",
+    "why": "Same. What matters is your legal qualification and practising position."
+   }
+  },
+  "polar": false,
+  "sourceUrl": "https://acc.com/sites/default/files/2024-11/Pro-Bono-Legal-Work-in-Hong-Kong---A-Guide-for-In-house-Counsel_0.pdf",
+  "checked": "2026-12-23",
+  "remote": false,
+  "local": true
+ },
+ {
+  "id": "pilnet-global-clearinghouse",
+  "title": "PILnet Global Clearinghouse and Hong Kong Pro Bono Roundtable",
+  "org": "PILnet",
+  "url": "https://www.pilnet.org/get-involved/",
+  "category": "volunteering",
+  "topics": [
+   "law"
+  ],
+  "audience": [
+   "A"
+  ],
+  "summary": "Subscribe for a regular list of pro bono projects for charities and rights groups in Hong Kong and abroad. The quarterly Hong Kong Roundtable is a good way to meet others doing this work.",
+  "location": "Hong Kong and remote",
+  "deadline": null,
+  "deadlineStatus": "rolling",
+  "reopens": "Mailing lists are always open",
+  "cost": "full",
+  "costNote": "No fee is mentioned. Work is unpaid.",
+  "duration": "unknown",
+  "womenOnly": false,
+  "studentOnly": false,
+  "pay": null,
+  "selectsBy": "unknown",
+  "eligibility": {
+   "hksar": {
+    "v": "check",
+    "why": "The page gives no eligibility rules. The ACC guide says all interested legal professionals can join the Roundtable; confirm for the Clearinghouse."
+   },
+   "bno": {
+    "v": "check",
+    "why": "Same; no nationality rule was found."
+   }
+  },
+  "polar": false,
+  "sourceUrl": "https://www.pilnet.org/get-involved/",
+  "checked": "2026-12-23",
+  "remote": true,
+  "local": true
+ },
+ {
+  "id": "pro-bono-hk-legal-clinic",
+  "title": "Pro Bono HK volunteer lawyers and Community Legal Clinic",
+  "org": "Pro Bono HK",
+  "url": "https://www.probonohk.org/volunteer",
+  "category": "volunteering",
+  "topics": [
+   "law"
+  ],
+  "audience": [
+   "A"
+  ],
+  "summary": "Help people who cannot get legal aid, or support research, seminars and charity outreach. Expect about 8 hours a month. In-house counsel can sign up and choose roles that avoid direct advice.",
+  "location": "Hong Kong (Sham Shui Po) and online",
+  "deadline": null,
+  "deadlineStatus": "rolling",
+  "reopens": "Sign-up form is open",
+  "cost": "full",
+  "costNote": "No fee is mentioned. Local travel only. Check professional indemnity cover before advising clients.",
+  "duration": "unknown",
+  "womenOnly": false,
+  "studentOnly": false,
+  "pay": null,
+  "selectsBy": "residence",
+  "eligibility": {
+   "hksar": {
+    "v": "yes",
+    "why": "Requires the right to work in Hong Kong and no criminal record. Passport type is not a test."
+   },
+   "bno": {
+    "v": "yes",
+    "why": "Same. You qualify through your Hong Kong status, not BN(O)."
+   }
+  },
+  "polar": false,
+  "sourceUrl": "https://www.probonohk.org/volunteer",
+  "checked": "2026-12-23",
+  "remote": false,
+  "local": true
+ },
+ {
+  "id": "ask-pro-bono-lawyer",
+  "title": "ASK pro bono lawyers for refugees and asylum seekers",
+  "org": "ASK (Asylum Services & Knowledge), formerly Justice Centre Hong Kong",
+  "url": "https://ask.org.hk/pro-bono-partnerships",
+  "category": "volunteering",
+  "topics": [
+   "law"
+  ],
+  "audience": [
+   "A"
+  ],
+  "summary": "Help prepare and screen protection claims, with training and supervision from ASK’s legal team. A good route into human rights work without previous asylum law experience.",
+  "location": "Hong Kong",
+  "deadline": null,
+  "deadlineStatus": "rolling",
+  "reopens": "Contact the pro bono team at any time",
+  "cost": "unknown",
+  "costNote": "Local, unpaid role. ASK offers an individual membership guide; check whether joining has a fee.",
+  "duration": "unknown",
+  "womenOnly": false,
+  "studentOnly": false,
+  "pay": null,
+  "selectsBy": "unknown",
+  "eligibility": {
+   "hksar": {
+    "v": "check",
+    "why": "Individual lawyers are welcome, but the page does not state requirements. Ask about practising certificate and insurance."
+   },
+   "bno": {
+    "v": "check",
+    "why": "Same; no nationality rule is stated."
+   }
+  },
+  "polar": false,
+  "sourceUrl": "https://ask.org.hk/pro-bono-partnerships",
+  "checked": "2026-12-23",
+  "remote": false,
+  "local": true
+ },
+ {
+  "id": "procedural-advice-scheme-community-lawyer",
+  "title": "Procedural Advice Scheme: community lawyer",
+  "org": "Administration Wing, HKSAR Government",
+  "url": "https://admwing.gov.hk/eng/public_service/paso.htm",
+  "category": "volunteering",
+  "topics": [
+   "law"
+  ],
+  "audience": [
+   "A"
+  ],
+  "summary": "Give procedural advice to people running their own civil cases. You need at least two years’ post-qualification experience and a current practising certificate. Sessions are two or four hours on weekdays.",
+  "location": "Hong Kong (Admiralty and Wan Chai)",
+  "deadline": null,
+  "deadlineStatus": "rolling",
+  "reopens": "Enrol at any time of year",
+  "cost": "full",
+  "costNote": "No cost. An honorarium of HK$1,000 per four hours, or HK$500 per two hours, is offered. Ask the scheme about insurance and your employer about time off.",
+  "duration": "unknown",
+  "womenOnly": false,
+  "studentOnly": false,
+  "pay": null,
+  "selectsBy": "none",
+  "eligibility": {
+   "hksar": {
+    "v": "yes",
+    "why": "Based on Hong Kong legal qualification and experience. No nationality limit is stated."
+   },
+   "bno": {
+    "v": "yes",
+    "why": "Same. The form asks for a Hong Kong ID card number."
+   }
+  },
+  "polar": false,
+  "sourceUrl": "https://admwing.gov.hk/pdf/paso/CLPASO_Enrolment_Lawyer.pdf",
+  "checked": "2026-12-23",
+  "remote": false,
+  "local": true
+ },
+ {
+  "id": "help-for-domestic-workers-volunteer",
+  "title": "HELP for Domestic Workers volunteers",
+  "org": "HELP for Domestic Workers",
+  "url": "https://helpfordomesticworkers.org/get-involved/volunteer/",
+  "category": "volunteering",
+  "topics": [
+   "law",
+   "psychology"
+  ],
+  "audience": [
+   "A"
+  ],
+  "summary": "Support migrant domestic workers through casework, programmes, communications or translation. Casework suits someone with legal training and patience. Apply by email with your CV.",
+  "location": "Hong Kong",
+  "deadline": null,
+  "deadlineStatus": "rolling",
+  "reopens": "Apply by email at any time",
+  "cost": "full",
+  "costNote": "Local, unpaid role. No fee is mentioned.",
+  "duration": "unknown",
+  "womenOnly": false,
+  "studentOnly": false,
+  "pay": null,
+  "selectsBy": "unknown",
+  "eligibility": {
+   "hksar": {
+    "v": "check",
+    "why": "No eligibility rule is stated. Ask about hours and whether a Hong Kong ID card is needed."
+   },
+   "bno": {
+    "v": "check",
+    "why": "Same; no nationality rule is stated."
+   }
+  },
+  "polar": false,
+  "sourceUrl": "https://helpfordomesticworkers.org/get-involved/volunteer/",
+  "checked": "2026-12-23",
+  "remote": false,
+  "local": true
+ },
+ {
+  "id": "samaritans-hong-kong-listener-2027",
+  "title": "The Samaritans Hong Kong listening volunteer 2027",
+  "org": "The Samaritans Hong Kong",
+  "url": "https://samaritans.org.hk/volunteer/?lang=en",
+  "category": "volunteering",
+  "topics": [
+   "psychology"
+  ],
+  "audience": [
+   "A",
+   "B"
+  ],
+  "summary": "Train to answer a suicide prevention hotline. The next intake starts with an information evening on 17 February 2027, followed by about six weeks of compulsory sessions in English and supported first shifts.",
+  "location": "Hong Kong",
+  "deadline": null,
+  "deadlineStatus": "open",
+  "reopens": "Later 2027 intakes: June to July and October to November",
+  "cost": "unknown",
+  "costNote": "Local, unpaid role. The page raises the question of a training fee, but the answer could not be read; ask first.",
+  "duration": "unknown",
+  "womenOnly": false,
+  "studentOnly": false,
+  "pay": null,
+  "selectsBy": "residence",
+  "eligibility": {
+   "hksar": {
+    "v": "yes",
+    "why": "Needs a Hong Kong ID card, age 21 or over and the right to volunteer in Hong Kong. Passport type is not a test."
+   },
+   "bno": {
+    "v": "yes",
+    "why": "Same. You qualify through your Hong Kong ID card."
+   }
+  },
+  "polar": false,
+  "sourceUrl": "https://samaritans.org.hk/volunteer/?lang=en",
+  "checked": "2026-12-23",
+  "remote": false,
+  "local": true
+ },
+ {
+  "id": "afcd-trail-volunteer-scheme",
+  "title": "Country Parks Trail Volunteer Scheme",
+  "org": "Agriculture, Fisheries and Conservation Department",
+  "url": "https://www.natureintouch.gov.hk/en/cp_trail_volunteer_scheme",
+  "category": "volunteering",
+  "topics": [
+   "hiking",
+   "conservation",
+   "nature"
+  ],
+  "audience": [
+   "A",
+   "B"
+  ],
+  "summary": "Learn hands-on trail repair on weekends from October to March. Take a trail maintenance workshop first, as proof is needed to apply. The last listed recruitment, for 2025, is closed.",
+  "location": "Hong Kong country parks",
+  "deadline": null,
+  "deadlineStatus": "closed-recurring",
+  "reopens": "No next date is listed. In 2025, results came out by the end of September.",
+  "cost": "full",
+  "costNote": "No fee is listed. Volunteers cover their own transport and insurance.",
+  "duration": "unknown",
+  "womenOnly": false,
+  "studentOnly": false,
+  "pay": null,
+  "selectsBy": "residence",
+  "eligibility": {
+   "hksar": {
+    "v": "yes",
+    "why": "Open to Hong Kong residents aged 18 or over who read Chinese and speak Cantonese."
+   },
+   "bno": {
+    "v": "yes",
+    "why": "Same. Hong Kong residence is what counts."
+   }
+  },
+  "polar": false,
+  "sourceUrl": "https://www.natureintouch.gov.hk/en/cp_trail_volunteer_scheme",
+  "checked": "2026-12-23",
+  "remote": false,
+  "local": true
+ },
+ {
+  "id": "country-park-volunteer-scheme",
+  "title": "Country Park Volunteer Scheme",
+  "org": "AFCD and Friends of the Country Parks",
+  "url": "https://www.natureintouch.gov.hk/en/volunteer-scheme",
+  "category": "volunteering",
+  "topics": [
+   "hiking",
+   "nature",
+   "conservation"
+  ],
+  "audience": [
+   "A",
+   "B"
+  ],
+  "summary": "Lead guided walks, patrol trails or help with country park upkeep for 20 hours a year after training. The guiding role would suit someone who can explain landscapes and rocks.",
+  "location": "Hong Kong country parks",
+  "deadline": null,
+  "deadlineStatus": "closed-recurring",
+  "reopens": "The 2026 round ran from 13 April to 5 May; watch from April 2027",
+  "cost": "full",
+  "costNote": "No fee is mentioned. Volunteers cover their own transport and insurance.",
+  "duration": "unknown",
+  "womenOnly": false,
+  "studentOnly": false,
+  "pay": null,
+  "selectsBy": "residence",
+  "eligibility": {
+   "hksar": {
+    "v": "yes",
+    "why": "Open to Hong Kong residents aged 16 or over who read Chinese and speak Cantonese."
+   },
+   "bno": {
+    "v": "yes",
+    "why": "Same. Hong Kong residence is what counts."
+   }
+  },
+  "polar": false,
+  "sourceUrl": "https://www.natureintouch.gov.hk/en/volunteer-scheme",
+  "checked": "2026-12-23",
+  "remote": false,
+  "local": true
+ },
+ {
+  "id": "kfbg-fauna-conservation-volunteer",
+  "title": "Kadoorie Farm fauna conservation volunteer",
+  "org": "Kadoorie Farm and Botanic Garden",
+  "url": "https://kfbg.org/en/volunteer/fauna-conservation-volunteer",
+  "category": "volunteering",
+  "topics": [
+   "conservation",
+   "nature"
+  ],
+  "audience": [
+   "A",
+   "B"
+  ],
+  "summary": "Help rescued native wildlife, or support turtle and amphibian projects, specimen care and data entry. The minimum is 10 working days; some project roles prefer one day a week over several months.",
+  "location": "Tai Po, Hong Kong",
+  "deadline": null,
+  "deadlineStatus": "rolling",
+  "reopens": "Recruiting now, through an online form",
+  "cost": "full",
+  "costNote": "No fee is listed for Hong Kong residents. A tetanus vaccination is required.",
+  "duration": "lt2w",
+  "womenOnly": false,
+  "studentOnly": false,
+  "pay": null,
+  "selectsBy": "residence",
+  "eligibility": {
+   "hksar": {
+    "v": "yes",
+    "why": "Open to Hong Kong permanent residents aged 16 to 65. Non-residents face extra visa steps."
+   },
+   "bno": {
+    "v": "yes",
+    "why": "Same, if you are a Hong Kong permanent resident."
+   }
+  },
+  "polar": false,
+  "sourceUrl": "https://kfbg.org/en/volunteer/fauna-conservation-volunteer",
+  "checked": "2026-12-23",
+  "remote": false,
+  "local": true
+ },
+ {
+  "id": "seeds-iceland-workcamps-2027",
+  "title": "SEEDS Iceland short workcamps 2027",
+  "org": "SEEDS Iceland",
+  "url": "https://www.seeds.is/workcamps",
+  "category": "volunteering",
+  "topics": [
+   "nature",
+   "conservation"
+  ],
+  "audience": [
+   "A",
+   "B"
+  ],
+  "summary": "Live and work with an international group for 9 to 16 days. Winter and spring camps in Reykjavik focus on environment and photography; summer camps include outdoor projects.",
+  "location": "Iceland, mostly Reykjavik until May",
+  "deadline": null,
+  "deadlineStatus": "rolling",
+  "reopens": "2027 camps are listed from January to May; places are first come, first served",
+  "cost": "within20k",
+  "costNote": "Food and shared lodging are included. The January camp costs €450 (about HK$4,000); fees vary and are higher in summer. We estimate flights from Hong Kong at HK$8,000–12,000.",
+  "duration": "lt2w",
+  "womenOnly": false,
+  "studentOnly": false,
+  "pay": null,
+  "selectsBy": "unknown",
+  "eligibility": {
+   "hksar": {
+    "v": "check",
+    "why": "Volunteers from over 50 countries have joined, but visa rules are not covered. SEEDS may ask you to apply through a partner in your home area."
+   },
+   "bno": {
+    "v": "check",
+    "why": "Same. Check Icelandic entry rules for the passport you use."
+   }
+  },
+  "polar": false,
+  "sourceUrl": "https://www.seeds.is/faqs",
+  "checked": "2026-12-23",
+  "remote": false,
+  "local": false
+ },
+ {
+  "id": "iceland-conservation-volunteers-2027",
+  "title": "Iceland Conservation Volunteers trail teams",
+  "org": "Nature Conservation Agency of Iceland",
+  "url": "https://www.nattura.is/vernd/general-information",
+  "category": "volunteering",
+  "topics": [
+   "hiking",
+   "conservation",
+   "nature",
+   "glacier",
+   "geology"
+  ],
+  "audience": [
+   "A",
+   "B"
+  ],
+  "summary": "Ten weeks repairing trails and restoring land in national parks. The 2026 sites included Skaftafell, Jökulsárlón and Askja. You must be over 20, fit and used to camping. A career break is needed.",
+  "location": "National parks and reserves across Iceland",
+  "deadline": null,
+  "deadlineStatus": "closed-recurring",
+  "reopens": "2027 dates are not posted. The 2026 deadline was 15 February, so check in January.",
+  "cost": "within20k",
+  "costNote": "No fee. Food, local transport and campsites are provided, except in the holiday week. Bring a tent and insurance. We estimate flights from Hong Kong at HK$8,000–12,000.",
+  "duration": "2w-3m",
+  "womenOnly": false,
+  "studentOnly": false,
+  "pay": null,
+  "selectsBy": "none",
+  "eligibility": {
+   "hksar": {
+    "v": "yes",
+    "why": "The 2026 outline accepts volunteers from outside Schengen, who arrange their own visa. The agency helps with documents."
+   },
+   "bno": {
+    "v": "yes",
+    "why": "Same rule. Keep your total Schengen stay within 90 days in any 180, or a residence permit is needed."
+   }
+  },
+  "polar": false,
+  "sourceUrl": "https://www.nattura.is/media/file/26-ICV_TT-OUTLINE.pdf",
+  "checked": "2026-12-23",
+  "remote": false,
+  "local": false
+ },
+ {
+  "id": "rspb-residential-volunteering",
+  "title": "RSPB residential volunteering",
+  "org": "RSPB",
+  "url": "https://www.rspb.org.uk/helping-nature/volunteering/residential-volunteering",
+  "category": "volunteering",
+  "topics": [
+   "conservation",
+   "nature"
+  ],
+  "audience": [
+   "A",
+   "B"
+  ],
+  "summary": "Stay on a UK nature reserve for a week or more and help with habitats, wildlife surveys or visitors. There are more than 40 reserves; longer placements of 6 to 12 months also exist.",
+  "location": "More than 40 reserves across the UK",
+  "deadline": null,
+  "deadlineStatus": "rolling",
+  "reopens": "Roles are listed all year",
+  "cost": "within20k",
+  "costNote": "No fee and free lodging. You buy food and UK transport. We estimate flights from Hong Kong at HK$6,000–10,000.",
+  "duration": "lt2w",
+  "womenOnly": false,
+  "studentOnly": false,
+  "pay": null,
+  "selectsBy": "none",
+  "eligibility": {
+   "hksar": {
+    "v": "yes",
+    "why": "Volunteers from any country with a valid visa are welcome. UK visitors may volunteer for up to 30 days with a registered charity. RSPB cannot sponsor visas."
+   },
+   "bno": {
+    "v": "yes",
+    "why": "Open to any country. If you hold a BN(O) visa, check its conditions for longer stays; otherwise the 30-day visitor limit applies."
+   }
+  },
+  "polar": false,
+  "sourceUrl": "https://www.rspb.org.uk/helping-nature/volunteering/residential-volunteering/faqs",
+  "checked": "2026-12-23",
+  "remote": false,
+  "local": false
+ },
+ {
+  "id": "bergwaldprojekt-switzerland-2027",
+  "title": "Bergwaldprojekt mountain forest weeks 2027",
+  "org": "Bergwaldprojekt Switzerland",
+  "url": "https://www.bergwaldprojekt.ch/en/projects-adults",
+  "category": "volunteering",
+  "topics": [
+   "hiking",
+   "conservation",
+   "nature"
+  ],
+  "audience": [
+   "A",
+   "B"
+  ],
+  "summary": "Spend a week caring for Alpine forests that protect villages from avalanches and rockfall. Weeks run from January to December 2027; Grindelwald had places in May and October. The work is steep and physical.",
+  "location": "Swiss Alps, with some weeks in Austria and Liechtenstein",
+  "deadline": null,
+  "deadlineStatus": "rolling",
+  "reopens": "2027 weeks are open for booking and some are full",
+  "cost": "within20k",
+  "costNote": "Free, including meals and simple lodging. You pay travel and insurance. We estimate flights from Hong Kong at HK$6,000–10,000, plus Swiss trains.",
+  "duration": "lt2w",
+  "womenOnly": false,
+  "studentOnly": false,
+  "pay": null,
+  "selectsBy": "none",
+  "eligibility": {
+   "hksar": {
+    "v": "yes",
+    "why": "The FAQ says taking part is in principle possible for everyone. It does not cover visas or working language, so ask."
+   },
+   "bno": {
+    "v": "yes",
+    "why": "Same. Check Swiss entry rules for the passport you use."
+   }
+  },
+  "polar": false,
+  "sourceUrl": "https://www.bergwaldprojekt.ch/en/faqs",
+  "checked": "2026-12-23",
+  "remote": false,
+  "local": false
+ },
+ {
+  "id": "doc-welcome-flat-hut-warden",
+  "title": "Welcome Flat Hut volunteer warden",
+  "org": "New Zealand Department of Conservation",
+  "url": "https://www.doc.govt.nz/get-involved/volunteer/in-your-region/west-coast/welcome-flat-hut-volunteer-warden/",
+  "category": "volunteering",
+  "topics": [
+   "hiking",
+   "glacier",
+   "conservation",
+   "nature"
+  ],
+  "audience": [
+   "A",
+   "B"
+  ],
+  "summary": "Look after a backcountry hut near Fox Glacier for two weeks to a month. You need New Zealand outdoor experience, first aid training and strong fitness. The page still shows 2026 dates, so ask about 2027.",
+  "location": "Westland Tai Poutini National Park, New Zealand",
+  "deadline": null,
+  "deadlineStatus": "unknown",
+  "reopens": "The page lists places from late January 2026; email to ask about the current roster",
+  "cost": "within20k",
+  "costNote": "Free hut lodging and shared lodging in Fox Glacier on days off. Bring your own food. We estimate flights from Hong Kong at HK$8,000–12,000.",
+  "duration": "2w-3m",
+  "womenOnly": false,
+  "studentOnly": false,
+  "pay": null,
+  "selectsBy": "unknown",
+  "eligibility": {
+   "hksar": {
+    "v": "check",
+    "why": "DOC says volunteers do not need a work visa, but this page does not mention overseas applicants. You also need New Zealand outdoor experience."
+   },
+   "bno": {
+    "v": "check",
+    "why": "Same. Check visitor entry rules for the passport you use."
+   }
+  },
+  "polar": false,
+  "sourceUrl": "https://www.doc.govt.nz/get-involved/volunteer/in-your-region/west-coast/welcome-flat-hut-volunteer-warden/",
+  "checked": "2026-12-23",
+  "remote": false,
+  "local": false
+ },
+ {
+  "id": "perhentian-turtle-project-2027",
+  "title": "Perhentian Turtle Project 2027",
+  "org": "Fuze Ecoteer",
+  "url": "https://www.wetravel.com/trips/voluteering-with-perhentian-turtle-project-fuze-ecoteer-73825951",
+  "category": "volunteering",
+  "topics": [
+   "conservation",
+   "nature"
+  ],
+  "audience": [
+   "A",
+   "B"
+  ],
+  "summary": "Help a research team with night turtle watches and photo identification. Weekly starts run from 5 April to 20 September 2027, so one week of leave is enough. Only eight places a week.",
+  "location": "Perhentian Islands, Malaysia",
+  "deadline": null,
+  "deadlineStatus": "rolling",
+  "reopens": "Choose a Monday start and join the waitlist",
+  "cost": "within20k",
+  "costNote": "RM1,300 a week (about HK$2,500) with meals, dorm bed and ferry, plus RM50 in local fees for foreigners. We estimate flights and transfers from Hong Kong at HK$2,500–4,500.",
+  "duration": "lt2w",
+  "womenOnly": false,
+  "studentOnly": false,
+  "pay": null,
+  "selectsBy": "none",
+  "eligibility": {
+   "hksar": {
+    "v": "yes",
+    "why": "Open to foreigners, who pay slightly higher local fees. Minimum age is 16. Check Malaysian entry rules."
+   },
+   "bno": {
+    "v": "yes",
+    "why": "Same. Check Malaysian entry rules for the passport you use."
+   }
+  },
+  "polar": false,
+  "sourceUrl": "https://www.wetravel.com/trips/voluteering-with-perhentian-turtle-project-fuze-ecoteer-73825951",
+  "checked": "2026-12-23",
+  "remote": false,
+  "local": false
+ },
+ {
+  "id": "hague-academy-summer-scholarship-2027",
+  "title": "Hague Academy Summer Courses scholarship 2027",
+  "org": "The Hague Academy of International Law",
+  "url": "https://www.hagueacademy.nl/scholarships-summer-courses/",
+  "category": "scholarship",
+  "topics": [
+   "law"
+  ],
+  "audience": [
+   "A"
+  ],
+  "summary": "Three weeks of international law in The Hague, public (5–23 July) or private (26 July–13 August). Needs a law degree and a reference from an international law professor. About 15% of participants are funded.",
+  "location": "The Hague, Netherlands",
+  "deadline": "2027-01-31",
+  "deadlineStatus": "open",
+  "reopens": "Annual; registration opens 1 November",
+  "cost": "partial",
+  "costNote": "Course fee waived, economy travel refunded up to €800 from the Far East, and €600 towards accommodation. Food and remaining housing are yours.",
+  "duration": "2w-3m",
+  "womenOnly": false,
+  "studentOnly": false,
+  "pay": null,
+  "selectsBy": "none",
+  "eligibility": {
+   "hksar": {
+    "v": "check",
+    "why": "The pages read ask only for a law degree and state no nationality or age limit. They do not name Hong Kong."
+   },
+   "bno": {
+    "v": "check",
+    "why": "The pages read ask only for a law degree and state no nationality or age limit. They do not name Hong Kong."
+   }
+  },
+  "polar": false,
+  "sourceUrl": "https://www.hagueacademy.nl/practical-information-about-scholarships-summer/",
+  "checked": "2026-12-23",
+  "remote": false
+ },
+ {
+  "id": "iba-annual-conference-scholarship-2027",
+  "title": "IBA Annual Conference scholarships for young lawyers",
+  "org": "International Bar Association",
+  "url": "https://www.ibanet.org/annual-conference-scholarships",
+  "category": "scholarship",
+  "topics": [
+   "law",
+   "leadership"
+  ],
+  "audience": [
+   "A"
+  ],
+  "summary": "Funding for young lawyers who would struggle to pay for the IBA Annual Conference. The 2026 round took lawyers aged 35 or under at the conference. IBA membership is not needed.",
+  "location": "2027 conference in Singapore, according to the IBA site menu",
+  "deadline": null,
+  "deadlineStatus": "closed-recurring",
+  "reopens": "Applications open in February 2027. The 2026 round closed on 4 May",
+  "cost": "partial",
+  "costNote": "2026 terms: conference fee waived, accommodation, a contribution to travel and two years of membership. 2027 terms are not out.",
+  "duration": "lt2w",
+  "womenOnly": false,
+  "studentOnly": false,
+  "pay": null,
+  "selectsBy": "none",
+  "eligibility": {
+   "hksar": {
+    "v": "yes",
+    "why": "Open to qualified lawyers and recognised trainees, with no country limit listed. You must show financial need."
+   },
+   "bno": {
+    "v": "yes",
+    "why": "Open to qualified lawyers and recognised trainees, with no country limit listed. You must show financial need."
+   }
+  },
+  "polar": false,
+  "sourceUrl": "https://www.ibanet.org/The-IBA-is-now-accepting-applications-for-the-2026-IBA-Annual-Conference-Scholarships",
+  "checked": "2026-12-23",
+  "remote": false
+ },
+ {
+  "id": "ipba-young-lawyer-scholarship-2028",
+  "title": "IPBA Scholarship: Young Lawyers",
+  "org": "Inter-Pacific Bar Association",
+  "url": "https://ipba.org/about-us/scholarships/156/",
+  "category": "scholarship",
+  "topics": [
+   "law"
+  ],
+  "audience": [
+   "A"
+  ],
+  "summary": "Brings young cross-border lawyers to the IPBA annual conference. You must be under 35 with less than seven years’ post-qualification experience. The 2028 conference is in Hong Kong, so there is less travel to gain.",
+  "location": "Hong Kong (2028 conference)",
+  "deadline": null,
+  "deadlineStatus": "closed-recurring",
+  "reopens": "Check in May 2027 for the 2028 round. The last round closed on 30 September",
+  "cost": "full",
+  "costNote": "2027 terms: IPBA pays agreed airfare and accommodation, plus three years of membership. You pay visa costs. 2028 terms are not out.",
+  "duration": "lt2w",
+  "womenOnly": false,
+  "studentOnly": false,
+  "pay": null,
+  "selectsBy": "none",
+  "eligibility": {
+   "hksar": {
+    "v": "yes",
+    "why": "The Young Lawyers category has age, experience and English rules but no nationality list. Lawyers with financial need are preferred."
+   },
+   "bno": {
+    "v": "yes",
+    "why": "The Young Lawyers category has age, experience and English rules but no nationality list. Lawyers with financial need are preferred."
+   }
+  },
+  "polar": false,
+  "sourceUrl": "https://ipba.org/sites/main/media/fck/files/2027%20Sydney/IPBA%20Scholarship%20Program%20Sydney%202027.pdf",
+  "checked": "2026-12-23",
+  "remote": false
+ },
+ {
+  "id": "salzburg-international-law-fellows-network",
+  "title": "International Law Fellows Network",
+  "org": "Salzburg Global, with the International Bar Association",
+  "url": "https://www.salzburgglobal.org/topics/peace-justice/international-law-fellows-network",
+  "category": "fellowship",
+  "topics": [
+   "law",
+   "leadership"
+  ],
+  "audience": [
+   "A"
+  ],
+  "summary": "Three days at a Salzburg palace for about 30 lawyers working on rule-of-law problems. Aimed at roughly five to ten years of practice, so it suits someone just reaching five years.",
+  "location": "Salzburg, Austria",
+  "deadline": null,
+  "deadlineStatus": "closed-recurring",
+  "reopens": "No 2027 call yet. The 2026 round closed on 10 April for a June session",
+  "cost": "partial",
+  "costNote": "2026 terms: fees, room and meals free if chosen through an IBA member firm, with possible travel help. Other applicants paid US$4,250.",
+  "duration": "lt2w",
+  "womenOnly": false,
+  "studentOnly": false,
+  "pay": null,
+  "selectsBy": "unknown",
+  "eligibility": {
+   "hksar": {
+    "v": "check",
+    "why": "Fellows come from the US, Europe and “other select countries”, which are not listed. Ask whether Hong Kong counts and whether your firm is an IBA member."
+   },
+   "bno": {
+    "v": "check",
+    "why": "Fellows come from the US, Europe and “other select countries”, which are not listed. Ask whether Hong Kong counts and whether your firm is an IBA member."
+   }
+  },
+  "polar": false,
+  "sourceUrl": "https://www.salzburgglobal.org/topics/peace-justice/international-law-fellows-network/session/s941-01",
+  "checked": "2026-12-23",
+  "remote": false
+ },
+ {
+  "id": "salzburg-asia-policy-leadership-forum",
+  "title": "Asia Policy Leadership Forum",
+  "org": "Salzburg Global",
+  "url": "https://www.salzburgglobal.org/topics/culture/asia-policy-leadership-forum",
+  "category": "fellowship",
+  "topics": [
+   "ai-governance",
+   "tech",
+   "leadership"
+  ],
+  "audience": [
+   "A"
+  ],
+  "summary": "Fellowship on technology, society and governance for people from nine Asian jurisdictions, including Hong Kong. Seeks 5 to 10 years of experience, so four years may be slightly early. Includes a week in Salzburg.",
+  "location": "Salzburg, Austria",
+  "deadline": null,
+  "deadlineStatus": "closed-recurring",
+  "reopens": "No second round announced. The first closed on 10 November 2025, according to search results",
+  "cost": "partial",
+  "costNote": "Free to apply and take part. Room and board in Salzburg are covered; limited travel support may be available.",
+  "duration": "unknown",
+  "womenOnly": false,
+  "studentOnly": false,
+  "pay": null,
+  "selectsBy": "residence",
+  "eligibility": {
+   "hksar": {
+    "v": "yes",
+    "why": "Hong Kong SAR is named. You must be a citizen of, or doing policy work in, a listed place."
+   },
+   "bno": {
+    "v": "yes",
+    "why": "Hong Kong SAR is named, and people doing policy work there qualify as well as citizens."
+   }
+  },
+  "polar": false,
+  "sourceUrl": "https://www.salzburgglobal.org/topics/culture/asia-policy-leadership-forum",
+  "checked": "2026-12-23",
+  "remote": false
+ },
+ {
+  "id": "icann90-fellowship-adelaide",
+  "title": "ICANN Fellowship: ICANN90 Adelaide",
+  "org": "ICANN",
+  "url": "https://www.icann.org/en/fellowship/how-to-apply",
+  "category": "fellowship",
+  "topics": [
+   "tech",
+   "law"
+  ],
+  "audience": [
+   "A"
+  ],
+  "summary": "Funded place at the global internet-rules meeting in Adelaide, 30 October to 4 November 2027, with a mentor and training. Minimum age 21. A free online course must be finished first.",
+  "location": "Adelaide, Australia",
+  "deadline": "2027-04-22",
+  "deadlineStatus": "closed-recurring",
+  "reopens": "Applications open 22 March and close 22 April 2027",
+  "cost": "full",
+  "costNote": "Airfare and hotel booked by ICANN, up to US$500 for meals and local costs, and up to US$200 for visas.",
+  "duration": "lt2w",
+  "womenOnly": false,
+  "studentOnly": false,
+  "pay": null,
+  "selectsBy": "none",
+  "eligibility": {
+   "hksar": {
+    "v": "check",
+    "why": "No nationality limit is stated, but underserved or underrepresented communities and people with financial need get priority."
+   },
+   "bno": {
+    "v": "check",
+    "why": "No nationality limit is stated, but underserved or underrepresented communities and people with financial need get priority."
+   }
+  },
+  "polar": false,
+  "sourceUrl": "https://www.icann.org/en/fellowship/how-to-apply",
+  "checked": "2026-12-23",
+  "remote": false,
+  "opens": "2027-03-22"
+ },
+ {
+  "id": "internet-society-fellowship",
+  "title": "Internet Society Fellowship Program",
+  "org": "Internet Society",
+  "url": "https://www.internetsociety.org/fellowships/",
+  "category": "fellowship",
+  "topics": [
+   "tech",
+   "law",
+   "leadership"
+  ],
+  "audience": [
+   "A"
+  ],
+  "summary": "Ten-month, part-time online fellowship with tracks in internet policy, connectivity, and online trust and safety. Needs about four hours a week and free training first. The 2027 round has just closed.",
+  "location": "Online, plus one internet event in person",
+  "deadline": null,
+  "deadlineStatus": "closed-recurring",
+  "reopens": "Training enrolment opened 23 September and applications closed 18 December in 2026",
+  "cost": "full",
+  "costNote": "Selected fellows get up to US$5,000 for a project and travel support to a global or regional event.",
+  "duration": "3-12m",
+  "womenOnly": false,
+  "studentOnly": false,
+  "pay": null,
+  "selectsBy": "none",
+  "eligibility": {
+   "hksar": {
+    "v": "yes",
+    "why": "The page says it is open to anyone interested in these topics, with no nationality limit listed. Pre-fellowship training is required."
+   },
+   "bno": {
+    "v": "yes",
+    "why": "The page says it is open to anyone interested in these topics, with no nationality limit listed. Pre-fellowship training is required."
+   }
+  },
+  "polar": false,
+  "sourceUrl": "https://www.internetsociety.org/fellowships/",
+  "checked": "2026-12-23",
+  "remote": true
+ },
+ {
+  "id": "unidroit-research-scholarship",
+  "title": "UNIDROIT research scholarship",
+  "org": "UNIDROIT",
+  "url": "https://www.unidroit.org/research-and-internships",
+  "category": "scholarship",
+  "topics": [
+   "law"
+  ],
+  "audience": [
+   "A"
+  ],
+  "summary": "Research stay in UNIDROIT’s private law library in Rome, open to practising lawyers as well as academics. Earlier rounds ran two months and set aside extra awards for Asia-Pacific applicants.",
+  "location": "Rome, Italy",
+  "deadline": null,
+  "deadlineStatus": "closed-recurring",
+  "reopens": "Annual window, usually July to September. The 2027 round has closed",
+  "cost": "partial",
+  "costNote": "The 2025 round paid €1,000 a month for two months. Travel was not mentioned. Current amounts are not on the page.",
+  "duration": "2w-3m",
+  "womenOnly": false,
+  "studentOnly": false,
+  "pay": null,
+  "selectsBy": "none",
+  "eligibility": {
+   "hksar": {
+    "v": "yes",
+    "why": "No nationality limit is stated, researchers have come from 65 countries, and the 2025 call added awards for Asia-Pacific applicants."
+   },
+   "bno": {
+    "v": "yes",
+    "why": "No nationality limit is stated, researchers have come from 65 countries, and the 2025 call added awards for Asia-Pacific applicants."
+   }
+  },
+  "polar": false,
+  "sourceUrl": "https://www.unidroit.org/call-for-applications-unidroit-scholarship-internship-and-research-programme-2025-deadline-13-september-2024/",
+  "checked": "2026-12-23",
+  "remote": false
+ },
+ {
+  "id": "obama-leaders-asia-pacific",
+  "title": "Obama Foundation Leaders: Asia-Pacific",
+  "org": "Obama Foundation",
+  "url": "https://www.obama.org/programs/leaders/asia-pacific/how-to-apply/",
+  "category": "fellowship",
+  "topics": [
+   "leadership"
+  ],
+  "audience": [
+   "A",
+   "B"
+  ],
+  "summary": "Eight-month online leadership programme with coaching for 35 people across the region. Ages 24 to 45, with at least three years’ relevant experience. It takes roughly 8 to 12 hours a month.",
+  "location": "Online (Asia-Pacific residents)",
+  "deadline": null,
+  "deadlineStatus": "closed-recurring",
+  "reopens": "The 2027–28 round closed in early December 2026. Check from October 2027",
+  "cost": "full",
+  "costNote": "No fees, but also no stipend or project money. An in-person graduation is being considered, not confirmed.",
+  "duration": "3-12m",
+  "womenOnly": false,
+  "studentOnly": false,
+  "pay": null,
+  "selectsBy": "residence",
+  "eligibility": {
+   "hksar": {
+    "v": "yes",
+    "why": "Hong Kong is on the eligible list. You must live in the region and be a citizen, permanent resident or five-year resident of a listed place."
+   },
+   "bno": {
+    "v": "yes",
+    "why": "Hong Kong is on the eligible list. You must live in the region and be a citizen, permanent resident or five-year resident of a listed place."
+   }
+  },
+  "polar": false,
+  "sourceUrl": "https://www.obama.org/programs/leaders/asia-pacific/faq/",
+  "checked": "2026-12-23",
+  "remote": true
+ },
+ {
+  "id": "schwarzman-scholars-2028-29",
+  "title": "Schwarzman Scholars, Class of 2028–29",
+  "org": "Schwarzman Scholars, Tsinghua University",
+  "url": "https://www.schwarzmanscholars.org/admissions/",
+  "category": "scholarship",
+  "topics": [
+   "leadership"
+  ],
+  "audience": [
+   "A",
+   "B"
+  ],
+  "summary": "Fully funded one-year master’s in global affairs in Beijing, starting August 2028. Strict age rule: you must still be under 29 on 1 August 2028, so check birthdays first.",
+  "location": "Beijing, China",
+  "deadline": null,
+  "deadlineStatus": "closed-recurring",
+  "reopens": "Hong Kong applicants use the China round, March to May 2027",
+  "cost": "full",
+  "costNote": "Tuition, room and board, travel to and from Beijing, study trips, health insurance and a personal stipend.",
+  "duration": "3-12m",
+  "womenOnly": false,
+  "studentOnly": false,
+  "pay": null,
+  "selectsBy": "nationality",
+  "eligibility": {
+   "hksar": {
+    "v": "yes",
+    "why": "Hong Kong applicants are accepted through the separate China round, not the global one."
+   },
+   "bno": {
+    "v": "yes",
+    "why": "The FAQ covers Hong Kong passport and permanent resident card holders. Confirm which round applies if you use another passport."
+   }
+  },
+  "polar": false,
+  "sourceUrl": "https://www.schwarzmanscholars.org/frequently-asked-questions/",
+  "checked": "2026-12-23",
+  "remote": false
+ },
+ {
+  "id": "yale-world-fellows",
+  "title": "Yale World Fellows",
+  "org": "Yale Jackson School of Global Affairs",
+  "url": "https://jackson.yale.edu/international-leadership-center/yale-world-fellows",
+  "category": "fellowship",
+  "topics": [
+   "leadership"
+  ],
+  "audience": [
+   "A",
+   "B"
+  ],
+  "summary": "Four months at Yale, mid-August to mid-December. It asks for 5 to 25 years’ experience; the average fellow is 39 and the youngest was 27. Treat this as a future goal.",
+  "location": "New Haven, USA",
+  "deadline": null,
+  "deadlineStatus": "closed-recurring",
+  "reopens": "The 2027 round closed on 2 December 2026. Check from autumn 2027",
+  "cost": "full",
+  "costNote": "No tuition. Taxable living stipend, furnished flat, medical insurance and return travel. There is a US$20 application fee.",
+  "duration": "3-12m",
+  "womenOnly": false,
+  "studentOnly": false,
+  "pay": null,
+  "selectsBy": "nationality",
+  "eligibility": {
+   "hksar": {
+    "v": "yes",
+    "why": "Open to citizens of any country other than the United States."
+   },
+   "bno": {
+    "v": "check",
+    "why": "Citizenship of a non-US country is required. Ask how BN(O) status is treated if you hold no other passport."
+   }
+  },
+  "polar": false,
+  "sourceUrl": "https://jackson.yale.edu/international-leadership-center/yale-world-fellows",
+  "checked": "2026-12-23",
+  "remote": false
+ },
+ {
+  "id": "biosphere-expeditions-bursary",
+  "title": "Biosphere Expeditions Exploration Bursary",
+  "org": "Biosphere Expeditions, with the Royal Geographical Society",
+  "url": "https://www.biosphere-expeditions.org/bursary",
+  "category": "expedition",
+  "topics": [
+   "conservation",
+   "nature"
+  ],
+  "audience": [
+   "A",
+   "B"
+  ],
+  "summary": "One free place a year on a wildlife conservation expedition of your choice, taken before November 2027. For over-18s with fluent English. Early-career field researchers with a new idea are favoured. Closes very soon.",
+  "location": "Your choice from its expedition list",
+  "deadline": "2026-12-31",
+  "deadlineStatus": "open",
+  "reopens": "Annual, 31 December deadline",
+  "cost": "partial",
+  "costNote": "The expedition place is free. You pay for travel to the assembly point in the host country.",
+  "duration": "unknown",
+  "womenOnly": false,
+  "studentOnly": false,
+  "pay": null,
+  "selectsBy": "none",
+  "eligibility": {
+   "hksar": {
+    "v": "yes",
+    "why": "Open to over-18s with fluent English. No nationality limit is listed."
+   },
+   "bno": {
+    "v": "yes",
+    "why": "Open to over-18s with fluent English. No nationality limit is listed."
+   }
+  },
+  "polar": false,
+  "sourceUrl": "https://www.biosphere-expeditions.org/bursary",
+  "checked": "2026-12-23",
+  "remote": false
+ },
+ {
+  "id": "falling-walls-lab-hong-kong-2027",
+  "title": "Falling Walls Lab Hong Kong 2027",
+  "org": "Falling Walls Foundation",
+  "url": "https://falling-walls.com/falling-walls-lab-hong-kong",
+  "category": "event",
+  "topics": [
+   "tech",
+   "leadership"
+  ],
+  "audience": [
+   "A",
+   "B"
+  ],
+  "summary": "Pitch one new idea in three minutes; local winners go to the Berlin final. Your bachelor’s must be within 10 years or master’s within 7. No upper age limit.",
+  "location": "Hong Kong, then Berlin for winners",
+  "deadline": null,
+  "deadlineStatus": "closed-recurring",
+  "reopens": "2027 Labs take applications from 1 February to 15 September. Hong Kong’s date is not out; last year’s deadline was 20 May",
+  "cost": "full",
+  "costNote": "Free to enter. Winners’ travel and accommodation for the Berlin final are covered (2026 terms). Travel to the local Lab is not.",
+  "duration": "lt2w",
+  "womenOnly": false,
+  "studentOnly": false,
+  "pay": null,
+  "selectsBy": "none",
+  "eligibility": {
+   "hksar": {
+    "v": "yes",
+    "why": "The rules say entry cannot be limited to any one country or region."
+   },
+   "bno": {
+    "v": "yes",
+    "why": "The rules say entry cannot be limited to any one country or region."
+   }
+  },
+  "polar": false,
+  "sourceUrl": "https://falling-walls.com/lab/eligibility-criteria/",
+  "checked": "2026-12-23",
+  "remote": false,
+  "opens": "2027-02-01"
+ },
+ {
+  "id": "ses-explorer-awards-2027",
+  "title": "SES Explorer Awards 2027, including Archaeology & Geology",
+  "org": "Scientific Exploration Society",
+  "url": "https://ses-explore.org/about-our-explorer-awards/",
+  "category": "grant",
+  "topics": [
+   "geology",
+   "nature",
+   "leadership"
+  ],
+  "audience": [
+   "A",
+   "B"
+  ],
+  "summary": "Six grants for people leading their own expedition. The Alex Finnen award gives £10,000 to emerging geologists and archaeologists in tough environments; others back adventure, photography, film and health projects.",
+  "location": "Anywhere; you design the expedition",
+  "deadline": "2027-01-20",
+  "deadlineStatus": "open",
+  "reopens": "Annual. Stage 1 runs 9 December to 20 January",
+  "cost": "partial",
+  "costNote": "Grants range from £4,000 to £10,000 towards your own expedition.",
+  "duration": "unknown",
+  "womenOnly": false,
+  "studentOnly": false,
+  "pay": null,
+  "selectsBy": "unknown",
+  "eligibility": {
+   "hksar": {
+    "v": "check",
+    "why": "Awards are for “young” or “emerging” explorers, but the page gives no age or nationality rule. The separate criteria document could not be opened."
+   },
+   "bno": {
+    "v": "check",
+    "why": "Awards are for “young” or “emerging” explorers, but the page gives no age or nationality rule. The separate criteria document could not be opened."
+   }
+  },
+  "polar": false,
+  "sourceUrl": "https://ses-explore.org/about-our-explorer-awards/",
+  "checked": "2026-12-23",
+  "remote": false
+ },
+ {
+  "id": "ocean-census-expedition-awards",
+  "title": "Ocean Census Expedition Awards",
+  "org": "Ocean Census, funded by The Nippon Foundation",
+  "url": "https://oceancensus.org/expedition-awards/",
+  "category": "expedition",
+  "topics": [
+   "conservation",
+   "nature"
+  ],
+  "audience": [
+   "A",
+   "B"
+  ],
+  "summary": "Money to help individuals join research-ship expeditions looking for new marine species. Open to over-18s in its Science Network, including community scientists. Previous expedition experience is preferred but not required.",
+  "location": "At sea, depending on the expedition",
+  "deadline": null,
+  "deadlineStatus": "closed-recurring",
+  "reopens": "The 2026 round ran 14 April to 12 May. Check from April 2027",
+  "cost": "partial",
+  "costNote": "Up to US$7,000 each from a US$21,000 yearly fund.",
+  "duration": "unknown",
+  "womenOnly": false,
+  "studentOnly": false,
+  "pay": null,
+  "selectsBy": "membership",
+  "eligibility": {
+   "hksar": {
+    "v": "yes",
+    "why": "Most nationalities are welcome, apart from people from UN-sanctioned countries or on the UK sanctions list. You must join its Science Network."
+   },
+   "bno": {
+    "v": "yes",
+    "why": "Most nationalities are welcome, apart from people from UN-sanctioned countries or on the UK sanctions list. You must join its Science Network."
+   }
+  },
+  "polar": false,
+  "sourceUrl": "https://oceancensus.org/expedition-awards/",
+  "checked": "2026-12-23",
+  "remote": false
+ },
+ {
+  "id": "adventure-canada-young-explorers",
+  "title": "Adventure Canada Young Explorers Program",
+  "org": "Adventure Canada and The Explorers Club",
+  "url": "https://www.adventurecanada.com/adventure-canada-explorers-club-young-explorers-program",
+  "category": "expedition",
+  "topics": [
+   "polar",
+   "glacier",
+   "nature",
+   "conservation"
+  ],
+  "audience": [
+   "A",
+   "B"
+  ],
+  "summary": "A free berth on an Arctic expedition ship to run your own science, art, culture or conservation project. Ages 21 to 30 only. You need a link to, or recommendation from, The Explorers Club.",
+  "location": "Arctic; the 2026 voyage was Iceland to Greenland",
+  "deadline": null,
+  "deadlineStatus": "closed-recurring",
+  "reopens": "2027 dates are not out. The 2026 round closed on 15 March",
+  "cost": "partial",
+  "costNote": "Shared cabin and any charter flights are covered. You pay commercial flights, hotels, tips and evacuation insurance.",
+  "duration": "lt2w",
+  "womenOnly": false,
+  "studentOnly": false,
+  "pay": null,
+  "selectsBy": "membership",
+  "eligibility": {
+   "hksar": {
+    "v": "check",
+    "why": "No nationality limit is listed, but you must be affiliated with or recommended by The Explorers Club."
+   },
+   "bno": {
+    "v": "check",
+    "why": "No nationality limit is listed, but you must be affiliated with or recommended by The Explorers Club."
+   }
+  },
+  "polar": true,
+  "sourceUrl": "https://www.adventurecanada.com/2026-young-explorers-program-details-and-how-to-apply",
+  "checked": "2026-12-23",
+  "remote": false
+ },
+ {
+  "id": "sgac-global-rising-star",
+  "title": "SGAC Global Rising Star award",
+  "org": "Space Generation Advisory Council",
+  "url": "https://spacegeneration.org/scholarships/scholarships-open",
+  "category": "scholarship",
+  "topics": [
+   "tech",
+   "gis",
+   "leadership"
+  ],
+  "audience": [
+   "A",
+   "B"
+  ],
+  "summary": "Travel award to the Space Generation Congress and International Astronautical Congress, useful for satellite mapping or space law interests. Ages 18 to 35. Rewards sustained SGAC volunteering, so join and contribute first.",
+  "location": "Changes yearly; 2026 was Antalya, Türkiye",
+  "deadline": null,
+  "deadlineStatus": "closed-recurring",
+  "reopens": "The 2026 round closed on 7 June. A similar US forum grant closed on 20 December",
+  "cost": "partial",
+  "costNote": "In 2026, US$12,000 was split among four to six winners for travel, accommodation, visas and fees. Paid back after the event.",
+  "duration": "lt2w",
+  "womenOnly": false,
+  "studentOnly": false,
+  "pay": null,
+  "selectsBy": "membership",
+  "eligibility": {
+   "hksar": {
+    "v": "yes",
+    "why": "Open to SGAC members from any UN member state. HKSAR passport holders are Chinese nationals, and China is a member."
+   },
+   "bno": {
+    "v": "check",
+    "why": "Applicants must be from a UN member state. Ask SGAC how it treats BN(O) status."
+   }
+  },
+  "polar": false,
+  "sourceUrl": "https://spacegeneration.org/sgc-iac-2026-global-rising-star",
+  "checked": "2026-12-23",
+  "remote": false
+ },
+ {
+  "id": "state-of-the-map-2027-travel-grant",
+  "title": "State of the Map 2027 travel grants",
+  "org": "OpenStreetMap Foundation",
+  "url": "https://wiki.openstreetmap.org/wiki/State_of_the_Map_2027",
+  "category": "event",
+  "topics": [
+   "gis",
+   "tech"
+  ],
+  "audience": [
+   "B"
+  ],
+  "summary": "Helps mappers attend the global OpenStreetMap conference in Bogotá in summer 2027. Applications are scored on real OpenStreetMap experience, so start mapping now. Winners help as volunteers.",
+  "location": "Bogotá, Colombia",
+  "deadline": null,
+  "deadlineStatus": "closed-recurring",
+  "reopens": "2027 dates are not set. The first 2026 call closed on 1 March",
+  "cost": "partial",
+  "costNote": "In 2026, a free ticket plus £500 to £1,300 by region; people from high-income economies outside the host region got up to £800.",
+  "duration": "lt2w",
+  "womenOnly": false,
+  "studentOnly": false,
+  "pay": null,
+  "selectsBy": "residence",
+  "eligibility": {
+   "hksar": {
+    "v": "yes",
+    "why": "2026 grants were open to residents of any economy, with the amount set by where you live."
+   },
+   "bno": {
+    "v": "yes",
+    "why": "2026 grants were open to residents of any economy, with the amount set by where you live."
+   }
+  },
+  "polar": false,
+  "sourceUrl": "https://2026.stateofthemap.org/calls/travel_grants/",
+  "checked": "2026-12-23",
+  "remote": false
+ },
+ {
+  "id": "foss4g-2027-travel-grant",
+  "title": "FOSS4G travel grant programme",
+  "org": "OSGeo",
+  "url": "https://2026.foss4g.org/en/register/travel-grant/",
+  "category": "event",
+  "topics": [
+   "gis",
+   "tech"
+  ],
+  "audience": [
+   "B"
+  ],
+  "summary": "Helps people attend the main conference for free, open mapping software such as QGIS. Points go to accepted talks and open-source work. Grant holders volunteer for at least 12 hours.",
+  "location": "2027 host is Bristol, UK, according to OSGeo mailing lists",
+  "deadline": null,
+  "deadlineStatus": "closed-recurring",
+  "reopens": "2027 dates are not out. The 2026 window was 1 to 28 February",
+  "cost": "partial",
+  "costNote": "2026 terms: full ticket with workshops plus US$200 to US$1,000 by region, paid at check-in. You buy travel first.",
+  "duration": "lt2w",
+  "womenOnly": false,
+  "studentOnly": false,
+  "pay": null,
+  "selectsBy": "residence",
+  "eligibility": {
+   "hksar": {
+    "v": "check",
+    "why": "East Asia was a named grant region in 2026. Points favour lower-income places, so Hong Kong applicants score less there."
+   },
+   "bno": {
+    "v": "check",
+    "why": "East Asia was a named grant region in 2026. Points favour lower-income places, so Hong Kong applicants score less there."
+   }
+  },
+  "polar": false,
+  "sourceUrl": "https://2026.foss4g.org/en/register/travel-grant/",
+  "checked": "2026-12-23",
+  "remote": false
+ },
+ {
+  "id": "isprs-foundation-travel-grant-gsw-2027",
+  "title": "ISPRS Foundation travel grants: Geospatial Week 2027",
+  "org": "The ISPRS Foundation",
+  "url": "https://www.isprs.org/foundation/announcements/default.aspx",
+  "category": "grant",
+  "topics": [
+   "gis",
+   "tech"
+  ],
+  "audience": [
+   "B"
+  ],
+  "summary": "Help for early-career authors to present remote sensing or mapping work in Warsaw, 19–24 September 2027. You need a submitted paper and a letter from your manager.",
+  "location": "Warsaw, Poland",
+  "deadline": "2027-05-18",
+  "deadlineStatus": "closed-recurring",
+  "reopens": "Applications open 4 March and close 18 May 2027",
+  "cost": "partial",
+  "costNote": "Usually no more than US$2,000, and unlikely to cover everything. Finding some other funding helps your case.",
+  "duration": "lt2w",
+  "womenOnly": false,
+  "studentOnly": false,
+  "pay": null,
+  "selectsBy": "none",
+  "eligibility": {
+   "hksar": {
+    "v": "check",
+    "why": "Most money goes to low-income countries. Authors from richer places can win with an exceptional paper, so chances from Hong Kong are lower."
+   },
+   "bno": {
+    "v": "check",
+    "why": "Most money goes to low-income countries. Authors from richer places can win with an exceptional paper, so chances from Hong Kong are lower."
+   }
+  },
+  "polar": false,
+  "sourceUrl": "https://www.isprs.org/foundation/PDF/251106-GEC_travel_grants_guidelines.pdf",
+  "checked": "2026-12-23",
+  "remote": false,
+  "opens": "2027-03-04"
+ },
+ {
+  "id": "ica-scholarship-icc-2027",
+  "title": "ICA Scholarship: International Cartographic Conference 2027",
+  "org": "International Cartographic Association",
+  "url": "https://icaci.org/scholarship",
+  "category": "scholarship",
+  "topics": [
+   "gis",
+   "tech"
+  ],
+  "audience": [
+   "B"
+  ],
+  "summary": "For early-career mapping and GIS professionals presenting a paper or poster in Warsaw, 18–23 July 2027. Up to 15 awards per conference. A support letter is required.",
+  "location": "Warsaw, Poland",
+  "deadline": null,
+  "deadlineStatus": "unknown",
+  "reopens": "Not open yet. The rules say six months before the event, about mid-January; a US partner lists 17 February 2027. Check now",
+  "cost": "partial",
+  "costNote": "Up to €1,000, or €1,500 for applicants from developing member nations, paid at or after the event.",
+  "duration": "lt2w",
+  "womenOnly": false,
+  "studentOnly": false,
+  "pay": null,
+  "selectsBy": "institution",
+  "eligibility": {
+   "hksar": {
+    "v": "check",
+    "why": "You need a letter from the ICA national delegate where you live, or from your ICA-linked institution. Ask who can sign for Hong Kong."
+   },
+   "bno": {
+    "v": "check",
+    "why": "You need a letter from the ICA national delegate where you live, or from your ICA-linked institution. Ask who can sign for Hong Kong."
+   }
+  },
+  "polar": false,
+  "sourceUrl": "https://icaci.org/files/documents/reference_docs/2022_scholarship_guidelines.pdf",
+  "checked": "2026-12-23",
+  "remote": false
+ },
+ {
+  "id": "nippon-foundation-gebco-training",
+  "title": "Nippon Foundation–GEBCO ocean mapping training",
+  "org": "GEBCO and the University of New Hampshire",
+  "url": "https://gebco.net/training",
+  "category": "course",
+  "topics": [
+   "gis",
+   "geology",
+   "tech"
+  ],
+  "audience": [
+   "B"
+  ],
+  "summary": "About a year learning to map the sea floor, ending in a graduate certificate and possibly a survey cruise. Needs a four-year science or engineering degree. Around six places a year.",
+  "location": "New Hampshire, USA",
+  "deadline": null,
+  "deadlineStatus": "closed-recurring",
+  "reopens": "The 2026 round closed on 19 April. The 2027 intake is not confirmed",
+  "cost": "full",
+  "costNote": "Tuition, return airfare, laptop and books, plus a stipend of about US$39,400 (marked under review). You pay housing and food from it.",
+  "duration": "3-12m",
+  "womenOnly": false,
+  "studentOnly": false,
+  "pay": null,
+  "selectsBy": "none",
+  "eligibility": {
+   "hksar": {
+    "v": "check",
+    "why": "No nationality limit is listed. Selection aims for a spread of coastal countries, and you would need a US visa."
+   },
+   "bno": {
+    "v": "check",
+    "why": "No nationality limit is listed. Selection aims for a spread of coastal countries, and you would need a US visa."
+   }
+  },
+  "polar": false,
+  "sourceUrl": "https://gebco.net/training",
+  "checked": "2026-12-23",
+  "remote": false
+ },
+ {
+  "id": "cobra-deep-sea-master-class",
+  "title": "COBRA Deep-Sea Expedition Leadership Master Class",
+  "org": "COBRA, Bigelow Laboratory for Ocean Sciences",
+  "url": "https://cobra.bigelow.org/master-class-and-fellowship/",
+  "category": "course",
+  "topics": [
+   "geology",
+   "tech",
+   "leadership"
+  ],
+  "audience": [
+   "B"
+  ],
+  "summary": "Learn to plan and lead deep-sea research expeditions: weekly online sessions for 12 weeks, then three days in Maine. Open to early-career staff in government, NGOs or industry. No deep-sea experience needed.",
+  "location": "Mostly online, ending in Maine, USA",
+  "deadline": null,
+  "deadlineStatus": "closed-recurring",
+  "reopens": "The 2027 round closed on 1 October 2026. It opened in late August",
+  "cost": "full",
+  "costNote": "Travel, accommodation, meals and visa costs for the final week are refunded. No course fee is mentioned.",
+  "duration": "2w-3m",
+  "womenOnly": false,
+  "studentOnly": false,
+  "pay": null,
+  "selectsBy": "none",
+  "eligibility": {
+   "hksar": {
+    "v": "yes",
+    "why": "It seeks participants from around the world, lists no nationality limit and helps with visa costs. You arrange the US visa."
+   },
+   "bno": {
+    "v": "yes",
+    "why": "It seeks participants from around the world, lists no nationality limit and helps with visa costs. You arrange the US visa."
+   }
+  },
+  "polar": false,
+  "sourceUrl": "https://cobra.bigelow.org/master-class-and-fellowship/",
+  "checked": "2026-12-23",
+  "remote": true
+ },
+ {
+  "id": "gsa-international-travel-grant-2027",
+  "title": "GSA International Travel Grant 2027",
+  "org": "Geological Society of America",
+  "url": "https://www.geosociety.org/what-we-do/international/travel-grants",
+  "category": "grant",
+  "topics": [
+   "geology"
+  ],
+  "audience": [
+   "B"
+  ],
+  "summary": "Helps geoscientists living outside North America present at GSA Connects 2027 in Montréal. You need a draft abstract and cover letter. GSA membership is preferred but not required.",
+  "location": "Montréal, Canada",
+  "deadline": "2027-03-15",
+  "deadlineStatus": "closed-recurring",
+  "reopens": "Applications open 11 January and close 15 March 2027",
+  "cost": "partial",
+  "costNote": "Amount not stated. Awards are limited, paid after the meeting, and applicants are told to seek local funding too.",
+  "duration": "lt2w",
+  "womenOnly": false,
+  "studentOnly": false,
+  "pay": null,
+  "selectsBy": "residence",
+  "eligibility": {
+   "hksar": {
+    "v": "yes",
+    "why": "Open to applicants who live outside North America. Check Canadian visa rules for your passport."
+   },
+   "bno": {
+    "v": "yes",
+    "why": "Open to applicants who live outside North America. Check Canadian visa rules for your passport."
+   }
+  },
+  "polar": false,
+  "sourceUrl": "https://www.geosociety.org/what-we-do/international/travel-grants",
+  "checked": "2026-12-23",
+  "remote": false,
+  "opens": "2027-01-11"
+ },
+ {
+  "id": "iugs-hutchison-young-scientist",
+  "title": "Hutchison Young Scientist Foundation travel grants",
+  "org": "International Union of Geological Sciences",
+  "url": "https://www.iugs.org/awards/hutchison-foundation/",
+  "category": "grant",
+  "topics": [
+   "geology"
+  ],
+  "audience": [
+   "B"
+  ],
+  "summary": "Helps young geoscientists attend major IUGS meetings, mainly the International Geological Congress. The next one is in Calgary, 12–20 August 2028. The page does not define “young”.",
+  "location": "Calgary, Canada (2028 congress)",
+  "deadline": null,
+  "deadlineStatus": "closed-recurring",
+  "reopens": "The 2028 call is not open. For the August 2024 congress, the deadline was 1 March 2024",
+  "cost": "unknown",
+  "costNote": "Supports travel to the congress. Amounts are not stated.",
+  "duration": "lt2w",
+  "womenOnly": false,
+  "studentOnly": false,
+  "pay": null,
+  "selectsBy": "none",
+  "eligibility": {
+   "hksar": {
+    "v": "yes",
+    "why": "The foundation supports young scientists from around the world, with no nationality limit listed."
+   },
+   "bno": {
+    "v": "yes",
+    "why": "The foundation supports young scientists from around the world, with no nationality limit listed."
+   }
+  },
+  "polar": false,
+  "sourceUrl": "https://www.iugs.org/about-igc/next-igc/",
+  "checked": "2026-12-23",
+  "remote": false
  }
 ]

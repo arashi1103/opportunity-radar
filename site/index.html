@@ -6,7 +6,7 @@
 <meta name="description" content="Jobs, fellowships, funded study and expeditions worldwide, updated daily.">
 <meta name="robots" content="noindex">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><path d='M2 27 12 9l5 8 4-6 9 16z' fill='%23155e75'/></svg>">
-<link rel="alternate" type="application/rss+xml" title="Law &amp; Tech" href="feed-a.xml"><link rel="alternate" type="application/rss+xml" title="Earth &amp; Ice" href="feed-b.xml">
+<link rel="alternate" type="application/rss+xml" title="Law &amp; Tech" href="feed-a.xml"><link rel="alternate" type="application/rss+xml" title="Earth, Ice &amp; Tech" href="feed-b.xml">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -20,14 +20,15 @@
 </header>
 <main class="wrap">
   <section id="list">
-    <div class="profiles" role="group" aria-label="Profile" id="profiles"></div>
+    <div class="switch" role="radiogroup" aria-label="Whose opportunities to show" id="profiles"></div>
+    <div id="shared" hidden></div>
     <div class="cats" role="group" aria-label="Type" id="cats"></div>
     <div class="bar">
       <label class="search">Search<input type="search" id="q" placeholder="e.g. Svalbard, privacy, Singapore"></label>
       <label>Sort<select id="sort"><option value="score">Best match</option><option value="deadline">Deadline</option><option value="pay">Pay (HK$)</option><option value="new">Newest</option></select></label>
     </div>
     <details class="filters" id="filters"><summary>Filters <span id="fcount"></span></summary><div class="grid" id="fgrid"></div></details>
-    <p id="count" role="status"></p>
+    <div class="countline"><p id="count" role="status"></p><button class="act" id="senior" type="button" hidden></button><button class="act" id="share" type="button" hidden>Copy link to this list</button></div>
     <ul id="items"></ul>
     <button id="more" hidden>Show more</button>
     <section id="manual"></section>
@@ -35,7 +36,7 @@
   <section id="bno" hidden></section>
   <section id="sources" hidden></section>
 </main>
-<footer class="wrap"><p>Matching is automatic and can be wrong. The official page always decides eligibility, deadlines and pay. Your saved, applied and hidden marks stay in this browser only.</p></footer>
+<footer class="wrap"><p>Matching is automatic and can be wrong. The official page always decides eligibility, deadlines and pay. Saved and applied marks stay in this browser. To open them on another device or send them to someone, go to Saved or Applied and choose “Copy link to this list”.</p></footer>
 <script src="app.js"></script>
 </body>
 </html>

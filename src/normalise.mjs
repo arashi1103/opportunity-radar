@@ -37,6 +37,7 @@ export function findDeadline(text, today = new Date().toISOString().slice(0, 10)
 }
 export const isRolling = t => /\b(rolling (basis|admission|deadline)|ongoing enrol|open until filled|no (fixed )?deadline|deadline:? (open|ongoing|rolling))/i.test(t);
 export function deadlineState(it, today) {
+  if (it.opens && it.opens > today) return 'upcoming';
   if (it.deadline) { if (it.deadline < today) return it.recurring ? 'closed-recurring' : 'expired'; return (Date.parse(it.deadline) - Date.parse(today)) / 864e5 <= 14 ? 'closing' : 'open'; }
   return ['rolling', 'open', 'closed-recurring'].includes(it.deadlineStatus) ? it.deadlineStatus : 'unknown';
 }
@@ -79,7 +80,7 @@ export function dedupe(items) {
   const by = new Map();
   const rank = i => (i.source === 'curated' ? 3 : 0) + (i.deadline ? 1 : 0) + (i.pay ? 1 : 0);
   for (const it of items) {
-    const key = it.kind === 'job' ? 'j|' + slug(it.org) + '|' + slug(it.title)
+    const key = it.kind === 'job' ? 'j|' + slug(it.org) + '|' + slug(it.title) + '|' + (it.exp?.min ?? '')
       : 'p|' + slug(it.title).split('-').filter(w => !/^(the|a|in|for|and|of|to|fully|funded|apply|now|open|call|applications?|usa|uk|programm?e|\d+)$/.test(w)).sort().join('-');
     const old = by.get(key);
     if (!old) { by.set(key, it); continue; }
@@ -91,5 +92,13 @@ export function dedupe(items) {
     }
     by.set(key, keep);
   }
-  return [...by.values()];
+  // The same programme often appears on several listing sites under a different headline.
+  const kept = [], words = t => new Set(slug(t).replace(/fellowships?/g, 'fellow').split('-').filter(w => w.length > 1 && !/^(the|in|for|and|of|to|at|how|with|apply|now|open|call|applications?|opens?|fully|funded|paid|remote|free|new|usa|uk|programm?e?|programs?|spring|summer|autumn|fall|winter|university|\d+)$/.test(w)));
+  for (const it of [...by.values()].sort((a, b) => rank(b) - rank(a))) {
+    if (it.kind === 'job' || it.kind === 'phd') { kept.push(it); continue; }
+    const w = words(it.title);
+    const twin = it.source !== 'curated' && kept.some(k => { if (!k.words) return false; const both = [...w].filter(x => k.words.has(x)).length, small = Math.min(w.size, k.words.size); return both >= 3 && (both === small || both / (w.size + k.words.size - both) >= 0.6); });
+    if (!twin) kept.push({ ...it, words: w });
+  }
+  return kept.map(({ words: _, ...i }) => i);
 }

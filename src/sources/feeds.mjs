@@ -12,7 +12,7 @@ export const kindOf = t => /\bphd\b|doctoral|doctorate/i.test(t) ? 'phd' : /\b(f
 const iso = d => { const t = Date.parse(d); return t ? new Date(t).toISOString().slice(0, 10) : ''; };
 
 // Calls limited by title to other nationalities or places, or aimed at organisations.
-export const elsewhere = t => /\b(african|africans|nigerian?s?|kenyans?|ghanaians?|south africans?|indian (students|nationals|citizens)|pakistani|bangladeshi|filipino|indonesian|latin american|caribbean|european citizens|u\.?s\.? citizens|americans only|canadians? only|commonwealth|diplomats?)\b/i.test(t);
+export const elsewhere = t => /\b(in africa|african|africans|nigerian?s?|kenyans?|ghanaians?|south africans?|indian (students|nationals|citizens)|pakistani|bangladeshi|filipino|indonesian|latin american|caribbean|european citizens|u\.?s\.? citizens|americans only|canadians? only|commonwealth|diplomats?)\b/i.test(t);
 const undergradOnly = (title, text) => /\b(undergraduate|high school|technical student|student fellowship|internship)\b/i.test(title) || /\b(eligib\w*|open to)[^.]{0,200}\bundergraduate (students|and)|summer student fellow/i.test(text) || (/\b(currently enrolled|must be enrolled|current(ly)? (undergraduate|students?))\b/i.test(text) && !/professional|graduates|practi[cs]ing/i.test(text));
 
 export const readFacts = (title, text) => ({
@@ -29,6 +29,8 @@ export async function readRss(src, { wanted, cache }) {
   const out = [];
   for (const i of items) {
     if (src.titleMust && !new RegExp(src.titleMust, 'i').test(i.title)) continue;
+    if (src.maxAgeDays && Date.now() - Date.parse(i.date) > src.maxAgeDays * 864e5) continue;
+    if (src.titleNot && new RegExp(src.titleNot, 'i').test(i.title)) continue;
     if (/round-?up|new scholarships in|^top \d+|\b\d+ (best|fully|scholarships)/i.test(i.title + ' ' + i.categories.join(' '))) continue;
     if (src.jobs) {
       const [, payLine = '', org = ''] = i.summary.match(/(\$[^-]*(?:- ?\$[\d,.]+)?[^-]*)?--\s*(.*)$/) || [];

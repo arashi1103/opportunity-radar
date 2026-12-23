@@ -1,6 +1,6 @@
 import test from 'node:test'; import assert from 'node:assert/strict'; import { readFileSync } from 'node:fs';
 import * as N from '../src/normalise.mjs'; import { payFromText as pay, toHKD, resolvePay } from '../src/salary.mjs';
-import { shape, carryOver } from '../src/fetch.mjs'; import { robotsAllows } from '../src/http.mjs';
+import { yearsAsked, experienceFit } from '../src/experience.mjs'; import { shape, carryOver } from '../src/fetch.mjs'; import { robotsAllows } from '../src/http.mjs';
 import { parseRss, elsewhere, readFacts } from '../src/sources/feeds.mjs'; import { parseJobsAc, parseEgu } from '../src/sources/pages.mjs';
 const cfg = JSON.parse(readFileSync(new URL('../config/profiles.json', import.meta.url))), today = '2026-12-23', eq = assert.deepEqual;
 const ctx = { cfg, table: [], today, rates: { USD: 0.128, GBP: 0.1 } }, fx = f => readFileSync(new URL('fixtures/' + f, import.meta.url), 'utf8');
@@ -60,3 +60,27 @@ test('readers parse sample pages', () => {
   eq(elsewhere('Grants for African Women'), true); eq(readFacts('T', 'Deadline: Ongoing enrollment').deadlineStatus, 'rolling');
 });
 test('countries', () => { const c = N.countries; eq(c('US-Remote'), ['US']); eq(c('San Francisco'), ['US']); eq(c('Denver, CO'), ['US']); eq(c('London, UK · Brussels'), ['GB', 'BE']); eq(c('Sydney, New South Wales'), ['AU']); eq(c('Remote'), []); eq(c('Cardiff, Wales'), ['GB']); });
+test('years of experience: first real requirement, not other uses of "years"', () => {
+  const y = s => { const r = yearsAsked(s); return r && [r.min, r.max]; };
+  eq(y('5+ years of relevant experience in-house'), [5, null]); eq(y('2-4 years of PQE gained at a top firm'), [2, 4]); eq(y("approximately 3 years' PQE"), [3, null]); eq(y('What We Require 3+ years of operational experience'), [3, null]);
+  eq(y('10+ years of legal experience, with 2+ years in-house'), [10, null]); eq(y('or PhD with 3+ years of industry experience\nor MS with 6+ years industry experience'), [6, null]);
+  for (const s of ['compared to 30 years ago in the industry', 'In the eight years since founding, our industry', 'Best Workplaces for 7+ years and recognized by experience', 'travel once every 2 years', 'a two years fixed term', 'no numbers']) eq(y(s), null, s);
+});
+test('experience fit for 4 to 5 years', () => {
+  const f = (t, s) => experienceFit(t, s).fit, x = n => `${n}+ years of experience`;
+  eq([f('Counsel', x(3)), f('Counsel', x(5)), f('Counsel', x(7)), f('Counsel', x(8)), f('Senior Counsel', x(5)), f('Head of Legal', x(5)), f('Senior Counsel', ''), f('Counsel', ''), f('Counsel', '1 to 2 years of experience')], ['fit', 'fit', 'stretch', 'senior', 'fit', 'senior', 'stretch', 'unknown', 'junior']);
+  assert.ok(job({ text: x(4) }).scores.A.score > job({ text: x(10) }).scores.A.score + 25);
+});
+test('earth science + technology roles', () => {
+  const r = job({ title: 'Geospatial Analyst' }); assert.ok(r.geotech); eq(job({ title: 'Exploration Geologist' }).geotech, false);
+  assert.ok(job({ title: 'Solutions Engineer', geo: true, brand: 2 }).scores.B); eq(job({ title: 'Solutions Engineer' }), null); eq(job({ title: 'Financial Data Analyst', geo: true }), null);
+  assert.ok(job({ title: 'Geospatial Software Engineer' }).flags.includes('Coding-heavy role')); eq(job({ title: 'Software Engineer, Maps' }), null);
+});
+test('future windows show as upcoming, then open, then recur', () => { const w = { opens: '2027-03-04', deadline: '2027-05-18', recurring: true }; eq(['2026-12-23', '2027-03-04', '2027-06-01'].map(d => N.deadlineState(w, d)), ['upcoming', 'open', 'closed-recurring']); });
+test('one programme under several headlines is kept once, hand-checked first', () => {
+  const f = (title, source = 'x') => ({ kind: 'fellowship', title, source });
+  eq(N.dedupe([f('Stanford University AI Governance Policy Fellowship 2027 in USA'), f('Stanford AI Governance Lab Policy Fellow 2027 in USA (Paid)')]).length, 1);
+  eq(N.dedupe([f('SPAR Spring 2027: How to Apply for the Remote AI Safety Research Fellowship'), f('SPAR Research Fellowship, Spring 2027', 'curated')])[0].source, 'curated');
+  eq(N.dedupe([f('IASC Fellowship Program'), f('SCAR Fellowships'), f('POLAR Fellowship Program 2027')]).length, 3);
+});
+test('mistyped pay range is ignored, not misread', () => eq(pay('The US base salary range is $140,00 - $240,000 (USD) plus equity'), null));

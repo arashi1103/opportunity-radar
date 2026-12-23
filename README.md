@@ -3,7 +3,11 @@
 A free website that collects jobs, fellowships, funded study, grants and expeditions from around the world, scores them against two interest profiles, and updates itself every day.
 
 - **Law & Tech**: technology counsel roles, AI governance, women in tech, psychology, conservation, polar, aviation
-- **Earth & Ice**: geology, glaciers, GIS and mapping, funded PhDs, polar fieldwork
+- **Earth, Ice & Tech**: geology, glaciers, polar fieldwork, funded PhDs, and work joining earth science with technology (GIS, Google Earth and Maps-type products, satellite data)
+
+Jobs are compared with 4 to 5 years of experience. Adverts asking for 8 or more years are set aside behind a button. Change the range with `experienceYears` in `config/profiles.json`.
+
+Add `#law` or `#earth` to the address to open one side directly.
 
 Matching uses plain rules. There is no AI, account, tracking or paid service. Always confirm eligibility, deadlines and pay on the official page.
 
@@ -25,7 +29,7 @@ Edit these files on GitHub and save. The site rebuilds by itself.
 | Pay estimates | `data/salaries.json` |
 | BN(O) guide | `data/bno.json` |
 
-**Add an employer:** find its job board address. `job-boards.greenhouse.io/acme` means `{"company":"Acme","type":"greenhouse","slug":"acme","brand":2}`. `jobs.lever.co/acme` and `jobs.ashbyhq.com/acme` work the same way. `brand` is 1 to 3; 3 is a household name.
+**Add an employer:** find its job board address. `job-boards.greenhouse.io/acme` means `{"company":"Acme","type":"greenhouse","slug":"acme","brand":2}`. `jobs.lever.co/acme` and `jobs.ashbyhq.com/acme` work the same way. `brand` is 1 to 3; 3 is a household name. Add `"geo":true` for earth or mapping technology employers, so product, data and solutions roles there are included.
 
 **Hand-checked entries** need a fresh look about twice a year. Update `checked` when you do. After a deadline passes, an entry shows as "Closed for now" rather than disappearing.
 
