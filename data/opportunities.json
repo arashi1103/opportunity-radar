@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-24T01:29:52.733Z",
- "fxDate": "2026-12-24",
+ "updated": "2026-12-25T01:21:32.712Z",
+ "fxDate": "2026-12-25",
  "health": [
   {
    "id": "80000-hours",
@@ -9,7 +9,7 @@
    "ok": true,
    "read": 1,
    "kept": 0,
-   "lastOk": "2026-12-24T01:29:52.733Z"
+   "lastOk": "2026-12-25T01:21:32.712Z"
   },
   {
    "id": "greenhouse-airbnb",
@@ -18,7 +18,7 @@
    "ok": true,
    "read": 7,
    "kept": 7,
-   "lastOk": "2026-12-24T01:29:52.733Z"
+   "lastOk": "2026-12-25T01:21:32.712Z"
   },
   {
    "id": "ashby-airwallex",
@@ -27,7 +27,7 @@
    "ok": true,
    "read": 28,
    "kept": 28,
-   "lastOk": "2026-12-24T01:29:52.733Z"
+   "lastOk": "2026-12-25T01:21:32.712Z"
   },
   {
    "id": "greenhouse-albedo",
@@ -36,7 +36,7 @@
    "ok": true,
    "read": 0,
    "kept": 0,
-   "lastOk": "2026-12-24T01:29:52.733Z"
+   "lastOk": "2026-12-25T01:21:32.712Z"
   },
   {
    "id": "greenhouse-thealleninstitute",
@@ -45,7 +45,7 @@
    "ok": true,
    "read": 0,
    "kept": 0,
-   "lastOk": "2026-12-24T01:29:52.733Z"
+   "lastOk": "2026-12-25T01:21:32.712Z"
   },
   {
    "id": "greenhouse-anthropic",
@@ -54,7 +54,7 @@
    "ok": true,
    "read": 33,
    "kept": 32,
-   "lastOk": "2026-12-24T01:29:52.733Z"
+   "lastOk": "2026-12-25T01:21:32.712Z"
   },
   {
    "id": "ashby-applied",
@@ -63,7 +63,7 @@
    "ok": true,
    "read": 4,
    "kept": 2,
-   "lastOk": "2026-12-24T01:29:52.733Z"
+   "lastOk": "2026-12-25T01:21:32.712Z"
   },
   {
    "id": "greenhouse-asana",
@@ -72,7 +72,7 @@
    "ok": true,
    "read": 3,
    "kept": 3,
-   "lastOk": "2026-12-24T01:29:52.733Z"
+   "lastOk": "2026-12-25T01:21:32.712Z"
   },
   {
    "id": "ashby-bedrockocean",
@@ -81,7 +81,7 @@
    "ok": true,
    "read": 0,
    "kept": 0,
-   "lastOk": "2026-12-24T01:29:52.733Z"
+   "lastOk": "2026-12-25T01:21:32.712Z"
   },
   {
    "id": "greenhouse-blacksky",
@@ -90,7 +90,7 @@
    "ok": true,
    "read": 2,
    "kept": 0,
-   "lastOk": "2026-12-24T01:29:52.733Z"
+   "lastOk": "2026-12-25T01:21:32.712Z"
   },
   {
    "id": "greenhouse-capellaspace",
@@ -99,16 +99,16 @@
    "ok": true,
    "read": 2,
    "kept": 0,
-   "lastOk": "2026-12-24T01:29:52.733Z"
+   "lastOk": "2026-12-25T01:21:32.712Z"
   },
   {
    "id": "greenhouse-cloudflare",
    "name": "Cloudflare",
    "url": "https://job-boards.greenhouse.io/cloudflare",
    "ok": true,
-   "read": 3,
-   "kept": 3,
-   "lastOk": "2026-12-24T01:29:52.733Z"
+   "read": 4,
+   "kept": 4,
+   "lastOk": "2026-12-25T01:21:32.712Z"
   },
   {
    "id": "ashby-cohere",
@@ -117,7 +117,7 @@
    "ok": true,
    "read": 4,
    "kept": 3,
-   "lastOk": "2026-12-24T01:29:52.733Z"
+   "lastOk": "2026-12-25T01:21:32.712Z"
   },
   {
    "id": "greenhouse-coinbase",
@@ -126,16 +126,16 @@
    "ok": true,
    "read": 7,
    "kept": 7,
-   "lastOk": "2026-12-24T01:29:52.733Z"
+   "lastOk": "2026-12-25T01:21:32.712Z"
   },
   {
    "id": "conservation-job-board",
    "name": "Conservation Job Board",
    "url": "https://www.conservationjobboard.com/rss",
    "ok": true,
-   "read": 223,
+   "read": 212,
    "kept": 0,
-   "lastOk": "2026-12-24T01:29:52.733Z"
+   "lastOk": "2026-12-25T01:21:32.712Z"
   },
   {
    "id": "greenhouse-constellrgmbh",
@@ -144,7 +144,7 @@
    "ok": true,
    "read": 4,
    "kept": 3,
-   "lastOk": "2026-12-24T01:29:52.733Z"
+   "lastOk": "2026-12-25T01:21:32.712Z"
   },
   {
    "id": "greenhouse-databricks",
@@ -153,7 +153,7 @@
    "ok": true,
    "read": 9,
    "kept": 9,
-   "lastOk": "2026-12-24T01:29:52.733Z"
+   "lastOk": "2026-12-25T01:21:32.712Z"
   },
   {
    "id": "greenhouse-datadog",
@@ -162,7 +162,7 @@
    "ok": true,
    "read": 6,
    "kept": 6,
-   "lastOk": "2026-12-24T01:29:52.733Z"
+   "lastOk": "2026-12-25T01:21:32.712Z"
   },
   {
    "id": "greenhouse-deliveroo",
@@ -171,7 +171,7 @@
    "ok": true,
    "read": 5,
    "kept": 5,
-   "lastOk": "2026-12-24T01:29:52.733Z"
+   "lastOk": "2026-12-25T01:21:32.712Z"
   },
   {
    "id": "greenhouse-developmentseed",
@@ -180,7 +180,7 @@
    "ok": true,
    "read": 0,
    "kept": 0,
-   "lastOk": "2026-12-24T01:29:52.733Z"
+   "lastOk": "2026-12-25T01:21:32.712Z"
   },
   {
    "id": "greenhouse-discord",
@@ -189,7 +189,7 @@
    "ok": true,
    "read": 2,
    "kept": 2,
-   "lastOk": "2026-12-24T01:29:52.733Z"
+   "lastOk": "2026-12-25T01:21:32.712Z"
   },
   {
    "id": "greenhouse-doordashusa",
@@ -198,7 +198,7 @@
    "ok": true,
    "read": 6,
    "kept": 6,
-   "lastOk": "2026-12-24T01:29:52.733Z"
+   "lastOk": "2026-12-25T01:21:32.712Z"
   },
   {
    "id": "greenhouse-dropbox",
@@ -207,7 +207,7 @@
    "ok": true,
    "read": 0,
    "kept": 0,
-   "lastOk": "2026-12-24T01:29:52.733Z"
+   "lastOk": "2026-12-25T01:21:32.712Z"
   },
   {
    "id": "greenhouse-duolingo",
@@ -216,7 +216,7 @@
    "ok": true,
    "read": 1,
    "kept": 1,
-   "lastOk": "2026-12-24T01:29:52.733Z"
+   "lastOk": "2026-12-25T01:21:32.712Z"
   },
   {
    "id": "egu",
@@ -225,7 +225,7 @@
    "ok": true,
    "read": 30,
    "kept": 7,
-   "lastOk": "2026-12-24T01:29:52.733Z"
+   "lastOk": "2026-12-25T01:21:32.712Z"
   },
   {
    "id": "greenhouse-elastic",
@@ -234,7 +234,7 @@
    "ok": true,
    "read": 0,
    "kept": 0,
-   "lastOk": "2026-12-24T01:29:52.733Z"
+   "lastOk": "2026-12-25T01:21:32.712Z"
   },
   {
    "id": "ashby-element84",
@@ -243,7 +243,7 @@
    "ok": true,
    "read": 0,
    "kept": 0,
-   "lastOk": "2026-12-24T01:29:52.733Z"
+   "lastOk": "2026-12-25T01:21:32.712Z"
   },
   {
    "id": "ashby-elevenlabs",
@@ -252,7 +252,7 @@
    "ok": true,
    "read": 2,
    "kept": 2,
-   "lastOk": "2026-12-24T01:29:52.733Z"
+   "lastOk": "2026-12-25T01:21:32.712Z"
   },
   {
    "id": "esa-eo4society",
@@ -261,7 +261,7 @@
    "ok": true,
    "read": 0,
    "kept": 0,
-   "lastOk": "2026-12-24T01:29:52.733Z"
+   "lastOk": "2026-12-25T01:21:32.712Z"
   },
   {
    "id": "greenhouse-esri",
@@ -270,7 +270,7 @@
    "ok": true,
    "read": 101,
    "kept": 74,
-   "lastOk": "2026-12-24T01:29:52.733Z"
+   "lastOk": "2026-12-25T01:21:32.712Z"
   },
   {
    "id": "greenhouse-fervoenergy",
@@ -279,7 +279,7 @@
    "ok": true,
    "read": 3,
    "kept": 2,
-   "lastOk": "2026-12-24T01:29:52.733Z"
+   "lastOk": "2026-12-25T01:21:32.712Z"
   },
   {
    "id": "greenhouse-figma",
@@ -288,7 +288,7 @@
    "ok": true,
    "read": 1,
    "kept": 1,
-   "lastOk": "2026-12-24T01:29:52.733Z"
+   "lastOk": "2026-12-25T01:21:32.712Z"
   },
   {
    "id": "ashby-firststreet",
@@ -297,7 +297,7 @@
    "ok": true,
    "read": 0,
    "kept": 0,
-   "lastOk": "2026-12-24T01:29:52.733Z"
+   "lastOk": "2026-12-25T01:21:32.712Z"
   },
   {
    "id": "funds-for-individuals",
@@ -306,7 +306,7 @@
    "ok": true,
    "read": 4,
    "kept": 0,
-   "lastOk": "2026-12-24T01:29:52.733Z"
+   "lastOk": "2026-12-25T01:21:32.712Z"
   },
   {
    "id": "funds-for-ngos",
@@ -315,7 +315,7 @@
    "ok": true,
    "read": 4,
    "kept": 0,
-   "lastOk": "2026-12-24T01:29:52.733Z"
+   "lastOk": "2026-12-25T01:21:32.712Z"
   },
   {
    "id": "greenhouse-geotab",
@@ -324,7 +324,7 @@
    "ok": true,
    "read": 3,
    "kept": 3,
-   "lastOk": "2026-12-24T01:29:52.733Z"
+   "lastOk": "2026-12-25T01:21:32.712Z"
   },
   {
    "id": "greenhouse-gitlab",
@@ -333,7 +333,7 @@
    "ok": true,
    "read": 2,
    "kept": 2,
-   "lastOk": "2026-12-24T01:29:52.733Z"
+   "lastOk": "2026-12-25T01:21:32.712Z"
   },
   {
    "id": "greenhouse-globalfishingwatch",
@@ -342,7 +342,7 @@
    "ok": true,
    "read": 0,
    "kept": 0,
-   "lastOk": "2026-12-24T01:29:52.733Z"
+   "lastOk": "2026-12-25T01:21:32.712Z"
   },
   {
    "id": "govai",
@@ -351,7 +351,7 @@
    "ok": true,
    "read": 12,
    "kept": 0,
-   "lastOk": "2026-12-24T01:29:52.733Z"
+   "lastOk": "2026-12-25T01:21:32.712Z"
   },
   {
    "id": "ashby-halter",
@@ -360,7 +360,7 @@
    "ok": true,
    "read": 1,
    "kept": 1,
-   "lastOk": "2026-12-24T01:29:52.733Z"
+   "lastOk": "2026-12-25T01:21:32.712Z"
   },
   {
    "id": "curated",
@@ -369,7 +369,7 @@
    "ok": true,
    "read": 99,
    "kept": 98,
-   "lastOk": "2026-12-24T01:29:52.733Z"
+   "lastOk": "2026-12-25T01:21:32.712Z"
   },
   {
    "id": "greenhouse-hawkeye360",
@@ -378,7 +378,7 @@
    "ok": true,
    "read": 6,
    "kept": 6,
-   "lastOk": "2026-12-24T01:29:52.733Z"
+   "lastOk": "2026-12-25T01:21:32.712Z"
   },
   {
    "id": "ashby-iceye",
@@ -387,7 +387,7 @@
    "ok": true,
    "read": 9,
    "kept": 5,
-   "lastOk": "2026-12-24T01:29:52.733Z"
+   "lastOk": "2026-12-25T01:21:32.712Z"
   },
   {
    "id": "greenhouse-instacart",
@@ -396,7 +396,7 @@
    "ok": true,
    "read": 4,
    "kept": 4,
-   "lastOk": "2026-12-24T01:29:52.733Z"
+   "lastOk": "2026-12-25T01:21:32.712Z"
   },
   {
    "id": "jobs-ac-uk",
@@ -405,7 +405,7 @@
    "ok": true,
    "read": 49,
    "kept": 6,
-   "lastOk": "2026-12-24T01:29:52.733Z"
+   "lastOk": "2026-12-25T01:21:32.712Z"
   },
   {
    "id": "ashby-jua",
@@ -414,7 +414,7 @@
    "ok": true,
    "read": 0,
    "kept": 0,
-   "lastOk": "2026-12-24T01:29:52.733Z"
+   "lastOk": "2026-12-25T01:21:32.712Z"
   },
   {
    "id": "lever-jupiterintel",
@@ -423,7 +423,7 @@
    "ok": true,
    "read": 0,
    "kept": 0,
-   "lastOk": "2026-12-24T01:29:52.733Z"
+   "lastOk": "2026-12-25T01:21:32.712Z"
   },
   {
    "id": "greenhouse-koboldmetals",
@@ -432,7 +432,7 @@
    "ok": true,
    "read": 9,
    "kept": 9,
-   "lastOk": "2026-12-24T01:29:52.733Z"
+   "lastOk": "2026-12-25T01:21:32.712Z"
   },
   {
    "id": "greenhouse-lyft",
@@ -441,7 +441,7 @@
    "ok": true,
    "read": 16,
    "kept": 16,
-   "lastOk": "2026-12-24T01:29:52.733Z"
+   "lastOk": "2026-12-25T01:21:32.712Z"
   },
   {
    "id": "ashby-mapbox",
@@ -450,7 +450,7 @@
    "ok": true,
    "read": 11,
    "kept": 11,
-   "lastOk": "2026-12-24T01:29:52.733Z"
+   "lastOk": "2026-12-25T01:21:32.712Z"
   },
   {
    "id": "ashby-marianaminerals",
@@ -459,7 +459,7 @@
    "ok": true,
    "read": 2,
    "kept": 2,
-   "lastOk": "2026-12-24T01:29:52.733Z"
+   "lastOk": "2026-12-25T01:21:32.712Z"
   },
   {
    "id": "lever-minesense",
@@ -468,7 +468,7 @@
    "ok": true,
    "read": 5,
    "kept": 5,
-   "lastOk": "2026-12-24T01:29:52.733Z"
+   "lastOk": "2026-12-25T01:21:32.712Z"
   },
   {
    "id": "greenhouse-mongodb",
@@ -477,7 +477,7 @@
    "ok": true,
    "read": 2,
    "kept": 2,
-   "lastOk": "2026-12-24T01:29:52.733Z"
+   "lastOk": "2026-12-25T01:21:32.712Z"
   },
   {
    "id": "greenhouse-muonspace",
@@ -486,7 +486,7 @@
    "ok": true,
    "read": 12,
    "kept": 0,
-   "lastOk": "2026-12-24T01:29:52.733Z"
+   "lastOk": "2026-12-25T01:21:32.712Z"
   },
   {
    "id": "greenhouse-nearspacelabs",
@@ -495,7 +495,7 @@
    "ok": true,
    "read": 0,
    "kept": 0,
-   "lastOk": "2026-12-24T01:29:52.733Z"
+   "lastOk": "2026-12-25T01:21:32.712Z"
   },
   {
    "id": "ashby-neara",
@@ -504,7 +504,7 @@
    "ok": true,
    "read": 1,
    "kept": 1,
-   "lastOk": "2026-12-24T01:29:52.733Z"
+   "lastOk": "2026-12-25T01:21:32.712Z"
   },
   {
    "id": "greenhouse-nearmap",
@@ -513,7 +513,7 @@
    "ok": true,
    "read": 2,
    "kept": 2,
-   "lastOk": "2026-12-24T01:29:52.733Z"
+   "lastOk": "2026-12-25T01:21:32.712Z"
   },
   {
    "id": "ashby-niantic-spatial",
@@ -522,7 +522,7 @@
    "ok": true,
    "read": 3,
    "kept": 3,
-   "lastOk": "2026-12-24T01:29:52.733Z"
+   "lastOk": "2026-12-25T01:21:32.712Z"
   },
   {
    "id": "ashby-notion",
@@ -531,7 +531,7 @@
    "ok": true,
    "read": 1,
    "kept": 1,
-   "lastOk": "2026-12-24T01:29:52.733Z"
+   "lastOk": "2026-12-25T01:21:32.712Z"
   },
   {
    "id": "greenhouse-nuro",
@@ -540,7 +540,7 @@
    "ok": true,
    "read": 2,
    "kept": 1,
-   "lastOk": "2026-12-24T01:29:52.733Z"
+   "lastOk": "2026-12-25T01:21:32.712Z"
   },
   {
    "id": "greenhouse-okx",
@@ -549,7 +549,7 @@
    "ok": true,
    "read": 11,
    "kept": 10,
-   "lastOk": "2026-12-24T01:29:52.733Z"
+   "lastOk": "2026-12-25T01:21:32.712Z"
   },
   {
    "id": "greenhouse-onxmaps",
@@ -558,7 +558,7 @@
    "ok": true,
    "read": 0,
    "kept": 0,
-   "lastOk": "2026-12-24T01:29:52.733Z"
+   "lastOk": "2026-12-25T01:21:32.712Z"
   },
   {
    "id": "ashby-openai",
@@ -567,16 +567,16 @@
    "ok": true,
    "read": 12,
    "kept": 12,
-   "lastOk": "2026-12-24T01:29:52.733Z"
+   "lastOk": "2026-12-25T01:21:32.712Z"
   },
   {
    "id": "opportunities-circle",
    "name": "Opportunities Circle",
    "url": "https://www.opportunitiescircle.com/feed/",
    "ok": true,
-   "read": 5,
+   "read": 4,
    "kept": 2,
-   "lastOk": "2026-12-24T01:29:52.733Z"
+   "lastOk": "2026-12-25T01:21:32.712Z"
   },
   {
    "id": "opportunities-corners",
@@ -585,25 +585,25 @@
    "ok": true,
    "read": 0,
    "kept": 0,
-   "lastOk": "2026-12-24T01:29:52.733Z"
+   "lastOk": "2026-12-25T01:21:32.712Z"
   },
   {
    "id": "opportunities-for-africans",
    "name": "Opportunities for Africans",
    "url": "https://www.opportunitiesforafricans.com/feed/",
    "ok": true,
-   "read": 9,
+   "read": 8,
    "kept": 1,
-   "lastOk": "2026-12-24T01:29:52.733Z"
+   "lastOk": "2026-12-25T01:21:32.712Z"
   },
   {
    "id": "opportunities-radar",
    "name": "Opportunities Radar",
    "url": "https://opportunitiesradar.com/feed/",
    "ok": true,
-   "read": 5,
-   "kept": 3,
-   "lastOk": "2026-12-24T01:29:52.733Z"
+   "read": 6,
+   "kept": 4,
+   "lastOk": "2026-12-25T01:21:32.712Z"
   },
   {
    "id": "ashby-overstory",
@@ -612,7 +612,7 @@
    "ok": true,
    "read": 1,
    "kept": 1,
-   "lastOk": "2026-12-24T01:29:52.733Z"
+   "lastOk": "2026-12-25T01:21:32.712Z"
   },
   {
    "id": "oya-opportunities",
@@ -621,7 +621,7 @@
    "ok": true,
    "read": 4,
    "kept": 3,
-   "lastOk": "2026-12-24T01:29:52.733Z"
+   "lastOk": "2026-12-25T01:21:32.712Z"
   },
   {
    "id": "lever-palantir",
@@ -630,7 +630,7 @@
    "ok": true,
    "read": 15,
    "kept": 13,
-   "lastOk": "2026-12-24T01:29:52.733Z"
+   "lastOk": "2026-12-25T01:21:32.712Z"
   },
   {
    "id": "ashby-pano-ai",
@@ -639,7 +639,7 @@
    "ok": true,
    "read": 0,
    "kept": 0,
-   "lastOk": "2026-12-24T01:29:52.733Z"
+   "lastOk": "2026-12-25T01:21:32.712Z"
   },
   {
    "id": "ashby-perplexity",
@@ -648,7 +648,7 @@
    "ok": true,
    "read": 0,
    "kept": 0,
-   "lastOk": "2026-12-24T01:29:52.733Z"
+   "lastOk": "2026-12-25T01:21:32.712Z"
   },
   {
    "id": "greenhouse-pinterest",
@@ -657,7 +657,7 @@
    "ok": true,
    "read": 5,
    "kept": 5,
-   "lastOk": "2026-12-24T01:29:52.733Z"
+   "lastOk": "2026-12-25T01:21:32.712Z"
   },
   {
    "id": "greenhouse-planetlabs",
@@ -666,7 +666,7 @@
    "ok": true,
    "read": 20,
    "kept": 16,
-   "lastOk": "2026-12-24T01:29:52.733Z"
+   "lastOk": "2026-12-25T01:21:32.712Z"
   },
   {
    "id": "greenhouse-quaise",
@@ -675,7 +675,7 @@
    "ok": true,
    "read": 1,
    "kept": 1,
-   "lastOk": "2026-12-24T01:29:52.733Z"
+   "lastOk": "2026-12-25T01:21:32.712Z"
   },
   {
    "id": "greenhouse-reddit",
@@ -684,16 +684,16 @@
    "ok": true,
    "read": 1,
    "kept": 1,
-   "lastOk": "2026-12-24T01:29:52.733Z"
+   "lastOk": "2026-12-25T01:21:32.712Z"
   },
   {
    "id": "remoteok",
    "name": "Remote OK",
    "url": "https://remoteok.com",
    "ok": true,
-   "read": 3,
-   "kept": 3,
-   "lastOk": "2026-12-24T01:29:52.733Z"
+   "read": 1,
+   "kept": 1,
+   "lastOk": "2026-12-25T01:21:32.712Z"
   },
   {
    "id": "remotive",
@@ -702,7 +702,7 @@
    "ok": true,
    "read": 0,
    "kept": 0,
-   "lastOk": "2026-12-24T01:29:52.733Z"
+   "lastOk": "2026-12-25T01:21:32.712Z"
   },
   {
    "id": "greenhouse-rocketlab",
@@ -711,16 +711,16 @@
    "ok": true,
    "read": 3,
    "kept": 0,
-   "lastOk": "2026-12-24T01:29:52.733Z"
+   "lastOk": "2026-12-25T01:21:32.712Z"
   },
   {
    "id": "greenhouse-samsara",
    "name": "Samsara",
    "url": "https://job-boards.greenhouse.io/samsara",
    "ok": true,
-   "read": 1,
-   "kept": 1,
-   "lastOk": "2026-12-24T01:29:52.733Z"
+   "read": 2,
+   "kept": 2,
+   "lastOk": "2026-12-25T01:21:32.712Z"
   },
   {
    "id": "greenhouse-scaleai",
@@ -729,7 +729,7 @@
    "ok": true,
    "read": 1,
    "kept": 1,
-   "lastOk": "2026-12-24T01:29:52.733Z"
+   "lastOk": "2026-12-25T01:21:32.712Z"
   },
   {
    "id": "scholars4dev",
@@ -738,7 +738,7 @@
    "ok": true,
    "read": 2,
    "kept": 1,
-   "lastOk": "2026-12-24T01:29:52.733Z"
+   "lastOk": "2026-12-25T01:21:32.712Z"
   },
   {
    "id": "scholarships-corner",
@@ -747,7 +747,7 @@
    "ok": true,
    "read": 7,
    "kept": 6,
-   "lastOk": "2026-12-24T01:29:52.733Z"
+   "lastOk": "2026-12-25T01:21:32.712Z"
   },
   {
    "id": "ashby-skydio",
@@ -756,7 +756,7 @@
    "ok": true,
    "read": 3,
    "kept": 3,
-   "lastOk": "2026-12-24T01:29:52.733Z"
+   "lastOk": "2026-12-25T01:21:32.712Z"
   },
   {
    "id": "ashby-sofarocean",
@@ -765,7 +765,7 @@
    "ok": true,
    "read": 0,
    "kept": 0,
-   "lastOk": "2026-12-24T01:29:52.733Z"
+   "lastOk": "2026-12-25T01:21:32.712Z"
   },
   {
    "id": "greenhouse-spire",
@@ -774,7 +774,7 @@
    "ok": true,
    "read": 1,
    "kept": 1,
-   "lastOk": "2026-12-24T01:29:52.733Z"
+   "lastOk": "2026-12-25T01:21:32.712Z"
   },
   {
    "id": "ashby-strava",
@@ -783,7 +783,7 @@
    "ok": true,
    "read": 1,
    "kept": 1,
-   "lastOk": "2026-12-24T01:29:52.733Z"
+   "lastOk": "2026-12-25T01:21:32.712Z"
   },
   {
    "id": "greenhouse-stripe",
@@ -792,7 +792,7 @@
    "ok": true,
    "read": 4,
    "kept": 4,
-   "lastOk": "2026-12-24T01:29:52.733Z"
+   "lastOk": "2026-12-25T01:21:32.712Z"
   },
   {
    "id": "ashby-sylvera",
@@ -801,7 +801,7 @@
    "ok": true,
    "read": 1,
    "kept": 1,
-   "lastOk": "2026-12-24T01:29:52.733Z"
+   "lastOk": "2026-12-25T01:21:32.712Z"
   },
   {
    "id": "ashby-terraai",
@@ -810,7 +810,7 @@
    "ok": true,
    "read": 1,
    "kept": 1,
-   "lastOk": "2026-12-24T01:29:52.733Z"
+   "lastOk": "2026-12-25T01:21:32.712Z"
   },
   {
    "id": "terra-viva-grants",
@@ -819,7 +819,7 @@
    "ok": true,
    "read": 9,
    "kept": 2,
-   "lastOk": "2026-12-24T01:29:52.733Z"
+   "lastOk": "2026-12-25T01:21:32.712Z"
   },
   {
    "id": "greenhouse-tomorrow",
@@ -828,7 +828,7 @@
    "ok": true,
    "read": 1,
    "kept": 1,
-   "lastOk": "2026-12-24T01:29:52.733Z"
+   "lastOk": "2026-12-25T01:21:32.712Z"
   },
   {
    "id": "ashby-Vibrant%20Planet",
@@ -837,7 +837,7 @@
    "ok": true,
    "read": 0,
    "kept": 0,
-   "lastOk": "2026-12-24T01:29:52.733Z"
+   "lastOk": "2026-12-25T01:21:32.712Z"
   },
   {
    "id": "ashby-watershed",
@@ -846,7 +846,7 @@
    "ok": true,
    "read": 0,
    "kept": 0,
-   "lastOk": "2026-12-24T01:29:52.733Z"
+   "lastOk": "2026-12-25T01:21:32.712Z"
   },
   {
    "id": "greenhouse-waymo",
@@ -855,7 +855,7 @@
    "ok": true,
    "read": 14,
    "kept": 14,
-   "lastOk": "2026-12-24T01:29:52.733Z"
+   "lastOk": "2026-12-25T01:21:32.712Z"
   },
   {
    "id": "ashby-wayve",
@@ -864,7 +864,7 @@
    "ok": true,
    "read": 2,
    "kept": 2,
-   "lastOk": "2026-12-24T01:29:52.733Z"
+   "lastOk": "2026-12-25T01:21:32.712Z"
   },
   {
    "id": "ashby-what3words",
@@ -873,7 +873,7 @@
    "ok": true,
    "read": 0,
    "kept": 0,
-   "lastOk": "2026-12-24T01:29:52.733Z"
+   "lastOk": "2026-12-25T01:21:32.712Z"
   },
   {
    "id": "greenhouse-wolt",
@@ -882,7 +882,7 @@
    "ok": true,
    "read": 1,
    "kept": 1,
-   "lastOk": "2026-12-24T01:29:52.733Z"
+   "lastOk": "2026-12-25T01:21:32.712Z"
   },
   {
    "id": "greenhouse-woolpert",
@@ -891,7 +891,7 @@
    "ok": true,
    "read": 5,
    "kept": 4,
-   "lastOk": "2026-12-24T01:29:52.733Z"
+   "lastOk": "2026-12-25T01:21:32.712Z"
   },
   {
    "id": "lever-Zanskar",
@@ -900,7 +900,7 @@
    "ok": true,
    "read": 3,
    "kept": 3,
-   "lastOk": "2026-12-24T01:29:52.733Z"
+   "lastOk": "2026-12-25T01:21:32.712Z"
   },
   {
    "id": "greenhouse-flyzipline",
@@ -909,7 +909,7 @@
    "ok": true,
    "read": 8,
    "kept": 7,
-   "lastOk": "2026-12-24T01:29:52.733Z"
+   "lastOk": "2026-12-25T01:21:32.712Z"
   },
   {
    "id": "lever-zoox",
@@ -918,7 +918,7 @@
    "ok": true,
    "read": 2,
    "kept": 2,
-   "lastOk": "2026-12-24T01:29:52.733Z"
+   "lastOk": "2026-12-25T01:21:32.712Z"
   }
  ],
  "items": [
@@ -1264,8 +1264,8 @@
      "currency": "USD",
      "period": "year",
      "hkd": {
-      "min": 2076000,
-      "max": 2625000
+      "min": 2077000,
+      "max": 2626000
      }
     }
    ],
@@ -1343,8 +1343,8 @@
      "currency": "USD",
      "period": "year",
      "hkd": {
-      "min": 1410000,
-      "max": 1763000
+      "min": 1411000,
+      "max": 1764000
      }
     }
    ],
@@ -1426,8 +1426,8 @@
      "currency": "GBP",
      "period": "year",
      "hkd": {
-      "min": 1499000,
-      "max": 1899000
+      "min": 1503000,
+      "max": 1904000
      }
     }
    ],
@@ -1655,7 +1655,7 @@
      "period": "year",
      "hkd": {
       "min": 1058000,
-      "max": 1567000
+      "max": 1568000
      }
     }
    ],
@@ -1931,17 +1931,16 @@
    "firstSeen": "2000-01-01"
   },
   {
-   "id": "greenhouse-esri-careers-5052630007-gh-jid-5052630007",
+   "id": "greenhouse-esri-careers-5052636007-gh-jid-5052636007",
    "source": "greenhouse-esri",
    "sourceName": "Esri",
    "kind": "job",
    "title": "GIS Industry Solutions Specialist - Architecture, Engineering, and Construction (AEC)",
    "org": "Esri",
-   "url": "https://www.esri.com/careers/5052630007?gh_jid=5052630007",
-   "location": "Vienna, Virginia, United States · Philadelphia, PA · Redlands, CA · Denver, CO - Louisville · Charlotte, NC - Arboretum",
+   "url": "https://www.esri.com/careers/5052636007?gh_jid=5052636007",
+   "location": "Philadelphia, PA · Vienna, Virginia, United States · Denver, CO - Louisville · Charlotte, NC - Arboretum · Redlands, CA",
    "region": "Americas",
    "countries": [
-    "AT",
     "US"
    ],
    "remote": false,
@@ -1973,7 +1972,7 @@
      "period": "year",
      "hkd": {
       "min": 753000,
-      "max": 1201000
+      "max": 1202000
      }
     }
    ],
@@ -2009,17 +2008,17 @@
      ]
     }
    },
-   "firstSeen": "2026-12-24"
+   "firstSeen": "2026-12-25"
   },
   {
-   "id": "greenhouse-esri-careers-5052663007-gh-jid-5052663007",
+   "id": "greenhouse-esri-careers-5052655007-gh-jid-5052655007",
    "source": "greenhouse-esri",
    "sourceName": "Esri",
    "kind": "job",
    "title": "GIS Industry Solutions Specialist - Electric & Gas Utilities",
    "org": "Esri",
-   "url": "https://www.esri.com/careers/5052663007?gh_jid=5052663007",
-   "location": "Charlotte, NC - Arboretum · Vienna, Virginia, United States · Philadelphia, PA · Redlands, CA · Denver, CO - Louisville",
+   "url": "https://www.esri.com/careers/5052655007?gh_jid=5052655007",
+   "location": "Redlands, CA · Charlotte, NC - Arboretum · Denver, CO - Louisville · Philadelphia, PA · Vienna, Virginia, United States",
    "region": "Americas",
    "countries": [
     "US"
@@ -2052,7 +2051,7 @@
      "period": "year",
      "hkd": {
       "min": 753000,
-      "max": 1201000
+      "max": 1202000
      }
     }
    ],
@@ -2088,7 +2087,7 @@
      ]
     }
    },
-   "firstSeen": "2026-12-24"
+   "firstSeen": "2026-12-25"
   },
   {
    "id": "greenhouse-esri-careers-5266068007-gh-jid-5266068007",
@@ -2132,7 +2131,7 @@
      "period": "year",
      "hkd": {
       "min": 753000,
-      "max": 1201000
+      "max": 1202000
      }
     }
    ],
@@ -2178,7 +2177,7 @@
    "title": "GIS Industry Solutions Specialist - Rail",
    "org": "Esri",
    "url": "https://www.esri.com/careers/5039092007?gh_jid=5039092007",
-   "location": "Denver, CO - Louisville · Charlotte, NC - Arboretum · Redlands, CA · Philadelphia, PA · Vienna, Virginia, United States",
+   "location": "Denver, CO - Louisville · Charlotte, NC - Arboretum · Philadelphia, PA · Vienna, Virginia, United States · Redlands, CA",
    "region": "Americas",
    "countries": [
     "US"
@@ -2211,7 +2210,7 @@
      "period": "year",
      "hkd": {
       "min": 753000,
-      "max": 1201000
+      "max": 1202000
      }
     }
    ],
@@ -2298,8 +2297,8 @@
      "note": "25th / 50th / 75th percentile. In-house legal counsel, basic wage. Gross wage: 7,083 / 13,000 / 20,000.",
      "old": true,
      "hkd": {
-      "min": 506000,
-      "max": 1428000
+      "min": 507000,
+      "max": 1430000
      }
     }
    ],
@@ -2383,8 +2382,8 @@
      "note": "25th / 50th / 75th percentile. In-house (commerce and industry), Legal Counsel 3-6 years PQE; excludes bonus.",
      "old": false,
      "hkd": {
-      "min": 732000,
-      "max": 882000
+      "min": 734000,
+      "max": 884000
      }
     }
    ],
@@ -2729,8 +2728,8 @@
      "currency": "GBP",
      "period": "year",
      "hkd": {
-      "min": 849000,
-      "max": 1399000
+      "min": 852000,
+      "max": 1403000
      }
     }
    ],
@@ -2868,8 +2867,8 @@
      "currency": "EUR",
      "period": "month",
      "hkd": {
-      "min": 602000,
-      "max": 803000
+      "min": 604000,
+      "max": 805000
      }
     }
    ],
@@ -2947,7 +2946,7 @@
      "period": "year",
      "hkd": {
       "min": 1497000,
-      "max": 2272000
+      "max": 2273000
      }
     }
    ],
@@ -3024,8 +3023,8 @@
      "currency": "USD",
      "period": "year",
      "hkd": {
-      "min": 2076000,
-      "max": 3134000
+      "min": 2077000,
+      "max": 3135000
      }
     }
    ],
@@ -3172,8 +3171,8 @@
      "note": "25th / 50th / 75th percentile. In-house (commerce and industry), Legal Counsel 3-6 years PQE; excludes bonus.",
      "old": false,
      "hkd": {
-      "min": 732000,
-      "max": 882000
+      "min": 734000,
+      "max": 884000
      }
     }
    ],
@@ -3227,7 +3226,7 @@
    "posted": "",
    "deadline": "2027-01-08",
    "opens": null,
-   "deadlineState": "open",
+   "deadlineState": "closing",
    "reopens": "Annual; decisions by early April",
    "cost": "partial",
    "costNote": "Up to £4,000 towards an expedition. You must organise and fund the rest, and polar trips usually cost far more. Iceland in summer and Norway are not usually funded.",
@@ -3460,7 +3459,7 @@
      "period": "year",
      "hkd": {
       "min": 660000,
-      "max": 1116000
+      "max": 1117000
      }
     }
    ],
@@ -3500,14 +3499,14 @@
    "firstSeen": "2026-12-23"
   },
   {
-   "id": "greenhouse-esri-careers-5119388007-gh-jid-5119388007",
+   "id": "greenhouse-esri-careers-5119378007-gh-jid-5119378007",
    "source": "greenhouse-esri",
    "sourceName": "Esri",
    "kind": "job",
    "title": "Technical Consultant - System Engineering focus",
    "org": "Esri",
-   "url": "https://www.esri.com/careers/5119388007?gh_jid=5119388007",
-   "location": "St. Louis, MO - Westport · Vienna, Virginia, United States · Redlands, CA · Denver, CO - Louisville · Charlotte, NC - Ballantyne",
+   "url": "https://www.esri.com/careers/5119378007?gh_jid=5119378007",
+   "location": "Redlands, CA · Denver, CO - Louisville · Charlotte, NC - Ballantyne · St. Louis, MO - Westport · Vienna, Virginia, United States",
    "region": "Americas",
    "countries": [
     "US"
@@ -3540,7 +3539,7 @@
      "period": "year",
      "hkd": {
       "min": 660000,
-      "max": 1116000
+      "max": 1117000
      }
     }
    ],
@@ -3577,17 +3576,17 @@
      ]
     }
    },
-   "firstSeen": "2026-12-24"
+   "firstSeen": "2026-12-25"
   },
   {
-   "id": "greenhouse-esri-careers-5251010007-gh-jid-5251010007",
+   "id": "greenhouse-esri-careers-5251012007-gh-jid-5251012007",
    "source": "greenhouse-esri",
    "sourceName": "Esri",
    "kind": "job",
    "title": "Technical Consultant - Utilities",
    "org": "Esri",
-   "url": "https://www.esri.com/careers/5251010007?gh_jid=5251010007",
-   "location": "Charlotte, NC - Arboretum · Denver, CO - Louisville · St. Louis, MO - Westport · Redlands, CA",
+   "url": "https://www.esri.com/careers/5251012007?gh_jid=5251012007",
+   "location": "St. Louis, MO - Westport · Denver, CO - Louisville · Redlands, CA · Charlotte, NC - Arboretum",
    "region": "Americas",
    "countries": [
     "US"
@@ -3621,7 +3620,7 @@
      "period": "year",
      "hkd": {
       "min": 660000,
-      "max": 1116000
+      "max": 1117000
      }
     }
    ],
@@ -3658,7 +3657,7 @@
      ]
     }
    },
-   "firstSeen": "2026-12-24"
+   "firstSeen": "2026-12-25"
   },
   {
    "id": "spar-spring-2027",
@@ -3761,7 +3760,7 @@
      "period": "year",
      "hkd": {
       "min": 1097000,
-      "max": 2037000
+      "max": 2038000
      }
     }
    ],
@@ -4039,8 +4038,8 @@
      "currency": "USD",
      "period": "year",
      "hkd": {
-      "min": 2076000,
-      "max": 2625000
+      "min": 2077000,
+      "max": 2626000
      }
     }
    ],
@@ -4117,8 +4116,8 @@
      "currency": "EUR",
      "period": "year",
      "hkd": {
-      "min": 2342000,
-      "max": 2928000
+      "min": 2348000,
+      "max": 2935000
      }
     }
    ],
@@ -4431,7 +4430,7 @@
      "period": "year",
      "hkd": {
       "min": 1058000,
-      "max": 1567000
+      "max": 1568000
      }
     }
    ],
@@ -4511,7 +4510,7 @@
      "note": "The advert lists several ranges, usually by location.",
      "hkd": {
       "min": 1121000,
-      "max": 1422000
+      "max": 1423000
      }
     }
    ],
@@ -4591,7 +4590,7 @@
      "period": "year",
      "note": "The advert lists several ranges, usually by location.",
      "hkd": {
-      "min": 1512000,
+      "min": 1513000,
       "max": 1912000
      }
     }
@@ -4679,8 +4678,8 @@
      "note": "25th / 50th / 75th percentile. In-house (commerce and industry), Legal Counsel 3-6 years PQE; excludes bonus.",
      "old": false,
      "hkd": {
-      "min": 732000,
-      "max": 882000
+      "min": 734000,
+      "max": 884000
      }
     }
    ],
@@ -4765,8 +4764,8 @@
      "note": "25th / 50th / 75th percentile. In-house (commerce and industry), Senior Legal Counsel; excludes bonus.",
      "old": false,
      "hkd": {
-      "min": 887000,
-      "max": 1114000
+      "min": 889000,
+      "max": 1117000
      }
     }
    ],
@@ -4911,7 +4910,7 @@
      "period": "year",
      "hkd": {
       "min": 1097000,
-      "max": 1410000
+      "max": 1411000
      }
     }
    ],
@@ -4991,7 +4990,7 @@
      "period": "year",
      "hkd": {
       "min": 1097000,
-      "max": 1410000
+      "max": 1411000
      }
     }
    ],
@@ -5070,7 +5069,7 @@
      "currency": "USD",
      "period": "year",
      "hkd": {
-      "min": 744000,
+      "min": 745000,
       "max": 1197000
      }
     }
@@ -5156,8 +5155,8 @@
      "note": "25th / 50th / 75th percentile. In-house legal counsel, basic wage. Gross wage: 7,083 / 13,000 / 20,000.",
      "old": true,
      "hkd": {
-      "min": 506000,
-      "max": 1428000
+      "min": 507000,
+      "max": 1430000
      }
     }
    ],
@@ -5306,7 +5305,7 @@
      "period": "year",
      "hkd": {
       "min": 1176000,
-      "max": 1590000
+      "max": 1591000
      }
     }
    ],
@@ -5464,7 +5463,7 @@
      "currency": "USD",
      "period": "year",
      "hkd": {
-      "min": 932000,
+      "min": 933000,
       "max": 1526000
      }
     }
@@ -5768,7 +5767,7 @@
      "currency": "USD",
      "period": "year",
      "hkd": {
-      "min": 744000,
+      "min": 745000,
       "max": 1215000
      },
      "note": "Range shown is for US - Remote · US - Miami · US - Dallas · US - Tampa · US - Austin · US - Charlotte · US - Las Vegas · US - Boise · US - Arizona · US -…; other locations differ."
@@ -6483,8 +6482,8 @@
      "currency": "USD",
      "period": "year",
      "hkd": {
-      "min": 1060000,
-      "max": 1247000
+      "min": 1061000,
+      "max": 1248000
      }
     }
    ],
@@ -6617,7 +6616,7 @@
    "posted": "",
    "deadline": "2027-01-08",
    "opens": null,
-   "deadlineState": "open",
+   "deadlineState": "closing",
    "reopens": "Opens mid-October; later applications are considered on a rolling basis",
    "cost": "unknown",
    "costNote": "The page does not say what is covered or whether faculty are paid. Ask before applying.",
@@ -6780,8 +6779,8 @@
      "currency": "EUR",
      "period": "year",
      "hkd": {
-      "min": 837000,
-      "max": 1338000
+      "min": 839000,
+      "max": 1342000
      }
     }
    ],
@@ -6940,21 +6939,21 @@
    "firstSeen": "2026-12-23"
   },
   {
-   "id": "greenhouse-mongodb-careers-job-gh-jid-8403226",
-   "source": "greenhouse-mongodb",
-   "sourceName": "MongoDB",
+   "id": "greenhouse-samsara-company-careers-roles-8487570-gh-jid-8487570",
+   "source": "greenhouse-samsara",
+   "sourceName": "Samsara",
    "kind": "job",
-   "title": "(Senior) Legal Counsel",
-   "org": "MongoDB",
-   "url": "https://www.mongodb.com/careers/job/?gh_jid=8403226",
-   "location": "Singapore · Tokyo",
-   "region": "Asia",
+   "title": "Counsel",
+   "org": "Samsara",
+   "url": "https://www.samsara.com/company/careers/roles/8487570?gh_jid=8487570",
+   "location": "London - UK2",
+   "region": "UK & Ireland",
    "countries": [
-    "SG"
+    "GB"
    ],
    "remote": false,
    "summary": "",
-   "posted": "2026-11-24",
+   "posted": "2026-12-24",
    "deadline": null,
    "opens": null,
    "deadlineState": "unknown",
@@ -6968,27 +6967,26 @@
    "topics": [
     "law",
     "tech",
-    "leadership",
     "nature"
    ],
    "pays": [
     {
      "tier": "field",
-     "min": 7000,
-     "mid": 12423,
-     "max": 19758,
-     "currency": "SGD",
-     "period": "month",
+     "min": 73250,
+     "mid": 82750,
+     "max": 88250,
+     "currency": "GBP",
+     "period": "year",
      "basis": "base",
-     "country": "SG",
-     "source": "Singapore Ministry of Manpower Occupational Wages, June 2025",
-     "sourceUrl": "https://stats.mom.gov.sg/Pages/Occupational-Wages-Tables2025.aspx",
-     "sourceDate": "2025-06",
-     "note": "25th / 50th / 75th percentile. In-house legal counsel, basic wage. Gross wage: 7,083 / 13,000 / 20,000.",
-     "old": true,
+     "country": "GB",
+     "source": "Robert Half UK Salary Guide 2027",
+     "sourceUrl": "https://www.roberthalf.com/gb/en/insights/salary-guide/legal",
+     "sourceDate": "2026",
+     "note": "25th / 50th / 75th percentile. In-house (commerce and industry), Legal Counsel 3-6 years PQE; excludes bonus.",
+     "old": false,
      "hkd": {
-      "min": 506000,
-      "max": 1428000
+      "min": 734000,
+      "max": 884000
      }
     }
    ],
@@ -6999,15 +6997,15 @@
     },
     "bno": {
      "v": "check",
-     "why": "BN(O) status gives no extra work rights outside the UK."
+     "why": "UK role: someone holding the BN(O) visa can work without employer sponsorship. BN(O) status alone is not enough."
     }
    },
    "selectsBy": null,
    "polar": false,
    "exp": {
     "fit": "fit",
-    "min": 5,
-    "label": "Asks for 5+ years"
+    "min": 4,
+    "label": "Asks for 4+ years"
    },
    "geotech": false,
    "fromHome": false,
@@ -7023,7 +7021,7 @@
      ]
     }
    },
-   "firstSeen": "2026-12-23"
+   "firstSeen": "2026-12-25"
   },
   {
    "id": "greenhouse-woolpert-woolpert-jobs-4525518009",
@@ -7073,8 +7071,8 @@
      "note": "Low / average / high. In-house counsel, 5 years PQE, New South Wales (p.153). Excludes superannuation and bonus.",
      "old": false,
      "hkd": {
-      "min": 764000,
-      "max": 942000
+      "min": 766000,
+      "max": 945000
      }
     }
    ],
@@ -7153,8 +7151,8 @@
      "currency": "USD",
      "period": "year",
      "hkd": {
-      "min": 2625000,
-      "max": 3017000
+      "min": 2626000,
+      "max": 3018000
      }
     }
    ],
@@ -7233,8 +7231,8 @@
      "currency": "USD",
      "period": "year",
      "hkd": {
-      "min": 3134000,
-      "max": 3604000
+      "min": 3135000,
+      "max": 3606000
      }
     }
    ],
@@ -7313,8 +7311,8 @@
      "currency": "CAD",
      "period": "year",
      "hkd": {
-      "min": 589000,
-      "max": 736000
+      "min": 590000,
+      "max": 737000
      }
     }
    ],
@@ -7393,8 +7391,8 @@
      "currency": "CAD",
      "period": "year",
      "hkd": {
-      "min": 589000,
-      "max": 736000
+      "min": 590000,
+      "max": 737000
      }
     }
    ],
@@ -7718,7 +7716,7 @@
    "posted": "",
    "deadline": "2027-01-08",
    "opens": null,
-   "deadlineState": "open",
+   "deadlineState": "closing",
    "reopens": "Annual, early January deadline",
    "cost": "partial",
    "costNote": "Up to £10,000 each, expected to cover most of the project budget.",
@@ -7876,8 +7874,8 @@
      "currency": "USD",
      "period": "year",
      "hkd": {
-      "min": 2625000,
-      "max": 3134000
+      "min": 2626000,
+      "max": 3135000
      }
     }
    ],
@@ -7954,8 +7952,8 @@
      "currency": "USD",
      "period": "year",
      "hkd": {
-      "min": 1567000,
-      "max": 1763000
+      "min": 1568000,
+      "max": 1764000
      }
     }
    ],
@@ -8111,8 +8109,8 @@
      "currency": "EUR",
      "period": "year",
      "hkd": {
-      "min": 1129000,
-      "max": 1205000
+      "min": 1132000,
+      "max": 1208000
      }
     }
    ],
@@ -8191,7 +8189,7 @@
      "period": "year",
      "note": "The advert lists several ranges, usually by location.",
      "hkd": {
-      "min": 1512000,
+      "min": 1513000,
       "max": 1912000
      }
     }
@@ -8363,7 +8361,7 @@
      "old": false,
      "hkd": {
       "min": 373000,
-      "max": 1309000
+      "max": 1311000
      }
     }
    ],
@@ -8697,8 +8695,8 @@
      "currency": "CAD",
      "period": "year",
      "hkd": {
-      "min": 569000,
-      "max": 709000
+      "min": 570000,
+      "max": 710000
      }
     }
    ],
@@ -8783,8 +8781,8 @@
      "note": "25th / 50th / 75th percentile. In-house (commerce and industry), Legal Counsel 3-6 years PQE; excludes bonus.",
      "old": false,
      "hkd": {
-      "min": 732000,
-      "max": 882000
+      "min": 734000,
+      "max": 884000
      }
     }
    ],
@@ -8898,7 +8896,7 @@
    "posted": "",
    "deadline": "2027-01-08",
    "opens": null,
-   "deadlineState": "open",
+   "deadlineState": "closing",
    "reopens": null,
    "cost": "partial",
    "costNote": "US$10,000 a year. A second year is not guaranteed.",
@@ -9588,7 +9586,7 @@
      "period": "year",
      "hkd": {
       "min": 573000,
-      "max": 682000
+      "max": 683000
      }
     }
    ],
@@ -9627,21 +9625,21 @@
    "firstSeen": "2026-12-23"
   },
   {
-   "id": "greenhouse-databricks-company-careers-open-positions-job-gh-jid-8750820002",
+   "id": "greenhouse-databricks-company-careers-open-positions-job-gh-jid-8959902002",
    "source": "greenhouse-databricks",
    "sourceName": "Databricks",
    "kind": "job",
    "title": "Sr. Legal Counsel, International Public Sector Compliance",
    "org": "Databricks",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8750820002",
-   "location": "Ireland · London, United Kingdom",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8959902002",
+   "location": "London, United Kingdom · Ireland",
    "region": "UK & Ireland",
    "countries": [
-    "IE"
+    "GB"
    ],
    "remote": false,
    "summary": "",
-   "posted": "2026-08-28",
+   "posted": "2026-11-24",
    "deadline": null,
    "opens": null,
    "deadlineState": "unknown",
@@ -9659,21 +9657,21 @@
    "pays": [
     {
      "tier": "field",
-     "min": 114000,
-     "mid": null,
-     "max": 146000,
-     "currency": "EUR",
+     "min": 88750,
+     "mid": 99000,
+     "max": 111500,
+     "currency": "GBP",
      "period": "year",
      "basis": "base",
-     "country": "IE",
-     "source": "Morgan McKinley Ireland 2027 Salary Guide",
-     "sourceUrl": "https://www.morganmckinley.com/ie/salary-guide/legal-risk-compliance/permanent-salaries",
+     "country": "GB",
+     "source": "Robert Half UK Salary Guide 2027",
+     "sourceUrl": "https://www.roberthalf.com/gb/en/insights/salary-guide/legal",
      "sourceDate": "2026",
-     "note": "In-House Lawyer, Dublin, 5+ years.",
+     "note": "25th / 50th / 75th percentile. In-house (commerce and industry), Senior Legal Counsel; excludes bonus.",
      "old": false,
      "hkd": {
-      "min": 954000,
-      "max": 1221000
+      "min": 889000,
+      "max": 1117000
      }
     }
    ],
@@ -9684,7 +9682,7 @@
     },
     "bno": {
      "v": "check",
-     "why": "BN(O) status gives no extra work rights outside the UK."
+     "why": "UK role: someone holding the BN(O) visa can work without employer sponsorship. BN(O) status alone is not enough."
     }
    },
    "selectsBy": null,
@@ -9709,7 +9707,7 @@
      ]
     }
    },
-   "firstSeen": "2026-12-23"
+   "firstSeen": "2026-12-25"
   },
   {
    "id": "lever-minesense-minesense-ce4c751d-3a17-4501-884c-911cc2f0f452",
@@ -10192,7 +10190,7 @@
      "period": "year",
      "hkd": {
       "min": 1583000,
-      "max": 1794000
+      "max": 1795000
      }
     }
    ],
@@ -10430,7 +10428,7 @@
      "currency": "USD",
      "period": "year",
      "hkd": {
-      "min": 1567000,
+      "min": 1568000,
       "max": 2351000
      }
     }
@@ -10598,6 +10596,91 @@
    "firstSeen": "2026-06-26"
   },
   {
+   "id": "greenhouse-mongodb-careers-job-gh-jid-8461651",
+   "source": "greenhouse-mongodb",
+   "sourceName": "MongoDB",
+   "kind": "job",
+   "title": "(Senior) Legal Counsel",
+   "org": "MongoDB",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8461651",
+   "location": "Tokyo · Singapore",
+   "region": "Asia",
+   "countries": [
+    "JP"
+   ],
+   "remote": false,
+   "summary": "",
+   "posted": "2026-12-11",
+   "deadline": null,
+   "opens": null,
+   "deadlineState": "unknown",
+   "reopens": null,
+   "cost": "na",
+   "costNote": null,
+   "duration": "permanent",
+   "womenOnly": false,
+   "sponsorship": "unknown",
+   "flags": [],
+   "topics": [
+    "law",
+    "tech",
+    "leadership",
+    "nature"
+   ],
+   "pays": [
+    {
+     "tier": "field",
+     "min": 15000000,
+     "mid": 22000000,
+     "max": 29000000,
+     "currency": "JPY",
+     "period": "year",
+     "basis": "base",
+     "country": "JP",
+     "source": "Morgan McKinley Japan Salary Guide",
+     "sourceUrl": "https://www.morganmckinley.com/jp/salary-guide/legal-risk-compliance/permanent-salaries",
+     "sourceDate": "2026",
+     "note": "Low / median / high. In-house Senior Counsel, Tokyo. Base or total not stated on the page; treated as base.",
+     "old": false,
+     "hkd": {
+      "min": 726000,
+      "max": 1404000
+     }
+    }
+   ],
+   "eligibility": {
+    "hksar": {
+     "v": "check",
+     "why": "The advert does not settle whether it sponsors a visa."
+    },
+    "bno": {
+     "v": "check",
+     "why": "BN(O) status gives no extra work rights outside the UK."
+    }
+   },
+   "selectsBy": null,
+   "polar": false,
+   "exp": {
+    "fit": "fit",
+    "min": 5,
+    "label": "Asks for 5+ years"
+   },
+   "geotech": false,
+   "fromHome": false,
+   "sourceUrl": null,
+   "checked": null,
+   "scores": {
+    "A": {
+     "score": 70,
+     "why": [
+      "Role matches",
+      "Suits 4 to 5 years of experience"
+     ]
+    }
+   },
+   "firstSeen": "2026-12-25"
+  },
+  {
    "id": "ashby-iceye-iceye-6aa73d7d-a8b0-40ee-8a02-03c909160d96",
    "source": "ashby-iceye",
    "sourceName": "ICEYE",
@@ -10645,8 +10728,8 @@
      "note": "25th / 50th / 75th percentile. In-house lawyer (Syndikus), gross, 40-hour week.",
      "old": false,
      "hkd": {
-      "min": 662000,
-      "max": 868000
+      "min": 663000,
+      "max": 870000
      }
     }
    ],
@@ -10854,7 +10937,7 @@
      "currency": "USD",
      "period": "year",
      "hkd": {
-      "min": 2076000,
+      "min": 2077000,
       "max": 2312000
      }
     }
@@ -10933,7 +11016,7 @@
      "period": "year",
      "hkd": {
       "min": 1920000,
-      "max": 2233000
+      "max": 2234000
      }
     }
    ],
@@ -11010,8 +11093,8 @@
      "currency": "USD",
      "period": "year",
      "hkd": {
-      "min": 2233000,
-      "max": 2586000
+      "min": 2234000,
+      "max": 2587000
      }
     }
    ],
@@ -11091,7 +11174,7 @@
      "period": "year",
      "hkd": {
       "min": 1920000,
-      "max": 2233000
+      "max": 2234000
      }
     }
    ],
@@ -11169,7 +11252,7 @@
      "period": "year",
      "hkd": {
       "min": 1920000,
-      "max": 2233000
+      "max": 2234000
      }
     }
    ],
@@ -11321,7 +11404,7 @@
      "period": "hour",
      "hkd": {
       "min": 375000,
-      "max": 407000
+      "max": 408000
      }
     }
    ],
@@ -11400,8 +11483,8 @@
      "currency": "USD",
      "period": "year",
      "hkd": {
-      "min": 1252000,
-      "max": 1841000
+      "min": 1253000,
+      "max": 1842000
      }
     }
    ],
@@ -11810,8 +11893,8 @@
      "currency": "CAD",
      "period": "year",
      "hkd": {
-      "min": 1909000,
-      "max": 2181000
+      "min": 1912000,
+      "max": 2185000
      }
     }
    ],
@@ -12023,8 +12106,8 @@
      "currency": "GBP",
      "period": "year",
      "hkd": {
-      "min": 799000,
-      "max": 839000
+      "min": 802000,
+      "max": 842000
      }
     }
    ],
@@ -12277,7 +12360,7 @@
    "posted": "",
    "deadline": "2027-01-08",
    "opens": null,
-   "deadlineState": "open",
+   "deadlineState": "closing",
    "reopens": "Annual, early January deadline",
    "cost": "unknown",
    "costNote": "A contribution to workshop travel and accommodation is offered, amount not stated. You need your own means to complete the journey.",
@@ -12511,7 +12594,7 @@
      "note": "The advert lists several ranges, usually by location.",
      "hkd": {
       "min": 732000,
-      "max": 1016000
+      "max": 1017000
      }
     }
    ],
@@ -12588,8 +12671,8 @@
      "currency": "EUR",
      "period": "year",
      "hkd": {
-      "min": 381000,
-      "max": 477000
+      "min": 382000,
+      "max": 478000
      }
     }
    ],
@@ -12801,8 +12884,8 @@
      "note": "25th / 50th / 75th percentile. In-house (commerce and industry), Senior Legal Counsel; excludes bonus.",
      "old": false,
      "hkd": {
-      "min": 887000,
-      "max": 1114000
+      "min": 889000,
+      "max": 1117000
      }
     }
    ],
@@ -12888,8 +12971,8 @@
      "note": "25th / 50th / 75th percentile. In-house (commerce and industry), Legal Counsel 3-6 years PQE; excludes bonus.",
      "old": false,
      "hkd": {
-      "min": 732000,
-      "max": 882000
+      "min": 734000,
+      "max": 884000
      }
     }
    ],
@@ -12972,8 +13055,8 @@
      "note": "25th / 50th / 75th percentile. In-house legal counsel, basic wage. Gross wage: 7,083 / 13,000 / 20,000.",
      "old": true,
      "hkd": {
-      "min": 506000,
-      "max": 1428000
+      "min": 507000,
+      "max": 1430000
      }
     }
    ],
@@ -13058,8 +13141,8 @@
      "note": "25th / 50th / 75th percentile. In-house (commerce and industry), Legal Counsel 3-6 years PQE; excludes bonus.",
      "old": false,
      "hkd": {
-      "min": 732000,
-      "max": 882000
+      "min": 734000,
+      "max": 884000
      }
     }
    ],
@@ -13135,7 +13218,7 @@
      "period": "year",
      "hkd": {
       "min": 1622000,
-      "max": 2625000
+      "max": 2626000
      }
     }
    ],
@@ -13173,21 +13256,21 @@
    "firstSeen": "2026-11-20"
   },
   {
-   "id": "greenhouse-lyft-job-board-lyft-job-8966058002-gh-jid-8966058002",
+   "id": "greenhouse-lyft-job-board-lyft-job-8984326002-gh-jid-8984326002",
    "source": "greenhouse-lyft",
    "sourceName": "Lyft",
    "kind": "job",
    "title": "Associate Counsel, Corporate",
    "org": "Lyft",
-   "url": "https://app.careerpuck.com/job-board/lyft/job/8966058002?gh_jid=8966058002",
-   "location": "Philadelphia, PA · Dallas, TX · Houston, TX · Nashville, TN",
+   "url": "https://app.careerpuck.com/job-board/lyft/job/8984326002?gh_jid=8984326002",
+   "location": "Houston, TX · Philadelphia, PA · Dallas, TX · Nashville, TN",
    "region": "Americas",
    "countries": [
     "US"
    ],
    "remote": false,
    "summary": "",
-   "posted": "2026-11-30",
+   "posted": "2026-12-11",
    "deadline": null,
    "opens": null,
    "deadlineState": "unknown",
@@ -13213,7 +13296,7 @@
      "currency": "USD",
      "period": "year",
      "hkd": {
-      "min": 925000,
+      "min": 926000,
       "max": 1157000
      }
     }
@@ -13250,7 +13333,7 @@
      ]
     }
    },
-   "firstSeen": "2026-12-24"
+   "firstSeen": "2026-12-25"
   },
   {
    "id": "ashby-marianaminerals-marianaminerals-dca36b30-3513-4969-bb78-70025855b43c",
@@ -13589,17 +13672,17 @@
    "firstSeen": "2026-12-23"
   },
   {
-   "id": "greenhouse-planetlabs-planetlabs-jobs-8287081",
+   "id": "greenhouse-planetlabs-planetlabs-jobs-8284784",
    "source": "greenhouse-planetlabs",
    "sourceName": "Planet Labs",
    "kind": "job",
    "title": "Senior Product Manager, Sovereign & Hybrid Deployments",
    "org": "Planet Labs",
-   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8287081",
-   "location": "Haarlem, Netherlands · Berlin, Germany · Ljubljana, Slovenia",
+   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8284784",
+   "location": "Berlin, Germany · Haarlem, Netherlands · Ljubljana, Slovenia",
    "region": "Europe",
    "countries": [
-    "NL"
+    "DE"
    ],
    "remote": true,
    "summary": "",
@@ -13623,15 +13706,15 @@
    "pays": [
     {
      "tier": "stated",
-     "min": 69231,
-     "max": 86492,
+     "min": 77000,
+     "max": 96300,
      "currency": "EUR",
      "period": "year",
      "hkd": {
-      "min": 579000,
-      "max": 724000
+      "min": 646000,
+      "max": 808000
      },
-     "note": "Range shown is for Haarlem, Netherlands; other locations differ."
+     "note": "Range shown is for Berlin, Germany; other locations differ."
     }
    ],
    "eligibility": {
@@ -13666,7 +13749,7 @@
      ]
     }
    },
-   "firstSeen": "2026-12-24"
+   "firstSeen": "2026-12-25"
   },
   {
    "id": "greenhouse-koboldmetals-koboldmetals-jobs-4731301005",
@@ -13709,7 +13792,7 @@
      "period": "year",
      "hkd": {
       "min": 784000,
-      "max": 979000
+      "max": 980000
      }
     }
    ],
@@ -13858,8 +13941,8 @@
      "note": "25th / 50th / 75th percentile. In-house (commerce and industry), Legal Counsel 3-6 years PQE; excludes bonus.",
      "old": false,
      "hkd": {
-      "min": 732000,
-      "max": 882000
+      "min": 734000,
+      "max": 884000
      }
     }
    ],
@@ -14371,7 +14454,7 @@
      "period": "year",
      "hkd": {
       "min": 1244000,
-      "max": 2561000
+      "max": 2562000
      }
     }
    ],
@@ -14452,7 +14535,7 @@
      "period": "year",
      "note": "The advert lists several ranges, usually by location.",
      "hkd": {
-      "min": 1512000,
+      "min": 1513000,
       "max": 1912000
      }
     }
@@ -14665,8 +14748,8 @@
      "note": "Experienced GIS analyst or specialist. Graduates typically 25,000-30,000.",
      "old": false,
      "hkd": {
-      "min": 320000,
-      "max": 450000
+      "min": 321000,
+      "max": 451000
      }
     }
    ],
@@ -14865,8 +14948,8 @@
      "currency": "USD",
      "period": "year",
      "hkd": {
-      "min": 2076000,
-      "max": 2076000
+      "min": 2077000,
+      "max": 2077000
      }
     }
    ],
@@ -14946,7 +15029,7 @@
      "period": "year",
      "hkd": {
       "min": 2116000,
-      "max": 2703000
+      "max": 2704000
      },
      "note": "Range shown is for San Francisco, CA; other locations differ."
     }
@@ -15026,7 +15109,7 @@
      "currency": "USD",
      "period": "year",
      "hkd": {
-      "min": 940000,
+      "min": 941000,
       "max": 1097000
      }
     }
@@ -15072,7 +15155,7 @@
    "title": "Counsel, Patents & IP",
    "org": "Lyft",
    "url": "https://app.careerpuck.com/job-board/lyft/job/8943182002?gh_jid=8943182002",
-   "location": "Houston, TX · Nashville, TN · Washington, DC · Seattle, WA · Dallas-Fort Worth · Philadelphia, PA",
+   "location": "Houston, TX · Seattle, WA · Washington, DC · Philadelphia, PA · Nashville, TN · Dallas-Fort Worth",
    "region": "Americas",
    "countries": [
     "US"
@@ -15109,7 +15192,7 @@
       "min": 1131000,
       "max": 1414000
      },
-     "note": "Range shown is for Houston, TX · Nashville, TN; other locations differ."
+     "note": "Range shown is for Houston, TX; other locations differ."
     }
    ],
    "eligibility": {
@@ -15148,14 +15231,14 @@
    "firstSeen": "2026-11-13"
   },
   {
-   "id": "greenhouse-esri-careers-5091886007-gh-jid-5091886007",
+   "id": "greenhouse-esri-careers-5091854007-gh-jid-5091854007",
    "source": "greenhouse-esri",
    "sourceName": "Esri",
    "kind": "job",
    "title": "GIS Solution Engineer – AEC",
    "org": "Esri",
-   "url": "https://www.esri.com/careers/5091886007?gh_jid=5091886007",
-   "location": "Philadelphia, PA · Redlands, CA · Denver, CO - Louisville · San Antonio, TX · Charlotte, NC - Ballantyne · Vienna, Virginia, United States",
+   "url": "https://www.esri.com/careers/5091854007?gh_jid=5091854007",
+   "location": "Redlands, CA · Vienna, Virginia, United States · Philadelphia, PA · San Antonio, TX · Charlotte, NC - Ballantyne · Denver, CO - Louisville",
    "region": "Americas",
    "countries": [
     "US"
@@ -15190,7 +15273,7 @@
      "period": "year",
      "hkd": {
       "min": 621000,
-      "max": 1024000
+      "max": 1025000
      }
     }
    ],
@@ -15227,7 +15310,7 @@
      ]
     }
    },
-   "firstSeen": "2026-12-24"
+   "firstSeen": "2026-12-25"
   },
   {
    "id": "greenhouse-esri-careers-5318612007-gh-jid-5318612007",
@@ -15273,7 +15356,7 @@
      "period": "year",
      "hkd": {
       "min": 621000,
-      "max": 1024000
+      "max": 1025000
      }
     }
    ],
@@ -15313,16 +15396,17 @@
    "firstSeen": "2026-12-23"
   },
   {
-   "id": "greenhouse-esri-careers-5324596007-gh-jid-5324596007",
+   "id": "greenhouse-esri-careers-5322344007-gh-jid-5322344007",
    "source": "greenhouse-esri",
    "sourceName": "Esri",
    "kind": "job",
    "title": "GIS Solution Engineer - Education",
    "org": "Esri",
-   "url": "https://www.esri.com/careers/5324596007?gh_jid=5324596007",
-   "location": "St. Louis, MO - Globe · Vienna, Virginia, United States · Denver, CO - Louisville",
+   "url": "https://www.esri.com/careers/5322344007?gh_jid=5322344007",
+   "location": "Vienna, Virginia, United States · Denver, CO - Louisville · St. Louis, MO - Globe",
    "region": "Americas",
    "countries": [
+    "AT",
     "US"
    ],
    "remote": false,
@@ -15355,7 +15439,7 @@
      "period": "year",
      "hkd": {
       "min": 621000,
-      "max": 1024000
+      "max": 1025000
      }
     }
    ],
@@ -15392,7 +15476,7 @@
      ]
     }
    },
-   "firstSeen": "2026-12-23"
+   "firstSeen": "2026-12-25"
   },
   {
    "id": "greenhouse-esri-careers-5139325007-gh-jid-5139325007",
@@ -15437,7 +15521,7 @@
      "period": "year",
      "hkd": {
       "min": 621000,
-      "max": 1024000
+      "max": 1025000
      }
     }
    ],
@@ -15519,7 +15603,7 @@
      "period": "year",
      "hkd": {
       "min": 621000,
-      "max": 1024000
+      "max": 1025000
      }
     }
    ],
@@ -15601,7 +15685,7 @@
      "period": "year",
      "hkd": {
       "min": 621000,
-      "max": 1024000
+      "max": 1025000
      }
     }
    ],
@@ -15683,7 +15767,7 @@
      "period": "year",
      "hkd": {
       "min": 621000,
-      "max": 1024000
+      "max": 1025000
      }
     }
    ],
@@ -15723,14 +15807,14 @@
    "firstSeen": "2026-12-23"
   },
   {
-   "id": "greenhouse-esri-careers-5259754007-gh-jid-5259754007",
+   "id": "greenhouse-esri-careers-5259762007-gh-jid-5259762007",
    "source": "greenhouse-esri",
    "sourceName": "Esri",
    "kind": "job",
    "title": "Sr. GIS Partner Manager - Utilities, Telecom, Rail",
    "org": "Esri",
-   "url": "https://www.esri.com/careers/5259754007?gh_jid=5259754007",
-   "location": "Denver, CO - Louisville · Charlotte, NC - Ballantyne · Redlands, CA",
+   "url": "https://www.esri.com/careers/5259762007?gh_jid=5259762007",
+   "location": "Redlands, CA · Denver, CO - Louisville · Charlotte, NC - Ballantyne",
    "region": "Americas",
    "countries": [
     "US"
@@ -15764,7 +15848,7 @@
      "currency": "USD",
      "period": "year",
      "hkd": {
-      "min": 839000,
+      "min": 840000,
       "max": 1427000
      }
     }
@@ -15802,24 +15886,24 @@
      ]
     }
    },
-   "firstSeen": "2026-12-23"
+   "firstSeen": "2026-12-25"
   },
   {
-   "id": "greenhouse-esri-careers-5322196007-gh-jid-5322196007",
+   "id": "greenhouse-esri-careers-5322201007-gh-jid-5322201007",
    "source": "greenhouse-esri",
    "sourceName": "Esri",
    "kind": "job",
    "title": "Sr. GIS Solution Engineer - AEC",
    "org": "Esri",
-   "url": "https://www.esri.com/careers/5322196007?gh_jid=5322196007",
-   "location": "Denver, CO - Louisville · San Antonio, TX",
+   "url": "https://www.esri.com/careers/5322201007?gh_jid=5322201007",
+   "location": "San Antonio, TX · Denver, CO - Louisville",
    "region": "Americas",
    "countries": [
     "US"
    ],
    "remote": false,
    "summary": "",
-   "posted": "2026-12-10",
+   "posted": "2026-12-22",
    "deadline": null,
    "opens": null,
    "deadlineState": "unknown",
@@ -15847,7 +15931,7 @@
      "period": "year",
      "hkd": {
       "min": 773000,
-      "max": 1360000
+      "max": 1361000
      }
     }
    ],
@@ -15884,24 +15968,24 @@
      ]
     }
    },
-   "firstSeen": "2026-12-23"
+   "firstSeen": "2026-12-25"
   },
   {
-   "id": "greenhouse-esri-careers-5251985007-gh-jid-5251985007",
+   "id": "greenhouse-esri-careers-5272391007-gh-jid-5272391007",
    "source": "greenhouse-esri",
    "sourceName": "Esri",
    "kind": "job",
    "title": "Sr. GIS Solution Engineer - Electric, Gas, Telecommunications, Rail",
    "org": "Esri",
-   "url": "https://www.esri.com/careers/5251985007?gh_jid=5251985007",
-   "location": "Denver, CO - Louisville · Redlands, CA",
+   "url": "https://www.esri.com/careers/5272391007?gh_jid=5272391007",
+   "location": "Redlands, CA · Denver, CO - Louisville",
    "region": "Americas",
    "countries": [
     "US"
    ],
    "remote": false,
    "summary": "",
-   "posted": "2026-09-29",
+   "posted": "2026-10-22",
    "deadline": null,
    "opens": null,
    "deadlineState": "unknown",
@@ -15929,7 +16013,7 @@
      "period": "year",
      "hkd": {
       "min": 773000,
-      "max": 1360000
+      "max": 1361000
      }
     }
    ],
@@ -15966,7 +16050,7 @@
      ]
     }
    },
-   "firstSeen": "2026-12-23"
+   "firstSeen": "2026-12-25"
   },
   {
    "id": "greenhouse-esri-careers-5308895007-gh-jid-5308895007",
@@ -16011,7 +16095,7 @@
      "period": "year",
      "hkd": {
       "min": 773000,
-      "max": 1360000
+      "max": 1361000
      }
     }
    ],
@@ -16094,7 +16178,7 @@
      "period": "year",
      "hkd": {
       "min": 773000,
-      "max": 1360000
+      "max": 1361000
      }
     }
    ],
@@ -16134,14 +16218,14 @@
    "firstSeen": "2026-12-23"
   },
   {
-   "id": "greenhouse-esri-careers-5319269007-gh-jid-5319269007",
+   "id": "greenhouse-esri-careers-5319261007-gh-jid-5319261007",
    "source": "greenhouse-esri",
    "sourceName": "Esri",
    "kind": "job",
    "title": "Sr. GIS Solution Engineer - Local Government (Northeast)",
    "org": "Esri",
-   "url": "https://www.esri.com/careers/5319269007?gh_jid=5319269007",
-   "location": "New York, New York, United States · Philadelphia, PA",
+   "url": "https://www.esri.com/careers/5319261007?gh_jid=5319261007",
+   "location": "Philadelphia, PA · New York, New York, United States",
    "region": "Americas",
    "countries": [
     "US"
@@ -16176,7 +16260,7 @@
      "period": "year",
      "hkd": {
       "min": 773000,
-      "max": 1360000
+      "max": 1361000
      }
     }
    ],
@@ -16213,7 +16297,7 @@
      ]
     }
    },
-   "firstSeen": "2026-12-23"
+   "firstSeen": "2026-12-25"
   },
   {
    "id": "greenhouse-esri-careers-5318785007-gh-jid-5318785007",
@@ -16259,7 +16343,7 @@
      "period": "year",
      "hkd": {
       "min": 773000,
-      "max": 1360000
+      "max": 1361000
      }
     }
    ],
@@ -16341,7 +16425,7 @@
      "period": "year",
      "hkd": {
       "min": 773000,
-      "max": 1360000
+      "max": 1361000
      }
     }
    ],
@@ -16419,7 +16503,7 @@
      "period": "year",
      "hkd": {
       "min": 1332000,
-      "max": 1959000
+      "max": 1960000
      }
     }
    ],
@@ -16502,8 +16586,8 @@
      "note": "25th / 50th / 75th percentile. In-house (commerce and industry), Senior Legal Counsel; excludes bonus.",
      "old": false,
      "hkd": {
-      "min": 887000,
-      "max": 1114000
+      "min": 889000,
+      "max": 1117000
      }
     }
    ],
@@ -16641,8 +16725,8 @@
      "currency": "GBP",
      "period": "year",
      "hkd": {
-      "min": 395000,
-      "max": 483000
+      "min": 396000,
+      "max": 484000
      }
     }
    ],
@@ -16731,7 +16815,7 @@
      "old": false,
      "hkd": {
       "min": 1254000,
-      "max": 1567000
+      "max": 1568000
      }
     }
    ],
@@ -17020,7 +17104,7 @@
      "period": "year",
      "hkd": {
       "min": 2116000,
-      "max": 2703000
+      "max": 2704000
      }
     }
    ],
@@ -17099,7 +17183,7 @@
      "period": "year",
      "hkd": {
       "min": 1920000,
-      "max": 2233000
+      "max": 2234000
      }
     }
    ],
@@ -17400,8 +17484,8 @@
      "note": "In-House Lawyer, Dublin, 5+ years.",
      "old": false,
      "hkd": {
-      "min": 954000,
-      "max": 1221000
+      "min": 956000,
+      "max": 1224000
      }
     }
    ],
@@ -17757,8 +17841,8 @@
      "currency": "USD",
      "period": "year",
      "hkd": {
-      "min": 1567000,
-      "max": 2194000
+      "min": 1568000,
+      "max": 2195000
      }
     }
    ],
@@ -17840,7 +17924,7 @@
      "period": "year",
      "hkd": {
       "min": 1881000,
-      "max": 2586000
+      "max": 2587000
      }
     }
    ],
@@ -17919,8 +18003,8 @@
      "currency": "USD",
      "period": "year",
      "hkd": {
-      "min": 1512000,
-      "max": 2280000
+      "min": 1513000,
+      "max": 2281000
      }
     }
    ],
@@ -18253,19 +18337,19 @@
    "firstSeen": "2026-10-02"
   },
   {
-   "id": "ashby-mapbox-mapbox-e49bbda4-489b-46a4-95b1-f90b78631690",
+   "id": "ashby-mapbox-mapbox-f5cafe40-af4e-41bd-82ec-4ff243399ad2",
    "source": "ashby-mapbox",
    "sourceName": "Mapbox",
    "kind": "job",
-   "title": "RAVE I, Map Quality & Insights",
+   "title": "RAVE I, HD Maps",
    "org": "Mapbox",
-   "url": "https://jobs.ashbyhq.com/Mapbox/e49bbda4-489b-46a4-95b1-f90b78631690",
+   "url": "https://jobs.ashbyhq.com/Mapbox/f5cafe40-af4e-41bd-82ec-4ff243399ad2",
    "location": "Mapbox Minsk",
    "region": "Global / other",
    "countries": [],
    "remote": true,
    "summary": "",
-   "posted": "2026-11-11",
+   "posted": "2026-12-01",
    "deadline": null,
    "opens": null,
    "deadlineState": "unknown",
@@ -18316,7 +18400,66 @@
      ]
     }
    },
-   "firstSeen": "2026-11-11"
+   "firstSeen": "2026-12-25"
+  },
+  {
+   "id": "opportunities-radar-mats-summer-research-fellowship-2027",
+   "source": "opportunities-radar",
+   "sourceName": "Opportunities Radar",
+   "kind": "fellowship",
+   "title": "MATS Summer Research Fellowship 2027 in USA & UK (Fully Funded)",
+   "org": "",
+   "url": "https://opportunitiesradar.com/mats-summer-research-fellowship-2027/",
+   "location": "",
+   "region": "Global / other",
+   "countries": [],
+   "remote": false,
+   "summary": "Applications are invited for the MATS Summer Research Fellowship 2027. Offered by MATS Research, this fully funded fellowship program is designed for talented researchers, students, and professionals interested in artificial intelligence, safety and security,…",
+   "posted": "2026-12-24",
+   "deadline": "2027-01-10",
+   "opens": null,
+   "deadlineState": "open",
+   "reopens": null,
+   "cost": "full",
+   "costNote": null,
+   "duration": "2w-3m",
+   "womenOnly": false,
+   "sponsorship": null,
+   "flags": [],
+   "topics": [
+    "ai-governance",
+    "tech"
+   ],
+   "pays": [],
+   "eligibility": {
+    "hksar": {
+     "v": "yes",
+     "why": "The listing says applicants of any nationality can apply. Confirm on the official page."
+    },
+    "bno": {
+     "v": "yes",
+     "why": "The listing says applicants of any nationality can apply. Confirm on the official page."
+    }
+   },
+   "selectsBy": null,
+   "polar": false,
+   "exp": null,
+   "geotech": false,
+   "fromHome": false,
+   "sourceUrl": null,
+   "checked": null,
+   "scores": {
+    "A": {
+     "score": 57,
+     "why": [
+      "AI governance",
+      "Technology",
+      "Fully funded",
+      "Open to HKSAR passport holders"
+     ]
+    }
+   },
+   "firstSeen": "2026-12-25"
   },
   {
    "id": "greenhouse-cloudflare-cloudflare-jobs-8498826-gh-jid-8498826",
@@ -18382,6 +18525,70 @@
     }
    },
    "firstSeen": "2026-12-23"
+  },
+  {
+   "id": "greenhouse-cloudflare-cloudflare-jobs-8510984-gh-jid-8510984",
+   "source": "greenhouse-cloudflare",
+   "sourceName": "Cloudflare",
+   "kind": "job",
+   "title": "Senior Public Policy Manager, North Asia",
+   "org": "Cloudflare",
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8510984?gh_jid=8510984",
+   "location": "Hybrid",
+   "region": "Global / other",
+   "countries": [],
+   "remote": true,
+   "summary": "",
+   "posted": "2026-12-23",
+   "deadline": null,
+   "opens": null,
+   "deadlineState": "unknown",
+   "reopens": null,
+   "cost": "na",
+   "costNote": null,
+   "duration": "permanent",
+   "womenOnly": false,
+   "sponsorship": "no",
+   "flags": [],
+   "topics": [
+    "law",
+    "tech"
+   ],
+   "pays": [],
+   "eligibility": {
+    "hksar": {
+     "v": "check",
+     "why": "The advert says it will not sponsor a visa, so you would need your own right to work."
+    },
+    "bno": {
+     "v": "check",
+     "why": "BN(O) status gives no extra work rights outside the UK."
+    }
+   },
+   "selectsBy": null,
+   "polar": false,
+   "exp": {
+    "fit": "fit",
+    "min": 3,
+    "label": "Asks for 3 to 8 years"
+   },
+   "geotech": false,
+   "fromHome": false,
+   "sourceUrl": null,
+   "checked": null,
+   "scores": {
+    "A": {
+     "score": 57,
+     "why": [
+      "Related role",
+      "Well-known brand",
+      "Remote or hybrid",
+      "Says no visa sponsorship",
+      "Suits 4 to 5 years of experience"
+     ]
+    }
+   },
+   "firstSeen": "2026-12-25"
   },
   {
    "id": "lever-minesense-minesense-5e93982c-291a-4ea7-9387-ea1834fc2498",
@@ -18615,7 +18822,7 @@
      "currency": "USD",
      "period": "year",
      "hkd": {
-      "min": 979000,
+      "min": 980000,
       "max": 1113000
      }
     }
@@ -18773,7 +18980,7 @@
      "currency": "USD",
      "period": "year",
      "hkd": {
-      "min": 1512000,
+      "min": 1513000,
       "max": 1826000
      }
     }
@@ -18872,6 +19079,89 @@
     }
    },
    "firstSeen": "2026-12-23"
+  },
+  {
+   "id": "remoteok-rust-safety-legal-operations-specialist-us-remote-hugging-face-1139467",
+   "source": "remoteok",
+   "sourceName": "Remote OK",
+   "kind": "job",
+   "title": "Trust & Safety Legal Operations Specialist - US Remote",
+   "org": "Hugging Face",
+   "url": "https://remoteOK.com/remote-jobs/remote-trust-safety-legal-operations-specialist-us-remote-hugging-face-1139467",
+   "location": "US Only",
+   "region": "Americas",
+   "countries": [
+    "US"
+   ],
+   "remote": true,
+   "summary": "",
+   "posted": "2026-12-23",
+   "deadline": null,
+   "opens": null,
+   "deadlineState": "unknown",
+   "reopens": null,
+   "cost": "na",
+   "costNote": null,
+   "duration": "permanent",
+   "womenOnly": false,
+   "sponsorship": "unknown",
+   "flags": [],
+   "topics": [
+    "law",
+    "tech"
+   ],
+   "pays": [
+    {
+     "tier": "field",
+     "min": 102990,
+     "mid": 159670,
+     "max": 221370,
+     "currency": "USD",
+     "period": "year",
+     "basis": "base",
+     "country": "US",
+     "source": "US BLS Occupational Employment and Wage Statistics, May 2025",
+     "sourceUrl": "https://www.bls.gov/oes/current/oes231011.htm",
+     "sourceDate": "2025-05",
+     "note": "25th / 50th / 75th percentile. All lawyers (SOC 23-1011), law firms and in-house. 10th-90th: 78,360-351,600. Retrieved via BLS API.",
+     "old": true,
+     "hkd": {
+      "min": 807000,
+      "max": 1735000
+     }
+    }
+   ],
+   "eligibility": {
+    "hksar": {
+     "v": "check",
+     "why": "The advert does not settle whether it sponsors a visa."
+    },
+    "bno": {
+     "v": "check",
+     "why": "BN(O) status gives no extra work rights outside the UK."
+    }
+   },
+   "selectsBy": null,
+   "polar": false,
+   "exp": {
+    "fit": "unknown",
+    "min": null,
+    "label": "Years of experience not stated"
+   },
+   "geotech": false,
+   "fromHome": false,
+   "sourceUrl": null,
+   "checked": null,
+   "scores": {
+    "A": {
+     "score": 56,
+     "why": [
+      "Role matches",
+      "Remote or hybrid"
+     ]
+    }
+   },
+   "firstSeen": "2026-12-25"
   },
   {
    "id": "afcd-trail-volunteer-scheme",
@@ -19120,8 +19410,8 @@
      "currency": "USD",
      "period": "year",
      "hkd": {
-      "min": 2625000,
-      "max": 3134000
+      "min": 2626000,
+      "max": 3135000
      }
     }
    ],
@@ -19199,8 +19489,8 @@
      "currency": "USD",
      "period": "year",
      "hkd": {
-      "min": 2625000,
-      "max": 3134000
+      "min": 2626000,
+      "max": 3135000
      }
     }
    ],
@@ -19279,8 +19569,8 @@
      "currency": "USD",
      "period": "year",
      "hkd": {
-      "min": 2076000,
-      "max": 2625000
+      "min": 2077000,
+      "max": 2626000
      }
     }
    ],
@@ -19360,8 +19650,8 @@
      "currency": "USD",
      "period": "year",
      "hkd": {
-      "min": 2625000,
-      "max": 3134000
+      "min": 2626000,
+      "max": 3135000
      }
     }
    ],
@@ -19440,8 +19730,8 @@
      "currency": "USD",
      "period": "year",
      "hkd": {
-      "min": 2076000,
-      "max": 2625000
+      "min": 2077000,
+      "max": 2626000
      }
     }
    ],
@@ -19520,7 +19810,7 @@
      "period": "year",
      "hkd": {
       "min": 1622000,
-      "max": 2625000
+      "max": 2626000
      }
     }
    ],
@@ -19677,8 +19967,8 @@
      "currency": "EUR",
      "period": "year",
      "hkd": {
-      "min": 457000,
-      "max": 571000
+      "min": 458000,
+      "max": 573000
      },
      "note": "Range shown is for Haarlem, Netherlands; other locations differ."
     }
@@ -19716,17 +20006,17 @@
    "firstSeen": "2026-12-24"
   },
   {
-   "id": "greenhouse-planetlabs-planetlabs-jobs-8429119",
+   "id": "greenhouse-planetlabs-planetlabs-jobs-8414721",
    "source": "greenhouse-planetlabs",
    "sourceName": "Planet Labs",
    "kind": "job",
    "title": "Senior Product Manager, Civil Government Solutions",
    "org": "Planet Labs",
-   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8429119",
-   "location": "Graz, Austria · Haarlem, Netherlands · Ljubljana, Slovenia · Berlin, Germany",
+   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8414721",
+   "location": "Berlin, Germany · Ljubljana, Slovenia · Graz, Austria · Haarlem, Netherlands",
    "region": "Europe",
    "countries": [
-    "AT"
+    "DE"
    ],
    "remote": false,
    "summary": "",
@@ -19752,15 +20042,15 @@
    "pays": [
     {
      "tier": "stated",
-     "min": 58714,
-     "max": 73371,
+     "min": 77000,
+     "max": 96300,
      "currency": "EUR",
      "period": "year",
      "hkd": {
-      "min": 491000,
-      "max": 614000
+      "min": 646000,
+      "max": 808000
      },
-     "note": "Range shown is for Graz, Austria; other locations differ."
+     "note": "Range shown is for Berlin, Germany; other locations differ."
     }
    ],
    "eligibility": {
@@ -19794,7 +20084,7 @@
      ]
     }
    },
-   "firstSeen": "2026-12-24"
+   "firstSeen": "2026-12-25"
   },
   {
    "id": "greenhouse-planetlabs-planetlabs-jobs-8300950",
@@ -19837,7 +20127,7 @@
      "period": "year",
      "hkd": {
       "min": 1274000,
-      "max": 1592000
+      "max": 1593000
      }
     }
    ],
@@ -20072,8 +20362,8 @@
      "currency": "USD",
      "period": "year",
      "hkd": {
-      "min": 979000,
-      "max": 1841000
+      "min": 980000,
+      "max": 1842000
      }
     }
    ],
@@ -20151,7 +20441,7 @@
      "period": "year",
      "hkd": {
       "min": 1439000,
-      "max": 1598000
+      "max": 1599000
      }
     }
    ],
@@ -20566,8 +20856,8 @@
      "currency": "USD",
      "period": "year",
      "hkd": {
-      "min": 2586000,
-      "max": 2868000
+      "min": 2587000,
+      "max": 2869000
      }
     }
    ],
@@ -20732,7 +21022,7 @@
      "period": "year",
      "hkd": {
       "min": 1967000,
-      "max": 2429000
+      "max": 2430000
      }
     }
    ],
@@ -20900,7 +21190,7 @@
      "old": false,
      "hkd": {
       "min": 253000,
-      "max": 404000
+      "max": 406000
      }
     }
    ],
@@ -21306,8 +21596,8 @@
      "currency": "USD",
      "period": "year",
      "hkd": {
-      "min": 2586000,
-      "max": 2868000
+      "min": 2587000,
+      "max": 2869000
      }
     }
    ],
@@ -21387,7 +21677,7 @@
      "period": "year",
      "hkd": {
       "min": 1244000,
-      "max": 2561000
+      "max": 2562000
      }
     }
    ],
@@ -21463,8 +21753,8 @@
      "currency": "USD",
      "period": "year",
      "hkd": {
-      "min": 1763000,
-      "max": 2074000
+      "min": 1764000,
+      "max": 2075000
      }
     }
    ],
@@ -21543,7 +21833,7 @@
      "period": "year",
      "hkd": {
       "min": 1450000,
-      "max": 1959000
+      "max": 1960000
      }
     }
    ],
@@ -21889,8 +22179,8 @@
      "currency": "GBP",
      "period": "year",
      "hkd": {
-      "min": 1034000,
-      "max": 2024000
+      "min": 1037000,
+      "max": 2029000
      }
     }
    ],
@@ -22150,7 +22440,7 @@
      "period": "year",
      "hkd": {
       "min": 773000,
-      "max": 1360000
+      "max": 1361000
      }
     }
    ],
@@ -22188,64 +22478,6 @@
     }
    },
    "firstSeen": "2026-12-23"
-  },
-  {
-   "id": "scholarships-corner-mats-summer-program",
-   "source": "scholarships-corner",
-   "sourceName": "Scholarships Corner",
-   "kind": "fellowship",
-   "title": "MATS Summer Research Fellowship 2027 in the USA and UK | Fully Funded",
-   "org": "",
-   "url": "https://scholarshipscorner.website/mats-summer-program/",
-   "location": "",
-   "region": "Global / other",
-   "countries": [],
-   "remote": false,
-   "summary": "Applications are now open for the MATS Summer Program 2027 in the USA and UK. The fully funded summer program will bring together 220 researchers worldwide to tackle the catastrophic risk from AI. It will take place from June 1st to August 20th, 2027, in…",
-   "posted": "2026-12-23",
-   "deadline": "2027-01-10",
-   "opens": null,
-   "deadlineState": "open",
-   "reopens": null,
-   "cost": "full",
-   "costNote": null,
-   "duration": "unknown",
-   "womenOnly": false,
-   "sponsorship": null,
-   "flags": [],
-   "topics": [
-    "ai-governance",
-    "tech"
-   ],
-   "pays": [],
-   "eligibility": {
-    "hksar": {
-     "v": "check",
-     "why": "The listing does not settle this. Check the official page."
-    },
-    "bno": {
-     "v": "check",
-     "why": "The listing does not settle this. Check the official page."
-    }
-   },
-   "selectsBy": null,
-   "polar": false,
-   "exp": null,
-   "geotech": false,
-   "fromHome": false,
-   "sourceUrl": null,
-   "checked": null,
-   "scores": {
-    "A": {
-     "score": 49,
-     "why": [
-      "AI governance",
-      "Technology",
-      "Fully funded"
-     ]
-    }
-   },
-   "firstSeen": "2026-12-24"
   },
   {
    "id": "scholarships-corner-ohchr-minorities-fellowship-program",
@@ -22353,8 +22585,8 @@
      "note": "25th / 50th / 75th percentile. In-house (commerce and industry), Senior Legal Counsel; excludes bonus.",
      "old": false,
      "hkd": {
-      "min": 887000,
-      "max": 1114000
+      "min": 889000,
+      "max": 1117000
      }
     }
    ],
@@ -22627,7 +22859,7 @@
      "period": "year",
      "hkd": {
       "min": 1285000,
-      "max": 1457000
+      "max": 1458000
      }
     }
    ],
@@ -22703,8 +22935,8 @@
      "currency": "USD",
      "period": "year",
      "hkd": {
-      "min": 1121000,
-      "max": 1682000
+      "min": 1122000,
+      "max": 1683000
      }
     }
    ],
@@ -22855,83 +23087,6 @@
    "firstSeen": "2026-12-17"
   },
   {
-   "id": "remoteok-te-senior-counsel-ii-development-legal-business-partner-gilead-1139315",
-   "source": "remoteok",
-   "sourceName": "Remote OK",
-   "kind": "job",
-   "title": "Senior Counsel II â Development Legal Business Partner",
-   "org": "Gilead",
-   "url": "https://remoteOK.com/remote-jobs/remote-senior-counsel-ii-development-legal-business-partner-gilead-1139315",
-   "location": "US Only",
-   "region": "Americas",
-   "countries": [
-    "US"
-   ],
-   "remote": true,
-   "summary": "",
-   "posted": "2026-12-20",
-   "deadline": null,
-   "opens": null,
-   "deadlineState": "unknown",
-   "reopens": null,
-   "cost": "na",
-   "costNote": null,
-   "duration": "permanent",
-   "womenOnly": false,
-   "sponsorship": "unknown",
-   "flags": [],
-   "topics": [
-    "law",
-    "leadership",
-    "nature"
-   ],
-   "pays": [
-    {
-     "tier": "stated",
-     "min": 221000,
-     "max": 286000,
-     "currency": "USD",
-     "period": "year",
-     "hkd": {
-      "min": 1732000,
-      "max": 2241000
-     }
-    }
-   ],
-   "eligibility": {
-    "hksar": {
-     "v": "check",
-     "why": "The advert does not settle whether it sponsors a visa."
-    },
-    "bno": {
-     "v": "check",
-     "why": "BN(O) status gives no extra work rights outside the UK."
-    }
-   },
-   "selectsBy": null,
-   "polar": false,
-   "exp": {
-    "fit": "stretch",
-    "min": 6,
-    "label": "Asks for 6+ years"
-   },
-   "geotech": false,
-   "fromHome": false,
-   "sourceUrl": null,
-   "checked": null,
-   "scores": {
-    "A": {
-     "score": 48,
-     "why": [
-      "Role matches",
-      "Remote or hybrid",
-      "A stretch: aimed slightly above 4 to 5 years"
-     ]
-    }
-   },
-   "firstSeen": "2026-12-20"
-  },
-  {
    "id": "egu-on-on-detecting-early-signs-of-fault-slip-from-laboratory-to-field-sca",
    "source": "egu",
    "sourceName": "EGU jobs",
@@ -22991,68 +23146,6 @@
     }
    },
    "firstSeen": "2026-12-22"
-  },
-  {
-   "id": "remoteok-mc-product-lead-regulatory-consultant-in-argentina-syneos-health-11393",
-   "source": "remoteok",
-   "sourceName": "Remote OK",
-   "kind": "job",
-   "title": "CMC Product Lead (Regulatory Consultant in Argentina)",
-   "org": "Syneos Health",
-   "url": "https://remoteOK.com/remote-jobs/remote-cmc-product-lead-regulatory-consultant-in-argentina-syneos-health-1139339",
-   "location": "Latin America",
-   "region": "Global / other",
-   "countries": [],
-   "remote": true,
-   "summary": "",
-   "posted": "2026-12-20",
-   "deadline": null,
-   "opens": null,
-   "deadlineState": "unknown",
-   "reopens": null,
-   "cost": "na",
-   "costNote": null,
-   "duration": "permanent",
-   "womenOnly": false,
-   "sponsorship": "unknown",
-   "flags": [],
-   "topics": [
-    "nature"
-   ],
-   "pays": [],
-   "eligibility": {
-    "hksar": {
-     "v": "check",
-     "why": "The advert does not settle whether it sponsors a visa."
-    },
-    "bno": {
-     "v": "check",
-     "why": "BN(O) status gives no extra work rights outside the UK."
-    }
-   },
-   "selectsBy": null,
-   "polar": false,
-   "exp": {
-    "fit": "stretch",
-    "min": null,
-    "label": "Senior title, years not stated"
-   },
-   "geotech": false,
-   "fromHome": false,
-   "sourceUrl": null,
-   "checked": null,
-   "scores": {
-    "A": {
-     "score": 48,
-     "why": [
-      "Related role",
-      "Remote or hybrid",
-      "Contract / consulting",
-      "A stretch: aimed slightly above 4 to 5 years"
-     ]
-    }
-   },
-   "firstSeen": "2026-12-20"
   },
   {
    "id": "ccamlr-international-internship",
@@ -23302,7 +23395,7 @@
      "period": "year",
      "hkd": {
       "min": 1387000,
-      "max": 1708000
+      "max": 1709000
      }
     }
    ],
@@ -23466,8 +23559,8 @@
      "currency": "USD",
      "period": "year",
      "hkd": {
-      "min": 2625000,
-      "max": 3134000
+      "min": 2626000,
+      "max": 3135000
      }
     }
    ],
@@ -23545,8 +23638,8 @@
      "currency": "USD",
      "period": "year",
      "hkd": {
-      "min": 2076000,
-      "max": 2625000
+      "min": 2077000,
+      "max": 2626000
      }
     }
    ],
@@ -23624,8 +23717,8 @@
      "currency": "USD",
      "period": "year",
      "hkd": {
-      "min": 1763000,
-      "max": 2233000
+      "min": 1764000,
+      "max": 2234000
      }
     }
    ],
@@ -23704,8 +23797,8 @@
      "currency": "USD",
      "period": "year",
      "hkd": {
-      "min": 2076000,
-      "max": 3134000
+      "min": 2077000,
+      "max": 3135000
      }
     }
    ],
@@ -23784,8 +23877,8 @@
      "currency": "USD",
      "period": "year",
      "hkd": {
-      "min": 2076000,
-      "max": 3134000
+      "min": 2077000,
+      "max": 3135000
      }
     }
    ],
@@ -23864,8 +23957,8 @@
      "currency": "USD",
      "period": "year",
      "hkd": {
-      "min": 1073000,
-      "max": 1324000
+      "min": 1074000,
+      "max": 1325000
      }
     }
    ],
@@ -23949,8 +24042,8 @@
      "note": "25th / 50th / 75th percentile. In-house legal counsel, basic wage. Gross wage: 7,083 / 13,000 / 20,000.",
      "old": true,
      "hkd": {
-      "min": 506000,
-      "max": 1428000
+      "min": 507000,
+      "max": 1430000
      }
     }
    ],
@@ -24036,8 +24129,8 @@
      "note": "25th / 50th / 75th percentile. In-house legal counsel, basic wage. Gross wage: 7,083 / 13,000 / 20,000.",
      "old": true,
      "hkd": {
-      "min": 506000,
-      "max": 1428000
+      "min": 507000,
+      "max": 1430000
      }
     }
    ],
@@ -24178,8 +24271,8 @@
      "period": "year",
      "note": "The advert lists several ranges, usually by location.",
      "hkd": {
-      "min": 611000,
-      "max": 848000
+      "min": 612000,
+      "max": 850000
      }
     }
    ],
@@ -24258,8 +24351,8 @@
      "currency": "EUR",
      "period": "year",
      "hkd": {
-      "min": 644000,
-      "max": 806000
+      "min": 646000,
+      "max": 808000
      }
     }
    ],
@@ -24345,8 +24438,8 @@
      "note": "25th / 50th / 75th percentile. In-house legal counsel, basic wage. Gross wage: 7,083 / 13,000 / 20,000.",
      "old": true,
      "hkd": {
-      "min": 506000,
-      "max": 1428000
+      "min": 507000,
+      "max": 1430000
      }
     }
    ],
@@ -24384,21 +24477,21 @@
    "firstSeen": "2026-12-21"
   },
   {
-   "id": "greenhouse-datadog-detail-7905276-gh-jid-7905276",
+   "id": "greenhouse-datadog-detail-8398016-gh-jid-8398016",
    "source": "greenhouse-datadog",
    "sourceName": "Datadog",
    "kind": "job",
    "title": "Senior Commercial Counsel",
    "org": "Datadog",
-   "url": "https://careers.datadoghq.com/detail/7905276/?gh_jid=7905276",
-   "location": "Singapore, Singapore · Melbourne, Australia",
-   "region": "Asia",
+   "url": "https://careers.datadoghq.com/detail/8398016/?gh_jid=8398016",
+   "location": "Melbourne, Australia · Singapore, Singapore",
+   "region": "Oceania",
    "countries": [
-    "SG"
+    "AU"
    ],
    "remote": false,
    "summary": "",
-   "posted": "2026-05-12",
+   "posted": "2026-11-19",
    "deadline": null,
    "opens": null,
    "deadlineState": "unknown",
@@ -24419,21 +24512,21 @@
    "pays": [
     {
      "tier": "field",
-     "min": 7000,
-     "mid": 12423,
-     "max": 19758,
-     "currency": "SGD",
-     "period": "month",
+     "min": 170000,
+     "mid": 197500,
+     "max": 225000,
+     "currency": "AUD",
+     "period": "year",
      "basis": "base",
-     "country": "SG",
-     "source": "Singapore Ministry of Manpower Occupational Wages, June 2025",
-     "sourceUrl": "https://stats.mom.gov.sg/Pages/Occupational-Wages-Tables2025.aspx",
-     "sourceDate": "2025-06",
-     "note": "25th / 50th / 75th percentile. In-house legal counsel, basic wage. Gross wage: 7,083 / 13,000 / 20,000.",
-     "old": true,
+     "country": "AU",
+     "source": "Robert Walters Australia and New Zealand Salary Guide 2026",
+     "sourceUrl": "https://www.robertwalters.com.au/content/dam/robert-walters-redesign/country/australia/files/salary-survey/salary-guide-2026.pdf",
+     "sourceDate": "2026",
+     "note": "Low / average / high. In-house counsel, 8 years PQE, New South Wales (p.153). Excludes superannuation and bonus.",
+     "old": false,
      "hkd": {
-      "min": 506000,
-      "max": 1428000
+      "min": 868000,
+      "max": 1149000
      }
     }
    ],
@@ -24468,7 +24561,7 @@
      ]
     }
    },
-   "firstSeen": "2026-12-24"
+   "firstSeen": "2026-12-25"
   },
   {
    "id": "spi-polar-access-fund",
@@ -24660,8 +24753,8 @@
      "note": "In-House Lawyer, Dublin, 3-5 years.",
      "old": false,
      "hkd": {
-      "min": 736000,
-      "max": 954000
+      "min": 738000,
+      "max": 956000
      }
     }
    ],
@@ -24799,8 +24892,8 @@
      "currency": "USD",
      "period": "year",
      "hkd": {
-      "min": 1175000,
-      "max": 1371000
+      "min": 1176000,
+      "max": 1372000
      }
     }
    ],
@@ -24884,8 +24977,8 @@
      "note": "25th / 50th / 75th percentile. Geologist, gross, 40-hour week. Much lower than the official median (see the Entgeltatlas entry).",
      "old": false,
      "hkd": {
-      "min": 327000,
-      "max": 419000
+      "min": 328000,
+      "max": 420000
      }
     },
     {
@@ -24903,8 +24996,8 @@
      "note": "Median only, full-time, geoscience occupations group. Official figure quoted by a secondary site.",
      "old": false,
      "hkd": {
-      "min": 554000,
-      "max": 554000
+      "min": 556000,
+      "max": 556000
      }
     }
    ],
@@ -24987,8 +25080,8 @@
      "note": "25th / 50th / 75th percentile. In-house (commerce and industry), Senior Legal Counsel; excludes bonus.",
      "old": false,
      "hkd": {
-      "min": 887000,
-      "max": 1114000
+      "min": 889000,
+      "max": 1117000
      }
     }
    ],
@@ -25190,8 +25283,8 @@
      "currency": "USD",
      "period": "year",
      "hkd": {
-      "min": 2625000,
-      "max": 3134000
+      "min": 2626000,
+      "max": 3135000
      }
     }
    ],
@@ -25270,8 +25363,8 @@
      "currency": "USD",
      "period": "year",
      "hkd": {
-      "min": 2586000,
-      "max": 2868000
+      "min": 2587000,
+      "max": 2869000
      }
     }
    ],
@@ -25351,8 +25444,8 @@
      "currency": "USD",
      "period": "year",
      "hkd": {
-      "min": 2194000,
-      "max": 2664000
+      "min": 2195000,
+      "max": 2665000
      }
     }
    ],
@@ -25431,7 +25524,7 @@
      "period": "year",
      "note": "The advert lists several ranges, usually by location.",
      "hkd": {
-      "min": 1722000,
+      "min": 1723000,
       "max": 2632000
      }
     }
@@ -25511,8 +25604,8 @@
      "currency": "USD",
      "period": "year",
      "hkd": {
-      "min": 2084000,
-      "max": 2918000
+      "min": 2085000,
+      "max": 2919000
      }
     }
    ],
@@ -25591,8 +25684,8 @@
      "currency": "USD",
      "period": "year",
      "hkd": {
-      "min": 1678000,
-      "max": 2468000
+      "min": 1679000,
+      "max": 2469000
      }
     }
    ],
@@ -25672,8 +25765,8 @@
      "currency": "USD",
      "period": "year",
      "hkd": {
-      "min": 1678000,
-      "max": 2468000
+      "min": 1679000,
+      "max": 2469000
      }
     }
    ],
@@ -25759,8 +25852,8 @@
      "note": "25th / 50th / 75th percentile. In-house lawyer (Syndikus), gross, 40-hour week.",
      "old": false,
      "hkd": {
-      "min": 662000,
-      "max": 868000
+      "min": 663000,
+      "max": 870000
      }
     }
    ],
@@ -25961,8 +26054,8 @@
      "note": "25th / 50th / 75th percentile. In-house legal counsel, basic wage. Gross wage: 7,083 / 13,000 / 20,000.",
      "old": true,
      "hkd": {
-      "min": 506000,
-      "max": 1428000
+      "min": 507000,
+      "max": 1430000
      }
     }
    ],
@@ -26045,8 +26138,8 @@
      "note": "25th / 50th / 75th percentile. In-house legal counsel, basic wage. Gross wage: 7,083 / 13,000 / 20,000.",
      "old": true,
      "hkd": {
-      "min": 506000,
-      "max": 1428000
+      "min": 507000,
+      "max": 1430000
      }
     }
    ],
@@ -26192,8 +26285,8 @@
      "note": "25th / 50th / 75th percentile. In-house (commerce and industry), Senior Legal Counsel; excludes bonus.",
      "old": false,
      "hkd": {
-      "min": 887000,
-      "max": 1114000
+      "min": 889000,
+      "max": 1117000
      }
     }
    ],
@@ -26272,7 +26365,7 @@
      "currency": "USD",
      "period": "year",
      "hkd": {
-      "min": 932000,
+      "min": 933000,
       "max": 1560000
      }
     }
@@ -26352,7 +26445,7 @@
      "currency": "USD",
      "period": "year",
      "hkd": {
-      "min": 932000,
+      "min": 933000,
       "max": 1560000
      }
     }
@@ -26432,7 +26525,7 @@
      "currency": "USD",
      "period": "year",
      "hkd": {
-      "min": 932000,
+      "min": 933000,
       "max": 1560000
      }
     }
@@ -26512,7 +26605,7 @@
      "currency": "USD",
      "period": "year",
      "hkd": {
-      "min": 932000,
+      "min": 933000,
       "max": 1560000
      }
     }
@@ -26593,7 +26686,7 @@
      "currency": "USD",
      "period": "year",
      "hkd": {
-      "min": 932000,
+      "min": 933000,
       "max": 1560000
      }
     }
@@ -26673,7 +26766,7 @@
      "currency": "USD",
      "period": "year",
      "hkd": {
-      "min": 932000,
+      "min": 933000,
       "max": 1560000
      }
     }
@@ -26753,7 +26846,7 @@
      "currency": "USD",
      "period": "year",
      "hkd": {
-      "min": 932000,
+      "min": 933000,
       "max": 1560000
      }
     }
@@ -26791,92 +26884,6 @@
     }
    },
    "firstSeen": "2026-12-23"
-  },
-  {
-   "id": "ashby-openai-openai-722836d1-b1f6-429d-b11f-94138c9aba83",
-   "source": "ashby-openai",
-   "sourceName": "OpenAI",
-   "kind": "job",
-   "title": "Senior Counsel, Australia & New Zealand",
-   "org": "OpenAI",
-   "url": "https://jobs.ashbyhq.com/openai/722836d1-b1f6-429d-b11f-94138c9aba83",
-   "location": "Sydney, Australia",
-   "region": "Oceania",
-   "countries": [
-    "AU"
-   ],
-   "remote": false,
-   "summary": "",
-   "posted": "2026-12-11",
-   "deadline": null,
-   "opens": null,
-   "deadlineState": "unknown",
-   "reopens": null,
-   "cost": "na",
-   "costNote": null,
-   "duration": "permanent",
-   "womenOnly": false,
-   "sponsorship": "unknown",
-   "flags": [],
-   "topics": [
-    "ai-governance",
-    "law",
-    "tech"
-   ],
-   "pays": [
-    {
-     "tier": "field",
-     "min": 170000,
-     "mid": 197500,
-     "max": 225000,
-     "currency": "AUD",
-     "period": "year",
-     "basis": "base",
-     "country": "AU",
-     "source": "Robert Walters Australia and New Zealand Salary Guide 2026",
-     "sourceUrl": "https://www.robertwalters.com.au/content/dam/robert-walters-redesign/country/australia/files/salary-survey/salary-guide-2026.pdf",
-     "sourceDate": "2026",
-     "note": "Low / average / high. In-house counsel, 8 years PQE, New South Wales (p.153). Excludes superannuation and bonus.",
-     "old": false,
-     "hkd": {
-      "min": 866000,
-      "max": 1146000
-     }
-    }
-   ],
-   "eligibility": {
-    "hksar": {
-     "v": "check",
-     "why": "The advert does not settle whether it sponsors a visa."
-    },
-    "bno": {
-     "v": "check",
-     "why": "BN(O) status gives no extra work rights outside the UK."
-    }
-   },
-   "selectsBy": null,
-   "polar": false,
-   "exp": {
-    "fit": "senior",
-    "min": 8,
-    "label": "Asks for 8+ years"
-   },
-   "geotech": false,
-   "fromHome": false,
-   "sourceUrl": null,
-   "checked": null,
-   "scores": {
-    "A": {
-     "score": 39,
-     "why": [
-      "Role matches",
-      "Well-known brand",
-      "Common-law location",
-      "Aimed at more senior candidates"
-     ]
-    }
-   },
-   "firstSeen": "2026-12-24"
   },
   {
    "id": "egu-on-on-the-thermal-physiology-of-fossil-reptiles-with-clumped-isotope-t",
@@ -27315,8 +27322,8 @@
      "currency": "USD",
      "period": "year",
      "hkd": {
-      "min": 1896000,
-      "max": 2727000
+      "min": 1897000,
+      "max": 2728000
      }
     }
    ],
@@ -27538,7 +27545,7 @@
      "currency": "USD",
      "period": "year",
      "hkd": {
-      "min": 2335000,
+      "min": 2336000,
       "max": 2884000
      }
     }
@@ -27744,7 +27751,7 @@
      "currency": "USD",
      "period": "year",
      "hkd": {
-      "min": 932000,
+      "min": 933000,
       "max": 1560000
      }
     }
@@ -27827,7 +27834,7 @@
      "currency": "USD",
      "period": "year",
      "hkd": {
-      "min": 932000,
+      "min": 933000,
       "max": 1560000
      }
     }
@@ -28286,7 +28293,7 @@
      "period": "year",
      "hkd": {
       "min": 1332000,
-      "max": 1567000
+      "max": 1568000
      }
     }
    ],
@@ -28504,7 +28511,7 @@
      "currency": "USD",
      "period": "year",
      "hkd": {
-      "min": 923000,
+      "min": 924000,
       "max": 1578000
      }
     }
@@ -28587,7 +28594,7 @@
      "currency": "USD",
      "period": "year",
      "hkd": {
-      "min": 923000,
+      "min": 924000,
       "max": 1578000
      }
     }
@@ -28670,7 +28677,7 @@
      "currency": "USD",
      "period": "year",
      "hkd": {
-      "min": 923000,
+      "min": 924000,
       "max": 1578000
      }
     }
