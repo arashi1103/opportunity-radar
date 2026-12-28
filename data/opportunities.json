@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-27T00:52:27.100Z",
- "fxDate": "2026-12-27",
+ "updated": "2026-12-28T01:09:14.785Z",
+ "fxDate": "2026-12-28",
  "health": [
   {
    "id": "80000-hours",
@@ -9,7 +9,7 @@
    "ok": true,
    "read": 1,
    "kept": 0,
-   "lastOk": "2026-12-27T00:52:27.100Z"
+   "lastOk": "2026-12-28T01:09:14.785Z"
   },
   {
    "id": "greenhouse-airbnb",
@@ -18,7 +18,7 @@
    "ok": true,
    "read": 7,
    "kept": 7,
-   "lastOk": "2026-12-27T00:52:27.100Z"
+   "lastOk": "2026-12-28T01:09:14.785Z"
   },
   {
    "id": "ashby-airwallex",
@@ -27,7 +27,7 @@
    "ok": true,
    "read": 28,
    "kept": 28,
-   "lastOk": "2026-12-27T00:52:27.100Z"
+   "lastOk": "2026-12-28T01:09:14.785Z"
   },
   {
    "id": "greenhouse-albedo",
@@ -36,7 +36,7 @@
    "ok": true,
    "read": 0,
    "kept": 0,
-   "lastOk": "2026-12-27T00:52:27.100Z"
+   "lastOk": "2026-12-28T01:09:14.785Z"
   },
   {
    "id": "greenhouse-thealleninstitute",
@@ -45,7 +45,7 @@
    "ok": true,
    "read": 0,
    "kept": 0,
-   "lastOk": "2026-12-27T00:52:27.100Z"
+   "lastOk": "2026-12-28T01:09:14.785Z"
   },
   {
    "id": "greenhouse-anthropic",
@@ -54,7 +54,7 @@
    "ok": true,
    "read": 36,
    "kept": 35,
-   "lastOk": "2026-12-27T00:52:27.100Z"
+   "lastOk": "2026-12-28T01:09:14.785Z"
   },
   {
    "id": "ashby-applied",
@@ -63,7 +63,7 @@
    "ok": true,
    "read": 4,
    "kept": 2,
-   "lastOk": "2026-12-27T00:52:27.100Z"
+   "lastOk": "2026-12-28T01:09:14.785Z"
   },
   {
    "id": "greenhouse-asana",
@@ -72,7 +72,7 @@
    "ok": true,
    "read": 3,
    "kept": 3,
-   "lastOk": "2026-12-27T00:52:27.100Z"
+   "lastOk": "2026-12-28T01:09:14.785Z"
   },
   {
    "id": "ashby-bedrockocean",
@@ -81,7 +81,7 @@
    "ok": true,
    "read": 0,
    "kept": 0,
-   "lastOk": "2026-12-27T00:52:27.100Z"
+   "lastOk": "2026-12-28T01:09:14.785Z"
   },
   {
    "id": "greenhouse-blacksky",
@@ -90,7 +90,7 @@
    "ok": true,
    "read": 2,
    "kept": 0,
-   "lastOk": "2026-12-27T00:52:27.100Z"
+   "lastOk": "2026-12-28T01:09:14.785Z"
   },
   {
    "id": "greenhouse-capellaspace",
@@ -99,7 +99,7 @@
    "ok": true,
    "read": 2,
    "kept": 0,
-   "lastOk": "2026-12-27T00:52:27.100Z"
+   "lastOk": "2026-12-28T01:09:14.785Z"
   },
   {
    "id": "greenhouse-cloudflare",
@@ -108,7 +108,7 @@
    "ok": true,
    "read": 4,
    "kept": 4,
-   "lastOk": "2026-12-27T00:52:27.100Z"
+   "lastOk": "2026-12-28T01:09:14.785Z"
   },
   {
    "id": "ashby-cohere",
@@ -117,7 +117,7 @@
    "ok": true,
    "read": 4,
    "kept": 3,
-   "lastOk": "2026-12-27T00:52:27.100Z"
+   "lastOk": "2026-12-28T01:09:14.785Z"
   },
   {
    "id": "greenhouse-coinbase",
@@ -126,16 +126,16 @@
    "ok": true,
    "read": 7,
    "kept": 7,
-   "lastOk": "2026-12-27T00:52:27.100Z"
+   "lastOk": "2026-12-28T01:09:14.785Z"
   },
   {
    "id": "conservation-job-board",
    "name": "Conservation Job Board",
    "url": "https://www.conservationjobboard.com/rss",
    "ok": true,
-   "read": 235,
+   "read": 222,
    "kept": 0,
-   "lastOk": "2026-12-27T00:52:27.100Z"
+   "lastOk": "2026-12-28T01:09:14.785Z"
   },
   {
    "id": "greenhouse-constellrgmbh",
@@ -144,7 +144,7 @@
    "ok": true,
    "read": 4,
    "kept": 3,
-   "lastOk": "2026-12-27T00:52:27.100Z"
+   "lastOk": "2026-12-28T01:09:14.785Z"
   },
   {
    "id": "greenhouse-databricks",
@@ -153,7 +153,7 @@
    "ok": true,
    "read": 9,
    "kept": 9,
-   "lastOk": "2026-12-27T00:52:27.100Z"
+   "lastOk": "2026-12-28T01:09:14.785Z"
   },
   {
    "id": "greenhouse-datadog",
@@ -162,7 +162,7 @@
    "ok": true,
    "read": 6,
    "kept": 6,
-   "lastOk": "2026-12-27T00:52:27.100Z"
+   "lastOk": "2026-12-28T01:09:14.785Z"
   },
   {
    "id": "greenhouse-deliveroo",
@@ -171,7 +171,7 @@
    "ok": true,
    "read": 5,
    "kept": 5,
-   "lastOk": "2026-12-27T00:52:27.100Z"
+   "lastOk": "2026-12-28T01:09:14.785Z"
   },
   {
    "id": "greenhouse-developmentseed",
@@ -180,7 +180,7 @@
    "ok": true,
    "read": 0,
    "kept": 0,
-   "lastOk": "2026-12-27T00:52:27.100Z"
+   "lastOk": "2026-12-28T01:09:14.785Z"
   },
   {
    "id": "greenhouse-discord",
@@ -189,7 +189,7 @@
    "ok": true,
    "read": 2,
    "kept": 2,
-   "lastOk": "2026-12-27T00:52:27.100Z"
+   "lastOk": "2026-12-28T01:09:14.785Z"
   },
   {
    "id": "greenhouse-doordashusa",
@@ -198,7 +198,7 @@
    "ok": true,
    "read": 6,
    "kept": 6,
-   "lastOk": "2026-12-27T00:52:27.100Z"
+   "lastOk": "2026-12-28T01:09:14.785Z"
   },
   {
    "id": "greenhouse-dropbox",
@@ -207,7 +207,7 @@
    "ok": true,
    "read": 0,
    "kept": 0,
-   "lastOk": "2026-12-27T00:52:27.100Z"
+   "lastOk": "2026-12-28T01:09:14.785Z"
   },
   {
    "id": "greenhouse-duolingo",
@@ -216,7 +216,7 @@
    "ok": true,
    "read": 1,
    "kept": 1,
-   "lastOk": "2026-12-27T00:52:27.100Z"
+   "lastOk": "2026-12-28T01:09:14.785Z"
   },
   {
    "id": "egu",
@@ -225,7 +225,7 @@
    "ok": true,
    "read": 30,
    "kept": 7,
-   "lastOk": "2026-12-27T00:52:27.100Z"
+   "lastOk": "2026-12-28T01:09:14.785Z"
   },
   {
    "id": "greenhouse-elastic",
@@ -234,7 +234,7 @@
    "ok": true,
    "read": 0,
    "kept": 0,
-   "lastOk": "2026-12-27T00:52:27.100Z"
+   "lastOk": "2026-12-28T01:09:14.785Z"
   },
   {
    "id": "ashby-element84",
@@ -243,7 +243,7 @@
    "ok": true,
    "read": 0,
    "kept": 0,
-   "lastOk": "2026-12-27T00:52:27.100Z"
+   "lastOk": "2026-12-28T01:09:14.785Z"
   },
   {
    "id": "ashby-elevenlabs",
@@ -252,7 +252,7 @@
    "ok": true,
    "read": 2,
    "kept": 2,
-   "lastOk": "2026-12-27T00:52:27.100Z"
+   "lastOk": "2026-12-28T01:09:14.785Z"
   },
   {
    "id": "esa-eo4society",
@@ -261,7 +261,7 @@
    "ok": true,
    "read": 0,
    "kept": 0,
-   "lastOk": "2026-12-27T00:52:27.100Z"
+   "lastOk": "2026-12-28T01:09:14.785Z"
   },
   {
    "id": "greenhouse-esri",
@@ -270,7 +270,7 @@
    "ok": true,
    "read": 101,
    "kept": 74,
-   "lastOk": "2026-12-27T00:52:27.100Z"
+   "lastOk": "2026-12-28T01:09:14.785Z"
   },
   {
    "id": "greenhouse-fervoenergy",
@@ -279,7 +279,7 @@
    "ok": true,
    "read": 3,
    "kept": 2,
-   "lastOk": "2026-12-27T00:52:27.100Z"
+   "lastOk": "2026-12-28T01:09:14.785Z"
   },
   {
    "id": "greenhouse-figma",
@@ -288,7 +288,7 @@
    "ok": true,
    "read": 1,
    "kept": 1,
-   "lastOk": "2026-12-27T00:52:27.100Z"
+   "lastOk": "2026-12-28T01:09:14.785Z"
   },
   {
    "id": "ashby-firststreet",
@@ -297,7 +297,7 @@
    "ok": true,
    "read": 0,
    "kept": 0,
-   "lastOk": "2026-12-27T00:52:27.100Z"
+   "lastOk": "2026-12-28T01:09:14.785Z"
   },
   {
    "id": "funds-for-individuals",
@@ -306,7 +306,7 @@
    "ok": true,
    "read": 4,
    "kept": 0,
-   "lastOk": "2026-12-27T00:52:27.100Z"
+   "lastOk": "2026-12-28T01:09:14.785Z"
   },
   {
    "id": "funds-for-ngos",
@@ -315,7 +315,7 @@
    "ok": true,
    "read": 4,
    "kept": 0,
-   "lastOk": "2026-12-27T00:52:27.100Z"
+   "lastOk": "2026-12-28T01:09:14.785Z"
   },
   {
    "id": "greenhouse-geotab",
@@ -324,7 +324,7 @@
    "ok": true,
    "read": 3,
    "kept": 3,
-   "lastOk": "2026-12-27T00:52:27.100Z"
+   "lastOk": "2026-12-28T01:09:14.785Z"
   },
   {
    "id": "greenhouse-gitlab",
@@ -333,7 +333,7 @@
    "ok": true,
    "read": 2,
    "kept": 2,
-   "lastOk": "2026-12-27T00:52:27.100Z"
+   "lastOk": "2026-12-28T01:09:14.785Z"
   },
   {
    "id": "greenhouse-globalfishingwatch",
@@ -342,7 +342,7 @@
    "ok": true,
    "read": 0,
    "kept": 0,
-   "lastOk": "2026-12-27T00:52:27.100Z"
+   "lastOk": "2026-12-28T01:09:14.785Z"
   },
   {
    "id": "govai",
@@ -351,7 +351,7 @@
    "ok": true,
    "read": 12,
    "kept": 0,
-   "lastOk": "2026-12-27T00:52:27.100Z"
+   "lastOk": "2026-12-28T01:09:14.785Z"
   },
   {
    "id": "ashby-halter",
@@ -360,7 +360,7 @@
    "ok": true,
    "read": 1,
    "kept": 1,
-   "lastOk": "2026-12-27T00:52:27.100Z"
+   "lastOk": "2026-12-28T01:09:14.785Z"
   },
   {
    "id": "curated",
@@ -369,7 +369,7 @@
    "ok": true,
    "read": 99,
    "kept": 98,
-   "lastOk": "2026-12-27T00:52:27.100Z"
+   "lastOk": "2026-12-28T01:09:14.785Z"
   },
   {
    "id": "greenhouse-hawkeye360",
@@ -378,7 +378,7 @@
    "ok": true,
    "read": 6,
    "kept": 6,
-   "lastOk": "2026-12-27T00:52:27.100Z"
+   "lastOk": "2026-12-28T01:09:14.785Z"
   },
   {
    "id": "ashby-iceye",
@@ -387,7 +387,7 @@
    "ok": true,
    "read": 9,
    "kept": 5,
-   "lastOk": "2026-12-27T00:52:27.100Z"
+   "lastOk": "2026-12-28T01:09:14.785Z"
   },
   {
    "id": "greenhouse-instacart",
@@ -396,7 +396,7 @@
    "ok": true,
    "read": 4,
    "kept": 4,
-   "lastOk": "2026-12-27T00:52:27.100Z"
+   "lastOk": "2026-12-28T01:09:14.785Z"
   },
   {
    "id": "jobs-ac-uk",
@@ -405,7 +405,7 @@
    "ok": true,
    "read": 49,
    "kept": 6,
-   "lastOk": "2026-12-27T00:52:27.100Z"
+   "lastOk": "2026-12-28T01:09:14.785Z"
   },
   {
    "id": "ashby-jua",
@@ -414,7 +414,7 @@
    "ok": true,
    "read": 0,
    "kept": 0,
-   "lastOk": "2026-12-27T00:52:27.100Z"
+   "lastOk": "2026-12-28T01:09:14.785Z"
   },
   {
    "id": "lever-jupiterintel",
@@ -423,7 +423,7 @@
    "ok": true,
    "read": 0,
    "kept": 0,
-   "lastOk": "2026-12-27T00:52:27.100Z"
+   "lastOk": "2026-12-28T01:09:14.785Z"
   },
   {
    "id": "greenhouse-koboldmetals",
@@ -432,7 +432,7 @@
    "ok": true,
    "read": 9,
    "kept": 9,
-   "lastOk": "2026-12-27T00:52:27.100Z"
+   "lastOk": "2026-12-28T01:09:14.785Z"
   },
   {
    "id": "greenhouse-lyft",
@@ -441,7 +441,7 @@
    "ok": true,
    "read": 16,
    "kept": 16,
-   "lastOk": "2026-12-27T00:52:27.100Z"
+   "lastOk": "2026-12-28T01:09:14.785Z"
   },
   {
    "id": "ashby-mapbox",
@@ -450,7 +450,7 @@
    "ok": true,
    "read": 11,
    "kept": 11,
-   "lastOk": "2026-12-27T00:52:27.100Z"
+   "lastOk": "2026-12-28T01:09:14.785Z"
   },
   {
    "id": "ashby-marianaminerals",
@@ -459,7 +459,7 @@
    "ok": true,
    "read": 2,
    "kept": 2,
-   "lastOk": "2026-12-27T00:52:27.100Z"
+   "lastOk": "2026-12-28T01:09:14.785Z"
   },
   {
    "id": "lever-minesense",
@@ -468,7 +468,7 @@
    "ok": true,
    "read": 5,
    "kept": 5,
-   "lastOk": "2026-12-27T00:52:27.100Z"
+   "lastOk": "2026-12-28T01:09:14.785Z"
   },
   {
    "id": "greenhouse-mongodb",
@@ -477,7 +477,7 @@
    "ok": true,
    "read": 2,
    "kept": 2,
-   "lastOk": "2026-12-27T00:52:27.100Z"
+   "lastOk": "2026-12-28T01:09:14.785Z"
   },
   {
    "id": "greenhouse-muonspace",
@@ -486,7 +486,7 @@
    "ok": true,
    "read": 12,
    "kept": 0,
-   "lastOk": "2026-12-27T00:52:27.100Z"
+   "lastOk": "2026-12-28T01:09:14.785Z"
   },
   {
    "id": "greenhouse-nearspacelabs",
@@ -495,7 +495,7 @@
    "ok": true,
    "read": 0,
    "kept": 0,
-   "lastOk": "2026-12-27T00:52:27.100Z"
+   "lastOk": "2026-12-28T01:09:14.785Z"
   },
   {
    "id": "ashby-neara",
@@ -504,7 +504,7 @@
    "ok": true,
    "read": 1,
    "kept": 1,
-   "lastOk": "2026-12-27T00:52:27.100Z"
+   "lastOk": "2026-12-28T01:09:14.785Z"
   },
   {
    "id": "greenhouse-nearmap",
@@ -513,7 +513,7 @@
    "ok": true,
    "read": 2,
    "kept": 2,
-   "lastOk": "2026-12-27T00:52:27.100Z"
+   "lastOk": "2026-12-28T01:09:14.785Z"
   },
   {
    "id": "ashby-niantic-spatial",
@@ -522,7 +522,7 @@
    "ok": true,
    "read": 3,
    "kept": 3,
-   "lastOk": "2026-12-27T00:52:27.100Z"
+   "lastOk": "2026-12-28T01:09:14.785Z"
   },
   {
    "id": "ashby-notion",
@@ -531,7 +531,7 @@
    "ok": true,
    "read": 1,
    "kept": 1,
-   "lastOk": "2026-12-27T00:52:27.100Z"
+   "lastOk": "2026-12-28T01:09:14.785Z"
   },
   {
    "id": "greenhouse-nuro",
@@ -540,7 +540,7 @@
    "ok": true,
    "read": 2,
    "kept": 1,
-   "lastOk": "2026-12-27T00:52:27.100Z"
+   "lastOk": "2026-12-28T01:09:14.785Z"
   },
   {
    "id": "greenhouse-okx",
@@ -549,7 +549,7 @@
    "ok": true,
    "read": 11,
    "kept": 10,
-   "lastOk": "2026-12-27T00:52:27.100Z"
+   "lastOk": "2026-12-28T01:09:14.785Z"
   },
   {
    "id": "greenhouse-onxmaps",
@@ -558,7 +558,7 @@
    "ok": true,
    "read": 0,
    "kept": 0,
-   "lastOk": "2026-12-27T00:52:27.100Z"
+   "lastOk": "2026-12-28T01:09:14.785Z"
   },
   {
    "id": "ashby-openai",
@@ -567,16 +567,16 @@
    "ok": true,
    "read": 12,
    "kept": 12,
-   "lastOk": "2026-12-27T00:52:27.100Z"
+   "lastOk": "2026-12-28T01:09:14.785Z"
   },
   {
    "id": "opportunities-circle",
    "name": "Opportunities Circle",
    "url": "https://www.opportunitiescircle.com/feed/",
    "ok": true,
-   "read": 3,
+   "read": 2,
    "kept": 1,
-   "lastOk": "2026-12-27T00:52:27.100Z"
+   "lastOk": "2026-12-28T01:09:14.785Z"
   },
   {
    "id": "opportunities-corners",
@@ -585,7 +585,7 @@
    "ok": true,
    "read": 0,
    "kept": 0,
-   "lastOk": "2026-12-27T00:52:27.100Z"
+   "lastOk": "2026-12-28T01:09:14.785Z"
   },
   {
    "id": "opportunities-for-africans",
@@ -594,7 +594,7 @@
    "ok": true,
    "read": 8,
    "kept": 1,
-   "lastOk": "2026-12-27T00:52:27.100Z"
+   "lastOk": "2026-12-28T01:09:14.785Z"
   },
   {
    "id": "opportunities-radar",
@@ -603,7 +603,7 @@
    "ok": true,
    "read": 8,
    "kept": 6,
-   "lastOk": "2026-12-27T00:52:27.100Z"
+   "lastOk": "2026-12-28T01:09:14.785Z"
   },
   {
    "id": "ashby-overstory",
@@ -612,7 +612,7 @@
    "ok": true,
    "read": 1,
    "kept": 1,
-   "lastOk": "2026-12-27T00:52:27.100Z"
+   "lastOk": "2026-12-28T01:09:14.785Z"
   },
   {
    "id": "oya-opportunities",
@@ -621,7 +621,7 @@
    "ok": true,
    "read": 6,
    "kept": 3,
-   "lastOk": "2026-12-27T00:52:27.100Z"
+   "lastOk": "2026-12-28T01:09:14.785Z"
   },
   {
    "id": "lever-palantir",
@@ -630,7 +630,7 @@
    "ok": true,
    "read": 15,
    "kept": 13,
-   "lastOk": "2026-12-27T00:52:27.100Z"
+   "lastOk": "2026-12-28T01:09:14.785Z"
   },
   {
    "id": "ashby-pano-ai",
@@ -639,7 +639,7 @@
    "ok": true,
    "read": 0,
    "kept": 0,
-   "lastOk": "2026-12-27T00:52:27.100Z"
+   "lastOk": "2026-12-28T01:09:14.785Z"
   },
   {
    "id": "ashby-perplexity",
@@ -648,7 +648,7 @@
    "ok": true,
    "read": 0,
    "kept": 0,
-   "lastOk": "2026-12-27T00:52:27.100Z"
+   "lastOk": "2026-12-28T01:09:14.785Z"
   },
   {
    "id": "greenhouse-pinterest",
@@ -657,7 +657,7 @@
    "ok": true,
    "read": 4,
    "kept": 4,
-   "lastOk": "2026-12-27T00:52:27.100Z"
+   "lastOk": "2026-12-28T01:09:14.785Z"
   },
   {
    "id": "greenhouse-planetlabs",
@@ -666,7 +666,7 @@
    "ok": true,
    "read": 20,
    "kept": 16,
-   "lastOk": "2026-12-27T00:52:27.100Z"
+   "lastOk": "2026-12-28T01:09:14.785Z"
   },
   {
    "id": "greenhouse-quaise",
@@ -675,7 +675,7 @@
    "ok": true,
    "read": 1,
    "kept": 1,
-   "lastOk": "2026-12-27T00:52:27.100Z"
+   "lastOk": "2026-12-28T01:09:14.785Z"
   },
   {
    "id": "greenhouse-reddit",
@@ -684,7 +684,7 @@
    "ok": true,
    "read": 1,
    "kept": 1,
-   "lastOk": "2026-12-27T00:52:27.100Z"
+   "lastOk": "2026-12-28T01:09:14.785Z"
   },
   {
    "id": "remoteok",
@@ -693,7 +693,7 @@
    "ok": true,
    "read": 2,
    "kept": 2,
-   "lastOk": "2026-12-27T00:52:27.100Z"
+   "lastOk": "2026-12-28T01:09:14.785Z"
   },
   {
    "id": "remotive",
@@ -702,7 +702,7 @@
    "ok": true,
    "read": 0,
    "kept": 0,
-   "lastOk": "2026-12-27T00:52:27.100Z"
+   "lastOk": "2026-12-28T01:09:14.785Z"
   },
   {
    "id": "greenhouse-rocketlab",
@@ -711,7 +711,7 @@
    "ok": true,
    "read": 3,
    "kept": 0,
-   "lastOk": "2026-12-27T00:52:27.100Z"
+   "lastOk": "2026-12-28T01:09:14.785Z"
   },
   {
    "id": "greenhouse-samsara",
@@ -720,7 +720,7 @@
    "ok": true,
    "read": 2,
    "kept": 2,
-   "lastOk": "2026-12-27T00:52:27.100Z"
+   "lastOk": "2026-12-28T01:09:14.785Z"
   },
   {
    "id": "greenhouse-scaleai",
@@ -729,7 +729,7 @@
    "ok": true,
    "read": 1,
    "kept": 1,
-   "lastOk": "2026-12-27T00:52:27.100Z"
+   "lastOk": "2026-12-28T01:09:14.785Z"
   },
   {
    "id": "scholars4dev",
@@ -738,16 +738,16 @@
    "ok": true,
    "read": 2,
    "kept": 1,
-   "lastOk": "2026-12-27T00:52:27.100Z"
+   "lastOk": "2026-12-28T01:09:14.785Z"
   },
   {
    "id": "scholarships-corner",
    "name": "Scholarships Corner",
    "url": "https://scholarshipscorner.website/feed/",
    "ok": true,
-   "read": 7,
-   "kept": 6,
-   "lastOk": "2026-12-27T00:52:27.100Z"
+   "read": 8,
+   "kept": 7,
+   "lastOk": "2026-12-28T01:09:14.785Z"
   },
   {
    "id": "ashby-skydio",
@@ -756,7 +756,7 @@
    "ok": true,
    "read": 3,
    "kept": 3,
-   "lastOk": "2026-12-27T00:52:27.100Z"
+   "lastOk": "2026-12-28T01:09:14.785Z"
   },
   {
    "id": "ashby-sofarocean",
@@ -765,7 +765,7 @@
    "ok": true,
    "read": 0,
    "kept": 0,
-   "lastOk": "2026-12-27T00:52:27.100Z"
+   "lastOk": "2026-12-28T01:09:14.785Z"
   },
   {
    "id": "greenhouse-spire",
@@ -774,7 +774,7 @@
    "ok": true,
    "read": 1,
    "kept": 1,
-   "lastOk": "2026-12-27T00:52:27.100Z"
+   "lastOk": "2026-12-28T01:09:14.785Z"
   },
   {
    "id": "ashby-strava",
@@ -783,7 +783,7 @@
    "ok": true,
    "read": 1,
    "kept": 1,
-   "lastOk": "2026-12-27T00:52:27.100Z"
+   "lastOk": "2026-12-28T01:09:14.785Z"
   },
   {
    "id": "greenhouse-stripe",
@@ -792,7 +792,7 @@
    "ok": true,
    "read": 4,
    "kept": 4,
-   "lastOk": "2026-12-27T00:52:27.100Z"
+   "lastOk": "2026-12-28T01:09:14.785Z"
   },
   {
    "id": "ashby-sylvera",
@@ -801,7 +801,7 @@
    "ok": true,
    "read": 1,
    "kept": 1,
-   "lastOk": "2026-12-27T00:52:27.100Z"
+   "lastOk": "2026-12-28T01:09:14.785Z"
   },
   {
    "id": "ashby-terraai",
@@ -810,7 +810,7 @@
    "ok": true,
    "read": 1,
    "kept": 1,
-   "lastOk": "2026-12-27T00:52:27.100Z"
+   "lastOk": "2026-12-28T01:09:14.785Z"
   },
   {
    "id": "terra-viva-grants",
@@ -819,7 +819,7 @@
    "ok": true,
    "read": 9,
    "kept": 2,
-   "lastOk": "2026-12-27T00:52:27.100Z"
+   "lastOk": "2026-12-28T01:09:14.785Z"
   },
   {
    "id": "greenhouse-tomorrow",
@@ -828,7 +828,7 @@
    "ok": true,
    "read": 1,
    "kept": 1,
-   "lastOk": "2026-12-27T00:52:27.100Z"
+   "lastOk": "2026-12-28T01:09:14.785Z"
   },
   {
    "id": "ashby-Vibrant%20Planet",
@@ -837,7 +837,7 @@
    "ok": true,
    "read": 0,
    "kept": 0,
-   "lastOk": "2026-12-27T00:52:27.100Z"
+   "lastOk": "2026-12-28T01:09:14.785Z"
   },
   {
    "id": "ashby-watershed",
@@ -846,7 +846,7 @@
    "ok": true,
    "read": 0,
    "kept": 0,
-   "lastOk": "2026-12-27T00:52:27.100Z"
+   "lastOk": "2026-12-28T01:09:14.785Z"
   },
   {
    "id": "greenhouse-waymo",
@@ -855,7 +855,7 @@
    "ok": true,
    "read": 14,
    "kept": 14,
-   "lastOk": "2026-12-27T00:52:27.100Z"
+   "lastOk": "2026-12-28T01:09:14.785Z"
   },
   {
    "id": "ashby-wayve",
@@ -864,7 +864,7 @@
    "ok": true,
    "read": 2,
    "kept": 2,
-   "lastOk": "2026-12-27T00:52:27.100Z"
+   "lastOk": "2026-12-28T01:09:14.785Z"
   },
   {
    "id": "ashby-what3words",
@@ -873,7 +873,7 @@
    "ok": true,
    "read": 0,
    "kept": 0,
-   "lastOk": "2026-12-27T00:52:27.100Z"
+   "lastOk": "2026-12-28T01:09:14.785Z"
   },
   {
    "id": "greenhouse-wolt",
@@ -882,7 +882,7 @@
    "ok": true,
    "read": 1,
    "kept": 1,
-   "lastOk": "2026-12-27T00:52:27.100Z"
+   "lastOk": "2026-12-28T01:09:14.785Z"
   },
   {
    "id": "greenhouse-woolpert",
@@ -891,7 +891,7 @@
    "ok": true,
    "read": 5,
    "kept": 4,
-   "lastOk": "2026-12-27T00:52:27.100Z"
+   "lastOk": "2026-12-28T01:09:14.785Z"
   },
   {
    "id": "lever-Zanskar",
@@ -900,7 +900,7 @@
    "ok": true,
    "read": 3,
    "kept": 3,
-   "lastOk": "2026-12-27T00:52:27.100Z"
+   "lastOk": "2026-12-28T01:09:14.785Z"
   },
   {
    "id": "greenhouse-flyzipline",
@@ -909,7 +909,7 @@
    "ok": true,
    "read": 8,
    "kept": 7,
-   "lastOk": "2026-12-27T00:52:27.100Z"
+   "lastOk": "2026-12-28T01:09:14.785Z"
   },
   {
    "id": "lever-zoox",
@@ -918,7 +918,7 @@
    "ok": true,
    "read": 2,
    "kept": 2,
-   "lastOk": "2026-12-27T00:52:27.100Z"
+   "lastOk": "2026-12-28T01:09:14.785Z"
   }
  ],
  "items": [
@@ -1173,8 +1173,8 @@
      "currency": "EUR",
      "period": "year",
      "hkd": {
-      "min": 1762000,
-      "max": 2349000
+      "min": 1761000,
+      "max": 2348000
      }
     }
    ],
@@ -2809,7 +2809,7 @@
      "period": "year",
      "hkd": {
       "min": 852000,
-      "max": 1404000
+      "max": 1403000
      }
     }
    ],
@@ -4275,8 +4275,8 @@
      "currency": "EUR",
      "period": "year",
      "hkd": {
-      "min": 2349000,
-      "max": 2937000
+      "min": 2348000,
+      "max": 2935000
      }
     }
    ],
@@ -7230,8 +7230,8 @@
      "note": "Low / average / high. In-house counsel, 5 years PQE, New South Wales (p.153). Excludes superannuation and bonus.",
      "old": false,
      "hkd": {
-      "min": 767000,
-      "max": 945000
+      "min": 766000,
+      "max": 944000
      }
     }
    ],
@@ -7471,7 +7471,7 @@
      "period": "year",
      "hkd": {
       "min": 590000,
-      "max": 737000
+      "max": 738000
      }
     }
    ],
@@ -7551,7 +7551,7 @@
      "period": "year",
      "hkd": {
       "min": 590000,
-      "max": 737000
+      "max": 738000
      }
     }
    ],
@@ -8268,8 +8268,8 @@
      "currency": "EUR",
      "period": "year",
      "hkd": {
-      "min": 1133000,
-      "max": 1208000
+      "min": 1132000,
+      "max": 1207000
      }
     }
    ],
@@ -9784,21 +9784,21 @@
    "firstSeen": "2026-12-23"
   },
   {
-   "id": "greenhouse-databricks-company-careers-open-positions-job-gh-jid-8959902002",
+   "id": "greenhouse-databricks-company-careers-open-positions-job-gh-jid-8750820002",
    "source": "greenhouse-databricks",
    "sourceName": "Databricks",
    "kind": "job",
    "title": "Sr. Legal Counsel, International Public Sector Compliance",
    "org": "Databricks",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8959902002",
-   "location": "London, United Kingdom · Ireland",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8750820002",
+   "location": "Ireland · London, United Kingdom",
    "region": "UK & Ireland",
    "countries": [
-    "GB"
+    "IE"
    ],
    "remote": false,
    "summary": "",
-   "posted": "2026-11-24",
+   "posted": "2026-08-28",
    "deadline": null,
    "opens": null,
    "deadlineState": "unknown",
@@ -9816,21 +9816,21 @@
    "pays": [
     {
      "tier": "field",
-     "min": 88750,
-     "mid": 99000,
-     "max": 111500,
-     "currency": "GBP",
+     "min": 114000,
+     "mid": null,
+     "max": 146000,
+     "currency": "EUR",
      "period": "year",
      "basis": "base",
-     "country": "GB",
-     "source": "Robert Half UK Salary Guide 2027",
-     "sourceUrl": "https://www.roberthalf.com/gb/en/insights/salary-guide/legal",
+     "country": "IE",
+     "source": "Morgan McKinley Ireland 2027 Salary Guide",
+     "sourceUrl": "https://www.morganmckinley.com/ie/salary-guide/legal-risk-compliance/permanent-salaries",
      "sourceDate": "2026",
-     "note": "25th / 50th / 75th percentile. In-house (commerce and industry), Senior Legal Counsel; excludes bonus.",
+     "note": "In-House Lawyer, Dublin, 5+ years.",
      "old": false,
      "hkd": {
-      "min": 890000,
-      "max": 1118000
+      "min": 956000,
+      "max": 1224000
      }
     }
    ],
@@ -9841,7 +9841,7 @@
     },
     "bno": {
      "v": "check",
-     "why": "UK role: someone holding the BN(O) visa can work without employer sponsorship. BN(O) status alone is not enough."
+     "why": "BN(O) status gives no extra work rights outside the UK."
     }
    },
    "selectsBy": null,
@@ -9866,7 +9866,7 @@
      ]
     }
    },
-   "firstSeen": "2026-12-25"
+   "firstSeen": "2026-12-28"
   },
   {
    "id": "lever-minesense-minesense-ce4c751d-3a17-4501-884c-911cc2f0f452",
@@ -10887,7 +10887,7 @@
      "note": "25th / 50th / 75th percentile. In-house lawyer (Syndikus), gross, 40-hour week.",
      "old": false,
      "hkd": {
-      "min": 664000,
+      "min": 663000,
       "max": 870000
      }
     }
@@ -11175,8 +11175,8 @@
      "currency": "EUR",
      "period": "year",
      "hkd": {
-      "min": 1678000,
-      "max": 2140000
+      "min": 1677000,
+      "max": 2138000
      },
      "note": "Range shown is for Dublin, IE; other locations differ."
     }
@@ -12914,7 +12914,7 @@
      "currency": "EUR",
      "period": "year",
      "hkd": {
-      "min": 383000,
+      "min": 382000,
       "max": 478000
      }
     }
@@ -13499,21 +13499,21 @@
    "firstSeen": "2026-11-20"
   },
   {
-   "id": "greenhouse-lyft-job-board-lyft-job-8984326002-gh-jid-8984326002",
+   "id": "greenhouse-lyft-job-board-lyft-job-8965930002-gh-jid-8965930002",
    "source": "greenhouse-lyft",
    "sourceName": "Lyft",
    "kind": "job",
    "title": "Associate Counsel, Corporate",
    "org": "Lyft",
-   "url": "https://app.careerpuck.com/job-board/lyft/job/8984326002?gh_jid=8984326002",
-   "location": "Houston, TX · Philadelphia, PA · Dallas, TX · Nashville, TN",
+   "url": "https://app.careerpuck.com/job-board/lyft/job/8965930002?gh_jid=8965930002",
+   "location": "Nashville, TN · Dallas, TX · Houston, TX · Philadelphia, PA",
    "region": "Americas",
    "countries": [
     "US"
    ],
    "remote": false,
    "summary": "",
-   "posted": "2026-12-11",
+   "posted": "2026-11-30",
    "deadline": null,
    "opens": null,
    "deadlineState": "unknown",
@@ -13576,7 +13576,7 @@
      ]
     }
    },
-   "firstSeen": "2026-12-27"
+   "firstSeen": "2026-12-28"
   },
   {
    "id": "ashby-marianaminerals-marianaminerals-dca36b30-3513-4969-bb78-70025855b43c",
@@ -13952,7 +13952,7 @@
      "currency": "EUR",
      "period": "year",
      "hkd": {
-      "min": 462000,
+      "min": 461000,
       "max": 582000
      },
      "note": "Range shown is for Ljubljana, Slovenia; other locations differ."
@@ -15315,7 +15315,7 @@
    "title": "Counsel, Patents & IP",
    "org": "Lyft",
    "url": "https://app.careerpuck.com/job-board/lyft/job/8943182002?gh_jid=8943182002",
-   "location": "Houston, TX · Seattle, WA · Washington, DC · Philadelphia, PA · Nashville, TN · Dallas-Fort Worth",
+   "location": "Houston, TX · Nashville, TN · Seattle, WA · Washington, DC · Dallas-Fort Worth · Philadelphia, PA",
    "region": "Americas",
    "countries": [
     "US"
@@ -15352,7 +15352,7 @@
       "min": 1131000,
       "max": 1414000
      },
-     "note": "Range shown is for Houston, TX; other locations differ."
+     "note": "Range shown is for Houston, TX · Nashville, TN; other locations differ."
     }
    ],
    "eligibility": {
@@ -17734,7 +17734,7 @@
      "old": false,
      "hkd": {
       "min": 956000,
-      "max": 1225000
+      "max": 1224000
      }
     }
    ],
@@ -18288,6 +18288,65 @@
     }
    },
    "firstSeen": "2026-12-23"
+  },
+  {
+   "id": "scholarships-corner-eui-leadership-program",
+   "source": "scholarships-corner",
+   "sourceName": "Scholarships Corner",
+   "kind": "fellowship",
+   "title": "EUI Leadership Program in Italy 2027-2028 | Fully Funded",
+   "org": "",
+   "url": "https://scholarshipscorner.website/eui-leadership-program/",
+   "location": "",
+   "region": "Global / other",
+   "countries": [],
+   "remote": false,
+   "summary": "The EUI Policy Leader Fellowship 2027–2028 in Italy is a fully funded programme for experienced professionals from around the world. Selected fellows will spend 10 months at the European University Institute in Florence, Italy. The programme will run from…",
+   "posted": "2026-12-27",
+   "deadline": "2027-02-22",
+   "opens": null,
+   "deadlineState": "open",
+   "reopens": null,
+   "cost": "full",
+   "costNote": null,
+   "duration": "3-12m",
+   "womenOnly": false,
+   "sponsorship": null,
+   "flags": [],
+   "topics": [
+    "leadership",
+    "nature"
+   ],
+   "pays": [],
+   "eligibility": {
+    "hksar": {
+     "v": "yes",
+     "why": "The listing says applicants of any nationality can apply. Confirm on the official page."
+    },
+    "bno": {
+     "v": "yes",
+     "why": "The listing says applicants of any nationality can apply. Confirm on the official page."
+    }
+   },
+   "selectsBy": null,
+   "polar": false,
+   "exp": null,
+   "geotech": false,
+   "fromHome": false,
+   "sourceUrl": null,
+   "checked": null,
+   "scores": {
+    "A": {
+     "score": 58,
+     "why": [
+      "Leadership",
+      "Nature / climate",
+      "Fully funded",
+      "Open to HKSAR passport holders"
+     ]
+    }
+   },
+   "firstSeen": "2026-12-28"
   },
   {
    "id": "scholarships-corner-youth-leaders-summit-2027-france",
@@ -20363,7 +20422,7 @@
      "period": "year",
      "hkd": {
       "min": 511000,
-      "max": 639000
+      "max": 638000
      },
      "note": "Range shown is for Berlin, Germany; other locations differ."
     }
@@ -20440,7 +20499,7 @@
      "currency": "EUR",
      "period": "year",
      "hkd": {
-      "min": 462000,
+      "min": 461000,
       "max": 582000
      },
      "note": "Range shown is for Ljubljana, Slovenia; other locations differ."
@@ -24726,7 +24785,7 @@
      "note": "The advert lists several ranges, usually by location.",
      "hkd": {
       "min": 612000,
-      "max": 851000
+      "max": 850000
      }
     }
    ],
@@ -24806,7 +24865,7 @@
      "period": "year",
      "hkd": {
       "min": 646000,
-      "max": 808000
+      "max": 807000
      }
     }
    ],
@@ -24979,8 +25038,8 @@
      "note": "Low / average / high. In-house counsel, 8 years PQE, New South Wales (p.153). Excludes superannuation and bonus.",
      "old": false,
      "hkd": {
-      "min": 869000,
-      "max": 1150000
+      "min": 868000,
+      "max": 1148000
      }
     }
    ],
@@ -26306,7 +26365,7 @@
      "note": "25th / 50th / 75th percentile. In-house lawyer (Syndikus), gross, 40-hour week.",
      "old": false,
      "hkd": {
-      "min": 664000,
+      "min": 663000,
       "max": 870000
      }
     }
@@ -27310,7 +27369,7 @@
    "posted": "2026-12-21",
    "deadline": "2027-01-11",
    "opens": null,
-   "deadlineState": "open",
+   "deadlineState": "closing",
    "reopens": null,
    "cost": "unknown",
    "costNote": null,
