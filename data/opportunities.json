@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-01T01:55:19.690Z",
- "fxDate": "2027-01-01",
+ "updated": "2027-01-02T01:59:38.610Z",
+ "fxDate": "2027-01-02",
  "health": [
   {
    "id": "80000-hours",
@@ -9,7 +9,7 @@
    "ok": true,
    "read": 1,
    "kept": 0,
-   "lastOk": "2027-01-01T01:55:19.690Z"
+   "lastOk": "2027-01-02T01:59:38.610Z"
   },
   {
    "id": "greenhouse-airbnb",
@@ -18,16 +18,16 @@
    "ok": true,
    "read": 7,
    "kept": 7,
-   "lastOk": "2027-01-01T01:55:19.690Z"
+   "lastOk": "2027-01-02T01:59:38.610Z"
   },
   {
    "id": "ashby-airwallex",
    "name": "Airwallex",
    "url": "https://jobs.ashbyhq.com/airwallex",
    "ok": true,
-   "read": 26,
-   "kept": 26,
-   "lastOk": "2027-01-01T01:55:19.690Z"
+   "read": 23,
+   "kept": 23,
+   "lastOk": "2027-01-02T01:59:38.610Z"
   },
   {
    "id": "greenhouse-albedo",
@@ -36,7 +36,7 @@
    "ok": true,
    "read": 0,
    "kept": 0,
-   "lastOk": "2027-01-01T01:55:19.690Z"
+   "lastOk": "2027-01-02T01:59:38.610Z"
   },
   {
    "id": "greenhouse-thealleninstitute",
@@ -45,7 +45,7 @@
    "ok": true,
    "read": 0,
    "kept": 0,
-   "lastOk": "2027-01-01T01:55:19.690Z"
+   "lastOk": "2027-01-02T01:59:38.610Z"
   },
   {
    "id": "greenhouse-anthropic",
@@ -54,7 +54,7 @@
    "ok": true,
    "read": 35,
    "kept": 34,
-   "lastOk": "2027-01-01T01:55:19.690Z"
+   "lastOk": "2027-01-02T01:59:38.610Z"
   },
   {
    "id": "ashby-applied",
@@ -63,7 +63,7 @@
    "ok": true,
    "read": 4,
    "kept": 2,
-   "lastOk": "2027-01-01T01:55:19.690Z"
+   "lastOk": "2027-01-02T01:59:38.610Z"
   },
   {
    "id": "greenhouse-asana",
@@ -72,7 +72,7 @@
    "ok": true,
    "read": 3,
    "kept": 3,
-   "lastOk": "2027-01-01T01:55:19.690Z"
+   "lastOk": "2027-01-02T01:59:38.610Z"
   },
   {
    "id": "ashby-bedrockocean",
@@ -81,7 +81,7 @@
    "ok": true,
    "read": 0,
    "kept": 0,
-   "lastOk": "2027-01-01T01:55:19.690Z"
+   "lastOk": "2027-01-02T01:59:38.610Z"
   },
   {
    "id": "greenhouse-blacksky",
@@ -90,7 +90,7 @@
    "ok": true,
    "read": 2,
    "kept": 0,
-   "lastOk": "2027-01-01T01:55:19.690Z"
+   "lastOk": "2027-01-02T01:59:38.610Z"
   },
   {
    "id": "greenhouse-capellaspace",
@@ -99,7 +99,7 @@
    "ok": true,
    "read": 2,
    "kept": 0,
-   "lastOk": "2027-01-01T01:55:19.690Z"
+   "lastOk": "2027-01-02T01:59:38.610Z"
   },
   {
    "id": "greenhouse-cloudflare",
@@ -108,7 +108,7 @@
    "ok": true,
    "read": 4,
    "kept": 4,
-   "lastOk": "2027-01-01T01:55:19.690Z"
+   "lastOk": "2027-01-02T01:59:38.610Z"
   },
   {
    "id": "ashby-cohere",
@@ -117,7 +117,7 @@
    "ok": true,
    "read": 4,
    "kept": 3,
-   "lastOk": "2027-01-01T01:55:19.690Z"
+   "lastOk": "2027-01-02T01:59:38.610Z"
   },
   {
    "id": "greenhouse-coinbase",
@@ -126,16 +126,16 @@
    "ok": true,
    "read": 7,
    "kept": 7,
-   "lastOk": "2027-01-01T01:55:19.690Z"
+   "lastOk": "2027-01-02T01:59:38.610Z"
   },
   {
    "id": "conservation-job-board",
    "name": "Conservation Job Board",
    "url": "https://www.conservationjobboard.com/rss",
    "ok": true,
-   "read": 222,
+   "read": 213,
    "kept": 0,
-   "lastOk": "2027-01-01T01:55:19.690Z"
+   "lastOk": "2027-01-02T01:59:38.610Z"
   },
   {
    "id": "greenhouse-constellrgmbh",
@@ -144,7 +144,7 @@
    "ok": true,
    "read": 4,
    "kept": 3,
-   "lastOk": "2027-01-01T01:55:19.690Z"
+   "lastOk": "2027-01-02T01:59:38.610Z"
   },
   {
    "id": "greenhouse-databricks",
@@ -153,7 +153,7 @@
    "ok": true,
    "read": 9,
    "kept": 9,
-   "lastOk": "2027-01-01T01:55:19.690Z"
+   "lastOk": "2027-01-02T01:59:38.610Z"
   },
   {
    "id": "greenhouse-datadog",
@@ -162,7 +162,7 @@
    "ok": true,
    "read": 5,
    "kept": 5,
-   "lastOk": "2027-01-01T01:55:19.690Z"
+   "lastOk": "2027-01-02T01:59:38.610Z"
   },
   {
    "id": "greenhouse-deliveroo",
@@ -171,7 +171,7 @@
    "ok": true,
    "read": 5,
    "kept": 5,
-   "lastOk": "2027-01-01T01:55:19.690Z"
+   "lastOk": "2027-01-02T01:59:38.610Z"
   },
   {
    "id": "greenhouse-developmentseed",
@@ -180,7 +180,7 @@
    "ok": true,
    "read": 0,
    "kept": 0,
-   "lastOk": "2027-01-01T01:55:19.690Z"
+   "lastOk": "2027-01-02T01:59:38.610Z"
   },
   {
    "id": "greenhouse-discord",
@@ -189,7 +189,7 @@
    "ok": true,
    "read": 2,
    "kept": 2,
-   "lastOk": "2027-01-01T01:55:19.690Z"
+   "lastOk": "2027-01-02T01:59:38.610Z"
   },
   {
    "id": "greenhouse-doordashusa",
@@ -198,7 +198,7 @@
    "ok": true,
    "read": 6,
    "kept": 6,
-   "lastOk": "2027-01-01T01:55:19.690Z"
+   "lastOk": "2027-01-02T01:59:38.610Z"
   },
   {
    "id": "greenhouse-dropbox",
@@ -207,7 +207,7 @@
    "ok": true,
    "read": 0,
    "kept": 0,
-   "lastOk": "2027-01-01T01:55:19.690Z"
+   "lastOk": "2027-01-02T01:59:38.610Z"
   },
   {
    "id": "greenhouse-duolingo",
@@ -216,7 +216,7 @@
    "ok": true,
    "read": 1,
    "kept": 1,
-   "lastOk": "2027-01-01T01:55:19.690Z"
+   "lastOk": "2027-01-02T01:59:38.610Z"
   },
   {
    "id": "egu",
@@ -225,7 +225,7 @@
    "ok": true,
    "read": 30,
    "kept": 7,
-   "lastOk": "2027-01-01T01:55:19.690Z"
+   "lastOk": "2027-01-02T01:59:38.610Z"
   },
   {
    "id": "greenhouse-elastic",
@@ -234,7 +234,7 @@
    "ok": true,
    "read": 0,
    "kept": 0,
-   "lastOk": "2027-01-01T01:55:19.690Z"
+   "lastOk": "2027-01-02T01:59:38.610Z"
   },
   {
    "id": "ashby-element84",
@@ -243,7 +243,7 @@
    "ok": true,
    "read": 0,
    "kept": 0,
-   "lastOk": "2027-01-01T01:55:19.690Z"
+   "lastOk": "2027-01-02T01:59:38.610Z"
   },
   {
    "id": "ashby-elevenlabs",
@@ -252,7 +252,7 @@
    "ok": true,
    "read": 2,
    "kept": 2,
-   "lastOk": "2027-01-01T01:55:19.690Z"
+   "lastOk": "2027-01-02T01:59:38.610Z"
   },
   {
    "id": "esa-eo4society",
@@ -261,7 +261,7 @@
    "ok": true,
    "read": 0,
    "kept": 0,
-   "lastOk": "2027-01-01T01:55:19.690Z"
+   "lastOk": "2027-01-02T01:59:38.610Z"
   },
   {
    "id": "greenhouse-esri",
@@ -270,7 +270,7 @@
    "ok": true,
    "read": 104,
    "kept": 77,
-   "lastOk": "2027-01-01T01:55:19.690Z"
+   "lastOk": "2027-01-02T01:59:38.610Z"
   },
   {
    "id": "greenhouse-fervoenergy",
@@ -279,7 +279,7 @@
    "ok": true,
    "read": 2,
    "kept": 1,
-   "lastOk": "2027-01-01T01:55:19.690Z"
+   "lastOk": "2027-01-02T01:59:38.610Z"
   },
   {
    "id": "greenhouse-figma",
@@ -288,7 +288,7 @@
    "ok": true,
    "read": 1,
    "kept": 1,
-   "lastOk": "2027-01-01T01:55:19.690Z"
+   "lastOk": "2027-01-02T01:59:38.610Z"
   },
   {
    "id": "ashby-firststreet",
@@ -297,7 +297,7 @@
    "ok": true,
    "read": 0,
    "kept": 0,
-   "lastOk": "2027-01-01T01:55:19.690Z"
+   "lastOk": "2027-01-02T01:59:38.610Z"
   },
   {
    "id": "funds-for-individuals",
@@ -306,7 +306,7 @@
    "ok": true,
    "read": 0,
    "kept": 0,
-   "lastOk": "2027-01-01T01:55:19.690Z"
+   "lastOk": "2027-01-02T01:59:38.610Z"
   },
   {
    "id": "funds-for-ngos",
@@ -315,7 +315,7 @@
    "ok": true,
    "read": 2,
    "kept": 0,
-   "lastOk": "2027-01-01T01:55:19.690Z"
+   "lastOk": "2027-01-02T01:59:38.610Z"
   },
   {
    "id": "greenhouse-geotab",
@@ -324,7 +324,7 @@
    "ok": true,
    "read": 3,
    "kept": 3,
-   "lastOk": "2027-01-01T01:55:19.690Z"
+   "lastOk": "2027-01-02T01:59:38.610Z"
   },
   {
    "id": "greenhouse-gitlab",
@@ -333,7 +333,7 @@
    "ok": true,
    "read": 2,
    "kept": 2,
-   "lastOk": "2027-01-01T01:55:19.690Z"
+   "lastOk": "2027-01-02T01:59:38.610Z"
   },
   {
    "id": "greenhouse-globalfishingwatch",
@@ -342,7 +342,7 @@
    "ok": true,
    "read": 0,
    "kept": 0,
-   "lastOk": "2027-01-01T01:55:19.690Z"
+   "lastOk": "2027-01-02T01:59:38.610Z"
   },
   {
    "id": "govai",
@@ -351,7 +351,7 @@
    "ok": true,
    "read": 12,
    "kept": 0,
-   "lastOk": "2027-01-01T01:55:19.690Z"
+   "lastOk": "2027-01-02T01:59:38.610Z"
   },
   {
    "id": "ashby-halter",
@@ -360,7 +360,7 @@
    "ok": true,
    "read": 1,
    "kept": 1,
-   "lastOk": "2027-01-01T01:55:19.690Z"
+   "lastOk": "2027-01-02T01:59:38.610Z"
   },
   {
    "id": "curated",
@@ -369,7 +369,7 @@
    "ok": true,
    "read": 99,
    "kept": 98,
-   "lastOk": "2027-01-01T01:55:19.690Z"
+   "lastOk": "2027-01-02T01:59:38.610Z"
   },
   {
    "id": "greenhouse-hawkeye360",
@@ -378,7 +378,7 @@
    "ok": true,
    "read": 6,
    "kept": 6,
-   "lastOk": "2027-01-01T01:55:19.690Z"
+   "lastOk": "2027-01-02T01:59:38.610Z"
   },
   {
    "id": "ashby-iceye",
@@ -387,7 +387,7 @@
    "ok": true,
    "read": 10,
    "kept": 6,
-   "lastOk": "2027-01-01T01:55:19.690Z"
+   "lastOk": "2027-01-02T01:59:38.610Z"
   },
   {
    "id": "greenhouse-instacart",
@@ -396,7 +396,7 @@
    "ok": true,
    "read": 4,
    "kept": 4,
-   "lastOk": "2027-01-01T01:55:19.690Z"
+   "lastOk": "2027-01-02T01:59:38.610Z"
   },
   {
    "id": "jobs-ac-uk",
@@ -405,7 +405,7 @@
    "ok": true,
    "read": 49,
    "kept": 6,
-   "lastOk": "2027-01-01T01:55:19.690Z"
+   "lastOk": "2027-01-02T01:59:38.610Z"
   },
   {
    "id": "ashby-jua",
@@ -414,7 +414,7 @@
    "ok": true,
    "read": 0,
    "kept": 0,
-   "lastOk": "2027-01-01T01:55:19.690Z"
+   "lastOk": "2027-01-02T01:59:38.610Z"
   },
   {
    "id": "lever-jupiterintel",
@@ -423,7 +423,7 @@
    "ok": true,
    "read": 0,
    "kept": 0,
-   "lastOk": "2027-01-01T01:55:19.690Z"
+   "lastOk": "2027-01-02T01:59:38.610Z"
   },
   {
    "id": "greenhouse-koboldmetals",
@@ -432,7 +432,7 @@
    "ok": true,
    "read": 9,
    "kept": 9,
-   "lastOk": "2027-01-01T01:55:19.690Z"
+   "lastOk": "2027-01-02T01:59:38.610Z"
   },
   {
    "id": "greenhouse-lyft",
@@ -441,7 +441,7 @@
    "ok": true,
    "read": 16,
    "kept": 16,
-   "lastOk": "2027-01-01T01:55:19.690Z"
+   "lastOk": "2027-01-02T01:59:38.610Z"
   },
   {
    "id": "ashby-mapbox",
@@ -450,7 +450,7 @@
    "ok": true,
    "read": 10,
    "kept": 10,
-   "lastOk": "2027-01-01T01:55:19.690Z"
+   "lastOk": "2027-01-02T01:59:38.610Z"
   },
   {
    "id": "ashby-marianaminerals",
@@ -459,7 +459,7 @@
    "ok": true,
    "read": 2,
    "kept": 2,
-   "lastOk": "2027-01-01T01:55:19.690Z"
+   "lastOk": "2027-01-02T01:59:38.610Z"
   },
   {
    "id": "lever-minesense",
@@ -468,7 +468,7 @@
    "ok": true,
    "read": 5,
    "kept": 5,
-   "lastOk": "2027-01-01T01:55:19.690Z"
+   "lastOk": "2027-01-02T01:59:38.610Z"
   },
   {
    "id": "greenhouse-mongodb",
@@ -477,7 +477,7 @@
    "ok": true,
    "read": 2,
    "kept": 2,
-   "lastOk": "2027-01-01T01:55:19.690Z"
+   "lastOk": "2027-01-02T01:59:38.610Z"
   },
   {
    "id": "greenhouse-muonspace",
@@ -486,7 +486,7 @@
    "ok": true,
    "read": 9,
    "kept": 0,
-   "lastOk": "2027-01-01T01:55:19.690Z"
+   "lastOk": "2027-01-02T01:59:38.610Z"
   },
   {
    "id": "greenhouse-nearspacelabs",
@@ -495,7 +495,7 @@
    "ok": true,
    "read": 0,
    "kept": 0,
-   "lastOk": "2027-01-01T01:55:19.690Z"
+   "lastOk": "2027-01-02T01:59:38.610Z"
   },
   {
    "id": "ashby-neara",
@@ -504,7 +504,7 @@
    "ok": true,
    "read": 1,
    "kept": 1,
-   "lastOk": "2027-01-01T01:55:19.690Z"
+   "lastOk": "2027-01-02T01:59:38.610Z"
   },
   {
    "id": "greenhouse-nearmap",
@@ -513,7 +513,7 @@
    "ok": true,
    "read": 2,
    "kept": 2,
-   "lastOk": "2027-01-01T01:55:19.690Z"
+   "lastOk": "2027-01-02T01:59:38.610Z"
   },
   {
    "id": "ashby-niantic-spatial",
@@ -522,7 +522,7 @@
    "ok": true,
    "read": 3,
    "kept": 3,
-   "lastOk": "2027-01-01T01:55:19.690Z"
+   "lastOk": "2027-01-02T01:59:38.610Z"
   },
   {
    "id": "ashby-notion",
@@ -531,7 +531,7 @@
    "ok": true,
    "read": 1,
    "kept": 1,
-   "lastOk": "2027-01-01T01:55:19.690Z"
+   "lastOk": "2027-01-02T01:59:38.610Z"
   },
   {
    "id": "greenhouse-nuro",
@@ -540,7 +540,7 @@
    "ok": true,
    "read": 2,
    "kept": 1,
-   "lastOk": "2027-01-01T01:55:19.690Z"
+   "lastOk": "2027-01-02T01:59:38.610Z"
   },
   {
    "id": "greenhouse-okx",
@@ -549,7 +549,7 @@
    "ok": true,
    "read": 10,
    "kept": 9,
-   "lastOk": "2027-01-01T01:55:19.690Z"
+   "lastOk": "2027-01-02T01:59:38.610Z"
   },
   {
    "id": "greenhouse-onxmaps",
@@ -558,7 +558,7 @@
    "ok": true,
    "read": 0,
    "kept": 0,
-   "lastOk": "2027-01-01T01:55:19.690Z"
+   "lastOk": "2027-01-02T01:59:38.610Z"
   },
   {
    "id": "ashby-openai",
@@ -567,16 +567,16 @@
    "ok": true,
    "read": 12,
    "kept": 12,
-   "lastOk": "2027-01-01T01:55:19.690Z"
+   "lastOk": "2027-01-02T01:59:38.610Z"
   },
   {
    "id": "opportunities-circle",
    "name": "Opportunities Circle",
    "url": "https://www.opportunitiescircle.com/feed/",
    "ok": true,
-   "read": 2,
+   "read": 1,
    "kept": 1,
-   "lastOk": "2027-01-01T01:55:19.690Z"
+   "lastOk": "2027-01-02T01:59:38.610Z"
   },
   {
    "id": "opportunities-corners",
@@ -585,7 +585,7 @@
    "ok": true,
    "read": 0,
    "kept": 0,
-   "lastOk": "2027-01-01T01:55:19.690Z"
+   "lastOk": "2027-01-02T01:59:38.610Z"
   },
   {
    "id": "opportunities-for-africans",
@@ -594,7 +594,7 @@
    "ok": true,
    "read": 8,
    "kept": 3,
-   "lastOk": "2027-01-01T01:55:19.690Z"
+   "lastOk": "2027-01-02T01:59:38.610Z"
   },
   {
    "id": "opportunities-radar",
@@ -603,7 +603,7 @@
    "ok": true,
    "read": 5,
    "kept": 6,
-   "lastOk": "2027-01-01T01:55:19.690Z"
+   "lastOk": "2027-01-02T01:59:38.610Z"
   },
   {
    "id": "ashby-overstory",
@@ -612,7 +612,7 @@
    "ok": true,
    "read": 1,
    "kept": 1,
-   "lastOk": "2027-01-01T01:55:19.690Z"
+   "lastOk": "2027-01-02T01:59:38.610Z"
   },
   {
    "id": "oya-opportunities",
@@ -621,7 +621,7 @@
    "ok": true,
    "read": 6,
    "kept": 3,
-   "lastOk": "2027-01-01T01:55:19.690Z"
+   "lastOk": "2027-01-02T01:59:38.610Z"
   },
   {
    "id": "lever-palantir",
@@ -630,7 +630,7 @@
    "ok": true,
    "read": 15,
    "kept": 13,
-   "lastOk": "2027-01-01T01:55:19.690Z"
+   "lastOk": "2027-01-02T01:59:38.610Z"
   },
   {
    "id": "ashby-pano-ai",
@@ -639,7 +639,7 @@
    "ok": true,
    "read": 0,
    "kept": 0,
-   "lastOk": "2027-01-01T01:55:19.690Z"
+   "lastOk": "2027-01-02T01:59:38.610Z"
   },
   {
    "id": "ashby-perplexity",
@@ -648,7 +648,7 @@
    "ok": true,
    "read": 0,
    "kept": 0,
-   "lastOk": "2027-01-01T01:55:19.690Z"
+   "lastOk": "2027-01-02T01:59:38.610Z"
   },
   {
    "id": "greenhouse-pinterest",
@@ -657,7 +657,7 @@
    "ok": true,
    "read": 4,
    "kept": 4,
-   "lastOk": "2027-01-01T01:55:19.690Z"
+   "lastOk": "2027-01-02T01:59:38.610Z"
   },
   {
    "id": "greenhouse-planetlabs",
@@ -666,7 +666,7 @@
    "ok": true,
    "read": 19,
    "kept": 15,
-   "lastOk": "2027-01-01T01:55:19.690Z"
+   "lastOk": "2027-01-02T01:59:38.610Z"
   },
   {
    "id": "greenhouse-quaise",
@@ -675,7 +675,7 @@
    "ok": true,
    "read": 1,
    "kept": 1,
-   "lastOk": "2027-01-01T01:55:19.690Z"
+   "lastOk": "2027-01-02T01:59:38.610Z"
   },
   {
    "id": "greenhouse-reddit",
@@ -684,7 +684,7 @@
    "ok": true,
    "read": 1,
    "kept": 1,
-   "lastOk": "2027-01-01T01:55:19.690Z"
+   "lastOk": "2027-01-02T01:59:38.610Z"
   },
   {
    "id": "remoteok",
@@ -693,7 +693,7 @@
    "ok": true,
    "read": 2,
    "kept": 2,
-   "lastOk": "2027-01-01T01:55:19.690Z"
+   "lastOk": "2027-01-02T01:59:38.610Z"
   },
   {
    "id": "remotive",
@@ -702,7 +702,7 @@
    "ok": true,
    "read": 0,
    "kept": 0,
-   "lastOk": "2027-01-01T01:55:19.690Z"
+   "lastOk": "2027-01-02T01:59:38.610Z"
   },
   {
    "id": "greenhouse-rocketlab",
@@ -711,7 +711,7 @@
    "ok": true,
    "read": 5,
    "kept": 0,
-   "lastOk": "2027-01-01T01:55:19.690Z"
+   "lastOk": "2027-01-02T01:59:38.610Z"
   },
   {
    "id": "greenhouse-samsara",
@@ -720,7 +720,7 @@
    "ok": true,
    "read": 2,
    "kept": 2,
-   "lastOk": "2027-01-01T01:55:19.690Z"
+   "lastOk": "2027-01-02T01:59:38.610Z"
   },
   {
    "id": "greenhouse-scaleai",
@@ -729,7 +729,7 @@
    "ok": true,
    "read": 1,
    "kept": 1,
-   "lastOk": "2027-01-01T01:55:19.690Z"
+   "lastOk": "2027-01-02T01:59:38.610Z"
   },
   {
    "id": "scholars4dev",
@@ -738,7 +738,7 @@
    "ok": true,
    "read": 2,
    "kept": 1,
-   "lastOk": "2027-01-01T01:55:19.690Z"
+   "lastOk": "2027-01-02T01:59:38.610Z"
   },
   {
    "id": "scholarships-corner",
@@ -747,7 +747,7 @@
    "ok": true,
    "read": 5,
    "kept": 6,
-   "lastOk": "2027-01-01T01:55:19.690Z"
+   "lastOk": "2027-01-02T01:59:38.610Z"
   },
   {
    "id": "ashby-skydio",
@@ -756,7 +756,7 @@
    "ok": true,
    "read": 2,
    "kept": 2,
-   "lastOk": "2027-01-01T01:55:19.690Z"
+   "lastOk": "2027-01-02T01:59:38.610Z"
   },
   {
    "id": "ashby-sofarocean",
@@ -765,7 +765,7 @@
    "ok": true,
    "read": 0,
    "kept": 0,
-   "lastOk": "2027-01-01T01:55:19.690Z"
+   "lastOk": "2027-01-02T01:59:38.610Z"
   },
   {
    "id": "greenhouse-spire",
@@ -774,7 +774,7 @@
    "ok": true,
    "read": 1,
    "kept": 1,
-   "lastOk": "2027-01-01T01:55:19.690Z"
+   "lastOk": "2027-01-02T01:59:38.610Z"
   },
   {
    "id": "ashby-strava",
@@ -783,7 +783,7 @@
    "ok": true,
    "read": 1,
    "kept": 1,
-   "lastOk": "2027-01-01T01:55:19.690Z"
+   "lastOk": "2027-01-02T01:59:38.610Z"
   },
   {
    "id": "greenhouse-stripe",
@@ -792,7 +792,7 @@
    "ok": true,
    "read": 4,
    "kept": 4,
-   "lastOk": "2027-01-01T01:55:19.690Z"
+   "lastOk": "2027-01-02T01:59:38.610Z"
   },
   {
    "id": "ashby-sylvera",
@@ -801,7 +801,7 @@
    "ok": true,
    "read": 1,
    "kept": 1,
-   "lastOk": "2027-01-01T01:55:19.690Z"
+   "lastOk": "2027-01-02T01:59:38.610Z"
   },
   {
    "id": "ashby-terraai",
@@ -810,7 +810,7 @@
    "ok": true,
    "read": 1,
    "kept": 1,
-   "lastOk": "2027-01-01T01:55:19.690Z"
+   "lastOk": "2027-01-02T01:59:38.610Z"
   },
   {
    "id": "terra-viva-grants",
@@ -819,7 +819,7 @@
    "ok": true,
    "read": 10,
    "kept": 3,
-   "lastOk": "2027-01-01T01:55:19.690Z"
+   "lastOk": "2027-01-02T01:59:38.610Z"
   },
   {
    "id": "greenhouse-tomorrow",
@@ -828,7 +828,7 @@
    "ok": true,
    "read": 1,
    "kept": 1,
-   "lastOk": "2027-01-01T01:55:19.690Z"
+   "lastOk": "2027-01-02T01:59:38.610Z"
   },
   {
    "id": "ashby-Vibrant%20Planet",
@@ -837,7 +837,7 @@
    "ok": true,
    "read": 0,
    "kept": 0,
-   "lastOk": "2027-01-01T01:55:19.690Z"
+   "lastOk": "2027-01-02T01:59:38.610Z"
   },
   {
    "id": "ashby-watershed",
@@ -846,7 +846,7 @@
    "ok": true,
    "read": 0,
    "kept": 0,
-   "lastOk": "2027-01-01T01:55:19.690Z"
+   "lastOk": "2027-01-02T01:59:38.610Z"
   },
   {
    "id": "greenhouse-waymo",
@@ -855,7 +855,7 @@
    "ok": true,
    "read": 14,
    "kept": 14,
-   "lastOk": "2027-01-01T01:55:19.690Z"
+   "lastOk": "2027-01-02T01:59:38.610Z"
   },
   {
    "id": "ashby-wayve",
@@ -864,7 +864,7 @@
    "ok": true,
    "read": 2,
    "kept": 2,
-   "lastOk": "2027-01-01T01:55:19.690Z"
+   "lastOk": "2027-01-02T01:59:38.610Z"
   },
   {
    "id": "ashby-what3words",
@@ -873,7 +873,7 @@
    "ok": true,
    "read": 0,
    "kept": 0,
-   "lastOk": "2027-01-01T01:55:19.690Z"
+   "lastOk": "2027-01-02T01:59:38.610Z"
   },
   {
    "id": "greenhouse-wolt",
@@ -882,7 +882,7 @@
    "ok": true,
    "read": 1,
    "kept": 1,
-   "lastOk": "2027-01-01T01:55:19.690Z"
+   "lastOk": "2027-01-02T01:59:38.610Z"
   },
   {
    "id": "greenhouse-woolpert",
@@ -891,7 +891,7 @@
    "ok": true,
    "read": 4,
    "kept": 3,
-   "lastOk": "2027-01-01T01:55:19.690Z"
+   "lastOk": "2027-01-02T01:59:38.610Z"
   },
   {
    "id": "lever-Zanskar",
@@ -900,7 +900,7 @@
    "ok": true,
    "read": 3,
    "kept": 3,
-   "lastOk": "2027-01-01T01:55:19.690Z"
+   "lastOk": "2027-01-02T01:59:38.610Z"
   },
   {
    "id": "greenhouse-flyzipline",
@@ -909,7 +909,7 @@
    "ok": true,
    "read": 8,
    "kept": 7,
-   "lastOk": "2027-01-01T01:55:19.690Z"
+   "lastOk": "2027-01-02T01:59:38.610Z"
   },
   {
    "id": "lever-zoox",
@@ -918,7 +918,7 @@
    "ok": true,
    "read": 2,
    "kept": 2,
-   "lastOk": "2027-01-01T01:55:19.690Z"
+   "lastOk": "2027-01-02T01:59:38.610Z"
   }
  ],
  "items": [
@@ -1656,7 +1656,7 @@
      "period": "year",
      "hkd": {
       "min": 1059000,
-      "max": 1569000
+      "max": 1568000
      }
     }
    ],
@@ -4510,7 +4510,7 @@
      "period": "year",
      "hkd": {
       "min": 1059000,
-      "max": 1569000
+      "max": 1568000
      }
     }
    ],
@@ -4589,7 +4589,7 @@
      "period": "year",
      "note": "The advert lists several ranges, usually by location.",
      "hkd": {
-      "min": 1122000,
+      "min": 1121000,
       "max": 1423000
      }
     }
@@ -4670,8 +4670,8 @@
      "period": "year",
      "note": "The advert lists several ranges, usually by location.",
      "hkd": {
-      "min": 1514000,
-      "max": 1914000
+      "min": 1513000,
+      "max": 1913000
      }
     }
    ],
@@ -5305,7 +5305,7 @@
      "currency": "USD",
      "period": "year",
      "hkd": {
-      "min": 1177000,
+      "min": 1176000,
       "max": 1592000
      }
     }
@@ -5687,7 +5687,7 @@
      "period": "year",
      "hkd": {
       "min": 745000,
-      "max": 1216000
+      "max": 1215000
      },
      "note": "Range shown is for US - Remote · US - Miami · US - Dallas · US - Tampa · US - Austin · US - Charlotte · US - Las Vegas · US - Boise · US - Arizona · US -…; other locations differ."
     }
@@ -6338,7 +6338,7 @@
      "period": "year",
      "hkd": {
       "min": 1061000,
-      "max": 1249000
+      "max": 1248000
      }
     }
    ],
@@ -6590,89 +6590,6 @@
     }
    },
    "firstSeen": "2026-12-23"
-  },
-  {
-   "id": "ashby-airwallex-airwallex-0cb20e05-a11e-4006-80d5-f32b58dd2f2a",
-   "source": "ashby-airwallex",
-   "sourceName": "Airwallex",
-   "kind": "job",
-   "title": "Counsel, Product Legal",
-   "org": "Airwallex",
-   "url": "https://jobs.ashbyhq.com/airwallex/0cb20e05-a11e-4006-80d5-f32b58dd2f2a",
-   "location": "SG - Singapore · US - New York",
-   "region": "Asia",
-   "countries": [
-    "SG",
-    "US"
-   ],
-   "remote": false,
-   "summary": "",
-   "posted": "2026-11-12",
-   "deadline": null,
-   "opens": null,
-   "deadlineState": "unknown",
-   "reopens": null,
-   "cost": "na",
-   "costNote": null,
-   "duration": "permanent",
-   "womenOnly": false,
-   "sponsorship": "unknown",
-   "flags": [
-    "Local bar licence mentioned"
-   ],
-   "topics": [
-    "law",
-    "psychology",
-    "tech",
-    "leadership",
-    "nature"
-   ],
-   "pays": [
-    {
-     "tier": "stated",
-     "min": 170000,
-     "max": 220000,
-     "currency": "USD",
-     "period": "year",
-     "hkd": {
-      "min": 1333000,
-      "max": 1725000
-     }
-    }
-   ],
-   "eligibility": {
-    "hksar": {
-     "v": "check",
-     "why": "The advert does not settle whether it sponsors a visa."
-    },
-    "bno": {
-     "v": "check",
-     "why": "BN(O) status gives no extra work rights outside the UK."
-    }
-   },
-   "selectsBy": null,
-   "polar": false,
-   "exp": {
-    "fit": "fit",
-    "min": 5,
-    "label": "Asks for 5+ years"
-   },
-   "geotech": false,
-   "fromHome": false,
-   "sourceUrl": null,
-   "checked": null,
-   "scores": {
-    "A": {
-     "score": 78,
-     "why": [
-      "Role matches",
-      "May need a local bar licence",
-      "Common-law location",
-      "Suits 4 to 5 years of experience"
-     ]
-    }
-   },
-   "firstSeen": "2026-11-12"
   },
   {
    "id": "ashby-applied-applied-524cc6db-8c65-48e1-bdc5-b6fe631af238",
@@ -6962,92 +6879,6 @@
    "firstSeen": "2026-12-25"
   },
   {
-   "id": "greenhouse-mongodb-careers-job-gh-jid-8403226",
-   "source": "greenhouse-mongodb",
-   "sourceName": "MongoDB",
-   "kind": "job",
-   "title": "(Senior) Legal Counsel",
-   "org": "MongoDB",
-   "url": "https://www.mongodb.com/careers/job/?gh_jid=8403226",
-   "location": "Singapore · Tokyo",
-   "region": "Asia",
-   "countries": [
-    "SG"
-   ],
-   "remote": false,
-   "summary": "",
-   "posted": "2026-11-24",
-   "deadline": null,
-   "opens": null,
-   "deadlineState": "unknown",
-   "reopens": null,
-   "cost": "na",
-   "costNote": null,
-   "duration": "permanent",
-   "womenOnly": false,
-   "sponsorship": "unknown",
-   "flags": [],
-   "topics": [
-    "law",
-    "tech",
-    "leadership",
-    "nature"
-   ],
-   "pays": [
-    {
-     "tier": "field",
-     "min": 7000,
-     "mid": 12423,
-     "max": 19758,
-     "currency": "SGD",
-     "period": "month",
-     "basis": "base",
-     "country": "SG",
-     "source": "Singapore Ministry of Manpower Occupational Wages, June 2025",
-     "sourceUrl": "https://stats.mom.gov.sg/Pages/Occupational-Wages-Tables2025.aspx",
-     "sourceDate": "2025-06",
-     "note": "25th / 50th / 75th percentile. In-house legal counsel, basic wage. Gross wage: 7,083 / 13,000 / 20,000.",
-     "old": true,
-     "hkd": {
-      "min": 506000,
-      "max": 1427000
-     }
-    }
-   ],
-   "eligibility": {
-    "hksar": {
-     "v": "check",
-     "why": "The advert does not settle whether it sponsors a visa."
-    },
-    "bno": {
-     "v": "check",
-     "why": "BN(O) status gives no extra work rights outside the UK."
-    }
-   },
-   "selectsBy": null,
-   "polar": false,
-   "exp": {
-    "fit": "fit",
-    "min": 5,
-    "label": "Asks for 5+ years"
-   },
-   "geotech": false,
-   "fromHome": false,
-   "sourceUrl": null,
-   "checked": null,
-   "scores": {
-    "A": {
-     "score": 78,
-     "why": [
-      "Role matches",
-      "Common-law location",
-      "Suits 4 to 5 years of experience"
-     ]
-    }
-   },
-   "firstSeen": "2027-01-01"
-  },
-  {
    "id": "greenhouse-woolpert-woolpert-jobs-4525518009",
    "source": "greenhouse-woolpert",
    "sourceName": "Woolpert",
@@ -7256,7 +7087,7 @@
      "period": "year",
      "hkd": {
       "min": 3137000,
-      "max": 3608000
+      "max": 3607000
      }
     }
    ],
@@ -7976,8 +7807,8 @@
      "currency": "USD",
      "period": "year",
      "hkd": {
-      "min": 1569000,
-      "max": 1765000
+      "min": 1568000,
+      "max": 1764000
      }
     }
    ],
@@ -8213,8 +8044,8 @@
      "period": "year",
      "note": "The advert lists several ranges, usually by location.",
      "hkd": {
-      "min": 1514000,
-      "max": 1914000
+      "min": 1513000,
+      "max": 1913000
      }
     }
    ],
@@ -8720,7 +8551,7 @@
      "period": "year",
      "hkd": {
       "min": 567000,
-      "max": 707000
+      "max": 706000
      }
     }
    ],
@@ -10449,7 +10280,7 @@
      "currency": "USD",
      "period": "year",
      "hkd": {
-      "min": 1569000,
+      "min": 1568000,
       "max": 2353000
      }
     }
@@ -10615,6 +10446,91 @@
     }
    },
    "firstSeen": "2026-06-26"
+  },
+  {
+   "id": "greenhouse-mongodb-careers-job-gh-jid-8461651",
+   "source": "greenhouse-mongodb",
+   "sourceName": "MongoDB",
+   "kind": "job",
+   "title": "(Senior) Legal Counsel",
+   "org": "MongoDB",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8461651",
+   "location": "Tokyo · Singapore",
+   "region": "Asia",
+   "countries": [
+    "JP"
+   ],
+   "remote": false,
+   "summary": "",
+   "posted": "2026-12-11",
+   "deadline": null,
+   "opens": null,
+   "deadlineState": "unknown",
+   "reopens": null,
+   "cost": "na",
+   "costNote": null,
+   "duration": "permanent",
+   "womenOnly": false,
+   "sponsorship": "unknown",
+   "flags": [],
+   "topics": [
+    "law",
+    "tech",
+    "leadership",
+    "nature"
+   ],
+   "pays": [
+    {
+     "tier": "field",
+     "min": 15000000,
+     "mid": 22000000,
+     "max": 29000000,
+     "currency": "JPY",
+     "period": "year",
+     "basis": "base",
+     "country": "JP",
+     "source": "Morgan McKinley Japan Salary Guide",
+     "sourceUrl": "https://www.morganmckinley.com/jp/salary-guide/legal-risk-compliance/permanent-salaries",
+     "sourceDate": "2026",
+     "note": "Low / median / high. In-house Senior Counsel, Tokyo. Base or total not stated on the page; treated as base.",
+     "old": false,
+     "hkd": {
+      "min": 723000,
+      "max": 1399000
+     }
+    }
+   ],
+   "eligibility": {
+    "hksar": {
+     "v": "check",
+     "why": "The advert does not settle whether it sponsors a visa."
+    },
+    "bno": {
+     "v": "check",
+     "why": "BN(O) status gives no extra work rights outside the UK."
+    }
+   },
+   "selectsBy": null,
+   "polar": false,
+   "exp": {
+    "fit": "fit",
+    "min": 5,
+    "label": "Asks for 5+ years"
+   },
+   "geotech": false,
+   "fromHome": false,
+   "sourceUrl": null,
+   "checked": null,
+   "scores": {
+    "A": {
+     "score": 70,
+     "why": [
+      "Role matches",
+      "Suits 4 to 5 years of experience"
+     ]
+    }
+   },
+   "firstSeen": "2027-01-02"
   },
   {
    "id": "ashby-iceye-iceye-6aa73d7d-a8b0-40ee-8a02-03c909160d96",
@@ -10874,7 +10790,7 @@
      "period": "year",
      "hkd": {
       "min": 2078000,
-      "max": 2314000
+      "max": 2313000
      }
     }
    ],
@@ -13167,7 +13083,7 @@
      "period": "year",
      "hkd": {
       "min": 926000,
-      "max": 1158000
+      "max": 1157000
      }
     }
    ],
@@ -13247,7 +13163,7 @@
      "currency": "USD",
      "period": "year",
      "hkd": {
-      "min": 1020000,
+      "min": 1019000,
       "max": 1451000
      }
     }
@@ -13542,16 +13458,18 @@
    "firstSeen": "2026-12-23"
   },
   {
-   "id": "greenhouse-planetlabs-planetlabs-jobs-8288673",
+   "id": "greenhouse-planetlabs-planetlabs-jobs-8284784",
    "source": "greenhouse-planetlabs",
    "sourceName": "Planet Labs",
    "kind": "job",
    "title": "Senior Product Manager, Sovereign & Hybrid Deployments",
    "org": "Planet Labs",
-   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8288673",
-   "location": "Ljubljana, Slovenia · Berlin, Germany · Haarlem, Netherlands",
-   "region": "Global / other",
-   "countries": [],
+   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8284784",
+   "location": "Berlin, Germany · Ljubljana, Slovenia · Haarlem, Netherlands",
+   "region": "Europe",
+   "countries": [
+    "DE"
+   ],
    "remote": true,
    "summary": "",
    "posted": "2026-10-16",
@@ -13574,15 +13492,15 @@
    "pays": [
     {
      "tier": "stated",
-     "min": 55022,
-     "max": 69422,
+     "min": 77000,
+     "max": 96300,
      "currency": "EUR",
      "period": "year",
      "hkd": {
-      "min": 457000,
-      "max": 576000
+      "min": 639000,
+      "max": 800000
      },
-     "note": "Range shown is for Ljubljana, Slovenia; other locations differ."
+     "note": "Range shown is for Berlin, Germany; other locations differ."
     }
    ],
    "eligibility": {
@@ -13617,7 +13535,7 @@
      ]
     }
    },
-   "firstSeen": "2027-01-01"
+   "firstSeen": "2027-01-02"
   },
   {
    "id": "greenhouse-koboldmetals-koboldmetals-jobs-4731301005",
@@ -14163,7 +14081,7 @@
      "period": "year",
      "hkd": {
       "min": 1498000,
-      "max": 2063000
+      "max": 2062000
      }
     }
    ],
@@ -14322,7 +14240,7 @@
      "period": "year",
      "hkd": {
       "min": 1245000,
-      "max": 2564000
+      "max": 2563000
      }
     }
    ],
@@ -14403,8 +14321,8 @@
      "period": "year",
      "note": "The advert lists several ranges, usually by location.",
      "hkd": {
-      "min": 1514000,
-      "max": 1914000
+      "min": 1513000,
+      "max": 1913000
      }
     }
    ],
@@ -14896,8 +14814,8 @@
      "currency": "USD",
      "period": "year",
      "hkd": {
-      "min": 2118000,
-      "max": 2706000
+      "min": 2117000,
+      "max": 2705000
      },
      "note": "Range shown is for San Francisco, CA; other locations differ."
     }
@@ -15140,7 +15058,7 @@
      "currency": "USD",
      "period": "year",
      "hkd": {
-      "min": 622000,
+      "min": 621000,
       "max": 1025000
      }
     }
@@ -15223,7 +15141,7 @@
      "currency": "USD",
      "period": "year",
      "hkd": {
-      "min": 622000,
+      "min": 621000,
       "max": 1025000
      }
     }
@@ -15305,7 +15223,7 @@
      "currency": "USD",
      "period": "year",
      "hkd": {
-      "min": 622000,
+      "min": 621000,
       "max": 1025000
      }
     }
@@ -15387,7 +15305,7 @@
      "currency": "USD",
      "period": "year",
      "hkd": {
-      "min": 622000,
+      "min": 621000,
       "max": 1025000
      }
     }
@@ -15469,7 +15387,7 @@
      "currency": "USD",
      "period": "year",
      "hkd": {
-      "min": 622000,
+      "min": 621000,
       "max": 1025000
      }
     }
@@ -15551,7 +15469,7 @@
      "currency": "USD",
      "period": "year",
      "hkd": {
-      "min": 622000,
+      "min": 621000,
       "max": 1025000
      }
     }
@@ -15633,7 +15551,7 @@
      "currency": "USD",
      "period": "year",
      "hkd": {
-      "min": 622000,
+      "min": 621000,
       "max": 1025000
      }
     }
@@ -16371,7 +16289,7 @@
      "period": "year",
      "hkd": {
       "min": 1333000,
-      "max": 1961000
+      "max": 1960000
      }
     }
    ],
@@ -16683,7 +16601,7 @@
      "old": false,
      "hkd": {
       "min": 1255000,
-      "max": 1569000
+      "max": 1568000
      }
     }
    ],
@@ -17060,8 +16978,8 @@
      "currency": "USD",
      "period": "year",
      "hkd": {
-      "min": 2118000,
-      "max": 2706000
+      "min": 2117000,
+      "max": 2705000
      }
     }
    ],
@@ -17878,7 +17796,7 @@
      "currency": "USD",
      "period": "year",
      "hkd": {
-      "min": 1514000,
+      "min": 1513000,
       "max": 2282000
      }
     }
@@ -18852,89 +18770,6 @@
    "firstSeen": "2026-10-30"
   },
   {
-   "id": "ashby-airwallex-airwallex-73e33a08-48ee-4a36-9e72-6f05aeffad87",
-   "source": "ashby-airwallex",
-   "sourceName": "Airwallex",
-   "kind": "job",
-   "title": "Senior Counsel, Product Legal",
-   "org": "Airwallex",
-   "url": "https://jobs.ashbyhq.com/airwallex/73e33a08-48ee-4a36-9e72-6f05aeffad87",
-   "location": "SG - Singapore · US - New York",
-   "region": "Asia",
-   "countries": [
-    "SG",
-    "US"
-   ],
-   "remote": false,
-   "summary": "",
-   "posted": "2026-11-12",
-   "deadline": null,
-   "opens": null,
-   "deadlineState": "unknown",
-   "reopens": null,
-   "cost": "na",
-   "costNote": null,
-   "duration": "permanent",
-   "womenOnly": false,
-   "sponsorship": "unknown",
-   "flags": [
-    "Local bar licence mentioned"
-   ],
-   "topics": [
-    "law",
-    "psychology",
-    "tech",
-    "leadership",
-    "nature"
-   ],
-   "pays": [
-    {
-     "tier": "stated",
-     "min": 200000,
-     "max": 280000,
-     "currency": "USD",
-     "period": "year",
-     "hkd": {
-      "min": 1569000,
-      "max": 2196000
-     }
-    }
-   ],
-   "eligibility": {
-    "hksar": {
-     "v": "check",
-     "why": "The advert does not settle whether it sponsors a visa."
-    },
-    "bno": {
-     "v": "check",
-     "why": "BN(O) status gives no extra work rights outside the UK."
-    }
-   },
-   "selectsBy": null,
-   "polar": false,
-   "exp": {
-    "fit": "stretch",
-    "min": 7,
-    "label": "Asks for 7+ years"
-   },
-   "geotech": false,
-   "fromHome": false,
-   "sourceUrl": null,
-   "checked": null,
-   "scores": {
-    "A": {
-     "score": 56,
-     "why": [
-      "Role matches",
-      "May need a local bar licence",
-      "Common-law location",
-      "A stretch: aimed slightly above 4 to 5 years"
-     ]
-    }
-   },
-   "firstSeen": "2026-11-12"
-  },
-  {
    "id": "greenhouse-woolpert-woolpert-jobs-4558523009",
    "source": "greenhouse-woolpert",
    "sourceName": "Woolpert",
@@ -19056,7 +18891,7 @@
      "currency": "USD",
      "period": "year",
      "hkd": {
-      "min": 1514000,
+      "min": 1513000,
       "max": 1827000
      }
     }
@@ -20090,21 +19925,21 @@
    "firstSeen": "2026-12-27"
   },
   {
-   "id": "greenhouse-planetlabs-planetlabs-jobs-8258316",
+   "id": "greenhouse-planetlabs-planetlabs-jobs-8500799",
    "source": "greenhouse-planetlabs",
    "sourceName": "Planet Labs",
    "kind": "job",
    "title": "EU Regulatory Licensing & Spectrum Manager",
    "org": "Planet Labs",
-   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8258316",
-   "location": "Berlin, Germany · Haarlem, Netherlands",
+   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8500799",
+   "location": "Haarlem, Netherlands · Berlin, Germany",
    "region": "Europe",
    "countries": [
-    "DE"
+    "NL"
    ],
    "remote": false,
    "summary": "",
-   "posted": "2026-10-19",
+   "posted": "2026-12-18",
    "deadline": null,
    "opens": null,
    "deadlineState": "unknown",
@@ -20125,15 +19960,15 @@
    "pays": [
     {
      "tier": "stated",
-     "min": 60900,
-     "max": 76100,
+     "min": 54646,
+     "max": 68308,
      "currency": "EUR",
      "period": "year",
      "hkd": {
-      "min": 506000,
-      "max": 632000
+      "min": 454000,
+      "max": 567000
      },
-     "note": "Range shown is for Berlin, Germany; other locations differ."
+     "note": "Range shown is for Haarlem, Netherlands; other locations differ."
     }
    ],
    "eligibility": {
@@ -20166,19 +20001,21 @@
      ]
     }
    },
-   "firstSeen": "2026-12-30"
+   "firstSeen": "2027-01-02"
   },
   {
-   "id": "greenhouse-planetlabs-planetlabs-jobs-8429118",
+   "id": "greenhouse-planetlabs-planetlabs-jobs-8429117",
    "source": "greenhouse-planetlabs",
    "sourceName": "Planet Labs",
    "kind": "job",
    "title": "Senior Product Manager, Civil Government Solutions",
    "org": "Planet Labs",
-   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8429118",
-   "location": "Ljubljana, Slovenia · Graz, Austria · Haarlem, Netherlands · Berlin, Germany",
-   "region": "Global / other",
-   "countries": [],
+   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8429117",
+   "location": "Haarlem, Netherlands · Berlin, Germany · Ljubljana, Slovenia · Graz, Austria",
+   "region": "Europe",
+   "countries": [
+    "NL"
+   ],
    "remote": false,
    "summary": "",
    "posted": "2026-12-01",
@@ -20203,15 +20040,15 @@
    "pays": [
     {
      "tier": "stated",
-     "min": 55022,
-     "max": 69422,
+     "min": 69231,
+     "max": 86492,
      "currency": "EUR",
      "period": "year",
      "hkd": {
-      "min": 457000,
-      "max": 576000
+      "min": 575000,
+      "max": 718000
      },
-     "note": "Range shown is for Ljubljana, Slovenia; other locations differ."
+     "note": "Range shown is for Haarlem, Netherlands; other locations differ."
     }
    ],
    "eligibility": {
@@ -20245,7 +20082,7 @@
      ]
     }
    },
-   "firstSeen": "2027-01-01"
+   "firstSeen": "2027-01-02"
   },
   {
    "id": "greenhouse-planetlabs-planetlabs-jobs-8300950",
@@ -20288,7 +20125,7 @@
      "period": "year",
      "hkd": {
       "min": 1275000,
-      "max": 1594000
+      "max": 1593000
      }
     }
    ],
@@ -21101,7 +20938,7 @@
      "currency": "USD",
      "period": "year",
      "hkd": {
-      "min": 1969000,
+      "min": 1968000,
       "max": 2431000
      }
     }
@@ -21823,7 +21660,7 @@
      "period": "year",
      "hkd": {
       "min": 1245000,
-      "max": 2564000
+      "max": 2563000
      }
     }
    ],
@@ -21899,7 +21736,7 @@
      "currency": "USD",
      "period": "year",
      "hkd": {
-      "min": 1765000,
+      "min": 1764000,
       "max": 2076000
      }
     }
@@ -21979,7 +21816,7 @@
      "period": "year",
      "hkd": {
       "min": 1451000,
-      "max": 1961000
+      "max": 1960000
      }
     }
    ],
@@ -23293,7 +23130,7 @@
      "period": "year",
      "hkd": {
       "min": 1122000,
-      "max": 1684000
+      "max": 1683000
      }
     }
    ],
@@ -23752,7 +23589,7 @@
      "period": "year",
      "hkd": {
       "min": 1388000,
-      "max": 1710000
+      "max": 1709000
      }
     }
    ],
@@ -24074,7 +23911,7 @@
      "currency": "USD",
      "period": "year",
      "hkd": {
-      "min": 1765000,
+      "min": 1764000,
       "max": 2235000
      }
     }
@@ -24943,7 +24780,7 @@
      "currency": "USD",
      "period": "year",
      "hkd": {
-      "min": 1020000,
+      "min": 1019000,
       "max": 1451000
      }
     }
@@ -25722,7 +25559,7 @@
      "period": "year",
      "hkd": {
       "min": 2196000,
-      "max": 2667000
+      "max": 2666000
      }
     }
    ],
@@ -25882,7 +25719,7 @@
      "period": "year",
      "hkd": {
       "min": 2086000,
-      "max": 2921000
+      "max": 2920000
      }
     }
    ],
@@ -26570,6 +26407,92 @@
    "firstSeen": "2026-12-31"
   },
   {
+   "id": "greenhouse-deliveroo-deliveroo-jobs-8331009",
+   "source": "greenhouse-deliveroo",
+   "sourceName": "Deliveroo",
+   "kind": "job",
+   "title": "Aviation Regulatory Lead - Drone Delivery",
+   "org": "Deliveroo",
+   "url": "https://job-boards.greenhouse.io/deliveroo/jobs/8331009",
+   "location": "London, United Kingdom",
+   "region": "UK & Ireland",
+   "countries": [
+    "GB"
+   ],
+   "remote": false,
+   "summary": "",
+   "posted": "2026-11-05",
+   "deadline": null,
+   "opens": null,
+   "deadlineState": "unknown",
+   "reopens": null,
+   "cost": "na",
+   "costNote": null,
+   "duration": "permanent",
+   "womenOnly": false,
+   "sponsorship": "unknown",
+   "flags": [],
+   "topics": [
+    "aviation",
+    "tech",
+    "leadership",
+    "nature"
+   ],
+   "pays": [
+    {
+     "tier": "field",
+     "min": 88750,
+     "mid": 99000,
+     "max": 111500,
+     "currency": "GBP",
+     "period": "year",
+     "basis": "base",
+     "country": "GB",
+     "source": "Robert Half UK Salary Guide 2027",
+     "sourceUrl": "https://www.roberthalf.com/gb/en/insights/salary-guide/legal",
+     "sourceDate": "2026",
+     "note": "25th / 50th / 75th percentile. In-house (commerce and industry), Senior Legal Counsel; excludes bonus.",
+     "old": false,
+     "hkd": {
+      "min": 884000,
+      "max": 1111000
+     }
+    }
+   ],
+   "eligibility": {
+    "hksar": {
+     "v": "check",
+     "why": "The advert does not settle whether it sponsors a visa."
+    },
+    "bno": {
+     "v": "check",
+     "why": "UK role: someone holding the BN(O) visa can work without employer sponsorship. BN(O) status alone is not enough."
+    }
+   },
+   "selectsBy": null,
+   "polar": false,
+   "exp": {
+    "fit": "stretch",
+    "min": null,
+    "label": "Senior title, years not stated"
+   },
+   "geotech": false,
+   "fromHome": false,
+   "sourceUrl": null,
+   "checked": null,
+   "scores": {
+    "A": {
+     "score": 40,
+     "why": [
+      "Related role",
+      "Common-law location",
+      "A stretch: aimed slightly above 4 to 5 years"
+     ]
+    }
+   },
+   "firstSeen": "2027-01-02"
+  },
+  {
    "id": "greenhouse-esri-careers-5033522007-gh-jid-5033522007",
    "source": "greenhouse-esri",
    "sourceName": "Esri",
@@ -27130,6 +27053,92 @@
     }
    },
    "firstSeen": "2026-12-23"
+  },
+  {
+   "id": "ashby-openai-openai-722836d1-b1f6-429d-b11f-94138c9aba83",
+   "source": "ashby-openai",
+   "sourceName": "OpenAI",
+   "kind": "job",
+   "title": "Senior Counsel, Australia & New Zealand",
+   "org": "OpenAI",
+   "url": "https://jobs.ashbyhq.com/openai/722836d1-b1f6-429d-b11f-94138c9aba83",
+   "location": "Sydney, Australia",
+   "region": "Oceania",
+   "countries": [
+    "AU"
+   ],
+   "remote": false,
+   "summary": "",
+   "posted": "2026-12-11",
+   "deadline": null,
+   "opens": null,
+   "deadlineState": "unknown",
+   "reopens": null,
+   "cost": "na",
+   "costNote": null,
+   "duration": "permanent",
+   "womenOnly": false,
+   "sponsorship": "unknown",
+   "flags": [],
+   "topics": [
+    "ai-governance",
+    "law",
+    "tech"
+   ],
+   "pays": [
+    {
+     "tier": "field",
+     "min": 170000,
+     "mid": 197500,
+     "max": 225000,
+     "currency": "AUD",
+     "period": "year",
+     "basis": "base",
+     "country": "AU",
+     "source": "Robert Walters Australia and New Zealand Salary Guide 2026",
+     "sourceUrl": "https://www.robertwalters.com.au/content/dam/robert-walters-redesign/country/australia/files/salary-survey/salary-guide-2026.pdf",
+     "sourceDate": "2026",
+     "note": "Low / average / high. In-house counsel, 8 years PQE, New South Wales (p.153). Excludes superannuation and bonus.",
+     "old": false,
+     "hkd": {
+      "min": 864000,
+      "max": 1144000
+     }
+    }
+   ],
+   "eligibility": {
+    "hksar": {
+     "v": "check",
+     "why": "The advert does not settle whether it sponsors a visa."
+    },
+    "bno": {
+     "v": "check",
+     "why": "BN(O) status gives no extra work rights outside the UK."
+    }
+   },
+   "selectsBy": null,
+   "polar": false,
+   "exp": {
+    "fit": "senior",
+    "min": 8,
+    "label": "Asks for 8+ years"
+   },
+   "geotech": false,
+   "fromHome": false,
+   "sourceUrl": null,
+   "checked": null,
+   "scores": {
+    "A": {
+     "score": 39,
+     "why": [
+      "Role matches",
+      "Well-known brand",
+      "Common-law location",
+      "Aimed at more senior candidates"
+     ]
+    }
+   },
+   "firstSeen": "2027-01-02"
   },
   {
    "id": "egu-on-on-the-thermal-physiology-of-fossil-reptiles-with-clumped-isotope-t",
@@ -28224,7 +28233,7 @@
      "currency": "USD",
      "period": "year",
      "hkd": {
-      "min": 1020000,
+      "min": 1019000,
       "max": 1255000
      }
     }
@@ -28299,7 +28308,7 @@
      "currency": "USD",
      "period": "year",
      "hkd": {
-      "min": 1020000,
+      "min": 1019000,
       "max": 1255000
      }
     }
@@ -28376,7 +28385,7 @@
      "currency": "USD",
      "period": "year",
      "hkd": {
-      "min": 1020000,
+      "min": 1019000,
       "max": 1255000
      }
     }
@@ -28451,7 +28460,7 @@
      "currency": "USD",
      "period": "year",
      "hkd": {
-      "min": 1020000,
+      "min": 1019000,
       "max": 1255000
      }
     }
@@ -28529,7 +28538,7 @@
      "period": "year",
      "hkd": {
       "min": 1333000,
-      "max": 1569000
+      "max": 1568000
      }
     }
    ],
